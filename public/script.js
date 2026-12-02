@@ -93,8 +93,78 @@
     });
   }, { threshold: 0.02, rootMargin: '0px 0px -20px 0px' });
   document.querySelectorAll('.reveal').forEach((item) => observer.observe(item));
-  const navObserver = new IntersectionObserver((entries) => entries.forEach((entry) => { if (entry.isIntersecting) navLinks.forEach((link) => link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`)); }), { rootMargin: '-30% 0px -60% 0px', threshold: 0 });
+
+  // Staggered smooth reveal for cards and timeline entries
+  const revealItems = document.querySelectorAll('#skills article, #projects article, #cloud-devops article, #experience article');
+  if (revealItems.length > 0) {
+    revealItems.forEach((el) => {
+      const parent = el.parentElement;
+      const index = parent ? [...parent.children].indexOf(el) : 0;
+      const delay = Math.min((index % 3) * 140, 420);
+      el.style.setProperty('--reveal-delay', `${delay}ms`);
+      el.classList.add('reveal-item');
+    });
+
+    const itemObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          itemObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+
+    revealItems.forEach((el) => itemObserver.observe(el));
+  }
+  const navObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        navLinks.forEach((link) => link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`));
+      }
+    });
+  }, { rootMargin: '-25% 0px -60% 0px', threshold: 0 });
   sections.forEach((section) => navObserver.observe(section));
+
+  const heroSection = document.getElementById('top');
+  if (heroSection) {
+    const heroObserver = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting && window.scrollY < 260) {
+        navLinks.forEach((link) => link.classList.remove('active'));
+      }
+    }, { threshold: 0.4 });
+    heroObserver.observe(heroSection);
+  }
+
+  // Copy email button in Contact section
+  const copyEmailBtn = document.getElementById('copy-email-btn');
+  const copyEmailLabel = document.getElementById('copy-email-label');
+  if (copyEmailBtn && copyEmailLabel) {
+    let copyTimer = null;
+    copyEmailBtn.addEventListener('click', async () => {
+      const email = copyEmailBtn.dataset.email || 'von.vergara.399@gmail.com';
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(email);
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = email;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+        }
+        copyEmailLabel.textContent = 'Copied!';
+        clearTimeout(copyTimer);
+        copyTimer = setTimeout(() => {
+          copyEmailLabel.textContent = 'Copy Email';
+        }, 2000);
+      } catch (err) {
+        console.warn('Clipboard copy failed:', err);
+      }
+    });
+  }
   window.addEventListener('scroll', () => backToTop?.classList.toggle('visible', window.scrollY > 600), { passive: true });
   backToTop?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
   if (footer && backToTop) {

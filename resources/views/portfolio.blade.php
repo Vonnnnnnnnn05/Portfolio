@@ -1,20 +1,19 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 
 <head>
   <meta charset="UTF-8">
   <meta name="chat-endpoint" content="{{ route('chat') }}">
-
   <meta name="service-worker-url" content="{{ asset('sw.js') }}">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Von Esson A. Vergara — IT student and developer building practical web systems and Arduino projects.">
+    content="Von Esson A. Vergara | Full-Stack Software Developer & Cloud/Linux Systems Specialist building PHP, Laravel, and JavaScript web applications on AWS EC2, Microsoft Azure, Ubuntu, Nginx, and Docker.">
   <link rel="canonical" href="{{ url('/') }}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="{{ url('/') }}">
-  <meta property="og:title" content="Von Vergara — Web Developer">
+  <meta property="og:title" content="Von Esson Vergara | Full-Stack Developer & Cloud/DevOps Specialist">
   <meta property="og:description"
-    content="A portfolio of PHP, MySQL, JavaScript, and hardware systems built by Von Esson Vergara.">
+    content="Full-Stack Web Development, Backend Engineering, and Cloud Application Deployment (PHP, Laravel, CodeIgniter 4, JavaScript, MySQL, AWS EC2, Azure, Nginx, Docker).">
   <meta property="og:image" content="{{ asset('image.png') }}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#ffffff">
@@ -29,9 +28,101 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: ['selector', '[data-theme="dark"]'],
+      corePlugins: {
+        preflight: false,
+      },
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Arial', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
   <link rel="stylesheet" href="{{ asset('styles.css') }}">
   <link rel="stylesheet" href="{{ asset('enhancements.css?v=31') }}">
   <style>
+    *,
+    ::before,
+    ::after {
+      border-width: 0;
+      border-style: solid;
+    }
+
+    @keyframes stack-marquee-rtl {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .stack-marquee-track {
+      display: flex;
+      width: max-content;
+      animation: stack-marquee-rtl 55s linear infinite;
+      will-change: transform;
+    }
+
+    .stack-marquee:hover .stack-marquee-track {
+      animation-play-state: paused;
+    }
+
+    /* Smooth, unhurried editorial reveal & staggered card transitions */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 1050ms cubic-bezier(0.16, 1, 0.3, 1), transform 1050ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 1100ms cubic-bezier(0.16, 1, 0.3, 1), transform 1100ms cubic-bezier(0.16, 1, 0.3, 1), border-color 450ms ease, box-shadow 450ms ease !important;
+      transition-delay: var(--reveal-delay, 0ms);
+    }
+
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-item.is-visible:hover {
+      transition-delay: 0ms !important;
+      transition-duration: 500ms !important;
+    }
+
+    .site-nav a {
+      transition: color 300ms ease, border-color 380ms ease;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .stack-marquee-track {
+        animation: none;
+        flex-wrap: wrap;
+        width: 100%;
+        gap: 0.75rem;
+      }
+
+      .reveal,
+      .reveal-item {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+
     body.splash-active {
       overflow: hidden !important;
       height: 100vh !important;
@@ -49,13 +140,13 @@
       justify-content: center;
     }
   </style>
-  <title>Von Vergara — Developer Portfolio</title>
+  <title>Von Esson Vergara | Full-Stack Developer &amp; Cloud/DevOps</title>
   <script
-    type="application/ld+json">{"@@context":"https://schema.org","@@type":"Person","name":"Von Esson Vergara","url":"{{ url('/') }}","image":"{{ asset('image.png') }}","jobTitle":"Information Technology Student and Developer","email":"mailto:von.vergara.399@gmail.com","sameAs":["https://github.com/Vonnnnnnnnn05","https://ph.linkedin.com/in/von-esson-vergara-8454063b8"],"knowsAbout":["PHP","JavaScript","MySQL","CodeIgniter","Laravel","Arduino","Microsoft Azure","Nginx","Ubuntu"]}</script>
+    type="application/ld+json">{"@@context":"https://schema.org","@@type":"Person","name":"Von Esson A. Vergara","url":"{{ url('/') }}","image":"{{ asset('image.png') }}","jobTitle":"Full-Stack Software Developer","email":"mailto:von.vergara.399@gmail.com","telephone":"+63-948-244-4339","address":{"@@type":"PostalAddress","addressLocality":"Sto. Niño","addressRegion":"South Cotabato","addressCountry":"PH"},"sameAs":["https://github.com/Vonnnnnnnnn05","https://ph.linkedin.com/in/von-esson-vergara-8454063b8"],"knowsAbout":["PHP","Laravel","CodeIgniter 4","JavaScript","Python","Java","MySQL","REST APIs","AWS EC2","Microsoft Azure","Ubuntu Server","Docker","Docker Compose","Nginx","PHP-FPM","DNS","Arduino","ESP32"]}</script>
 </head>
 
-<body class="splash-active">
-  <!-- Splash Screen / Preloader -->
+<body class="splash-active bg-white text-slate-900 dark:bg-[#0b1120] dark:text-slate-100 antialiased">
+  <!-- Splash Screen -->
   <div id="splash-screen" class="splash-screen" role="status" aria-live="polite"
     aria-label="Loading Von Tech Portfolio">
     <div class="splash-backdrop">
@@ -79,7 +170,7 @@
         <div class="splash-title">
           <span class="brand-von">VON</span><span class="brand-tech">TECH</span>
         </div>
-        <p class="splash-caption">VON ESSON VERGARA &bull; IT &bull; SYSTEMS</p>
+        <p class="splash-caption">VON ESSON VERGARA &bull; FULL-STACK &bull; CLOUD</p>
       </div>
       <div class="splash-progress-container">
         <div class="splash-progress-track">
@@ -101,16 +192,22 @@
   </div>
 
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <header class="site-header">
+
+  <!-- Sticky Navigation -->
+  <header class="site-header sticky top-0 z-40 border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-[#0b1120]/95 backdrop-blur">
     <div class="shell nav-wrap">
-      <a href="#top" class="wordmark" aria-label="Von Vergara - Home">
+      <a href="#top" class="wordmark" aria-label="Von Esson Vergara - Home">
         <img src="{{ asset('images/vt-logo-badge.png?v=3') }}" alt="Von Tech Logo" class="nav-brand-icon" width="36"
           height="36">
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" class="site-nav" aria-label="Main navigation">
-        <a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a
-          href="#contact">Contact</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#cloud-devops">Cloud &amp; DevOps</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
       </nav>
       <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
         <svg class="theme-icon theme-icon-moon" aria-hidden="true" viewBox="0 0 24 24">
@@ -122,551 +219,922 @@
             d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.41M17.66 6.34l1.41-1.41" />
         </svg>
       </button>
-      <a class="nav-cta" href="{{ asset('Von_Esson_Vergara_Resume.pdf') }}" target="_blank"
+      <a class="nav-cta rounded-lg" href="{{ asset('Von_Esson_Vergara_Resume.pdf') }}" target="_blank"
         rel="noopener noreferrer">View Resume <span aria-hidden="true">↗</span></a>
     </div>
   </header>
+
   <main id="main-content">
-    <section id="top" class="hero shell reveal">
-      <div class="hero-copy">
-        <p class="eyebrow">IT student · Web developer</p>
-        <h1>Von Esson<br>Vergara<span>.</span></h1>
-        <p class="hero-summary">I build PHP and MySQL applications that turn manual school and small-business workflows
-          into dependable digital systems.</p>
-        <p class="availability"><span aria-hidden="true"></span> Open to internships, junior opportunities, and project
-          collaborations.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#work">View my best work <span
-              aria-hidden="true">↓</span></a><a class="button button-secondary"
-            href="{{ asset('Von_Esson_Vergara_Resume.pdf') }}" download>Download résumé</a></div>
-        <ul class="social-list" aria-label="Professional links">
-          <li><a href="https://github.com/Vonnnnnnnnn05" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
-          <li><a href="https://ph.linkedin.com/in/von-esson-vergara-8454063b8" target="_blank"
-              rel="noopener noreferrer">LinkedIn ↗</a></li>
-        </ul>
-      </div>
-      <figure class="portrait-frame"><img src="{{ asset('image.png') }}" width="1024" height="1055"
-          alt="Portrait of Von Esson Vergara"></figure>
-    </section>
-    <section id="about" class="shell section reveal">
-      <div class="section-label">01 / About</div>
-      <div class="about-grid">
-        <h2>I turn real-world processes into usable digital tools.</h2>
-        <div>
-          <p>I am an Information Technology student and developer with a focus on web systems, databases, and Arduino
-            integration. My work combines thoughtful interfaces with the practical details that make systems dependable.
+    <!-- A. Hero Section -->
+    <section id="top" class="shell reveal py-10 md:py-14">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <p class="text-xs font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400 m-0">
+            FULL-STACK DEVELOPER &bull; CLOUD &amp; DEVOPS
           </p>
-          <p>I am especially interested in work that connects people, data, and hardware—from clinic management and
-            inventory systems to connected hardware projects.</p>
+          <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[0.95] text-slate-900 dark:text-white m-0">
+            Von Esson<br>Vergara<span class="text-blue-600 dark:text-blue-400">.</span>
+          </h1>
+          <p class="max-w-2xl text-lg sm:text-xl leading-relaxed text-slate-600 dark:text-slate-300 m-0">
+            Software Developer building database-driven <strong>PHP</strong>, <strong>Laravel</strong>, and
+            <strong>JavaScript</strong> web applications and deploying them on <strong>AWS EC2</strong>,
+            <strong>Microsoft Azure</strong>, <strong>Ubuntu Linux</strong>, <strong>Nginx</strong>, and
+            <strong>Docker</strong>.
+          </p>
+          <div class="inline-flex items-center gap-2.5 rounded-full border border-blue-200 dark:border-blue-800/70 bg-blue-50/80 dark:bg-blue-950/40 px-4 py-2 text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200">
+            <span class="relative flex h-2 w-2 shrink-0" aria-hidden="true">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-600 dark:bg-blue-400"></span>
+            </span>
+            <span>Open to Full-Stack, Backend &amp; Cloud/DevOps Roles</span>
+          </div>
+          <div class="flex flex-wrap items-center gap-4 pt-1">
+            <a href="#projects"
+              class="inline-flex items-center gap-2 rounded-lg bg-[#0f172a] dark:bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-blue-600 dark:hover:bg-blue-500 hover:-translate-y-0.5">
+              <span>View Projects</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a href="{{ asset('Von_Esson_Vergara_Resume.pdf') }}" download
+              class="inline-flex items-center gap-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900/60 px-5 py-3 text-sm font-semibold text-slate-900 dark:text-slate-100 transition-all hover:border-[#0f172a] dark:hover:border-slate-400 hover:-translate-y-0.5">
+              Download Resume
+            </a>
+          </div>
+          <ul class="flex flex-wrap items-center gap-6 pt-1 list-none p-0 m-0 text-sm font-semibold text-slate-600 dark:text-slate-400"
+            aria-label="Professional links">
+            <li><a href="https://github.com/Vonnnnnnnnn05" target="_blank" rel="noopener noreferrer"
+                class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">GitHub ↗</a></li>
+            <li><a href="https://ph.linkedin.com/in/von-esson-vergara-8454063b8" target="_blank"
+                rel="noopener noreferrer" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">LinkedIn
+                ↗</a></li>
+            <li><a href="mailto:von.vergara.399@gmail.com"
+                class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">von.vergara.399@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+        <div class="lg:col-span-5 order-first lg:order-last">
+          <figure class="mx-auto lg:ml-auto lg:mr-0 w-full max-w-[260px] sm:max-w-[300px] lg:max-w-[340px] aspect-square overflow-hidden rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-900 shadow-md m-0">
+            <img src="{{ asset('image.png') }}" width="1024" height="1055"
+              class="w-full h-full object-cover object-top block grayscale hover:grayscale-0 transition-all duration-500"
+              alt="Portrait of Von Esson A. Vergara">
+          </figure>
         </div>
       </div>
-      <div class="capability-grid" aria-label="Capabilities">
-        <article>
-          <div class="capability-header">
-            <span>01</span>
-            <svg class="capability-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="2" y="3" width="20" height="14" rx="2"></rect>
-              <line x1="8" y1="21" x2="16" y2="21"></line>
-              <line x1="12" y1="17" x2="12" y2="21"></line>
-              <polyline points="9 8 7 10 9 12"></polyline>
-              <polyline points="15 8 17 10 15 12"></polyline>
-            </svg>
-          </div>
-          <h3>Web systems</h3>
-          <p>PHP, CodeIgniter, Laravel, JavaScript, and responsive interfaces.</p>
-        </article>
-        <article>
-          <div class="capability-header">
-            <span>02</span>
-            <svg class="capability-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
-              <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
-              <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
-            </svg>
-          </div>
-          <h3>Data &amp; workflows</h3>
-          <p>MySQL-backed management tools, reporting, tracking, and automation.</p>
-        </article>
-        <article>
-          <div class="capability-header">
-            <span>03</span>
-            <svg class="capability-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="4" y="4" width="16" height="16" rx="2"></rect>
-              <rect x="9" y="9" width="6" height="6"></rect>
-              <line x1="9" y1="1" x2="9" y2="4"></line>
-              <line x1="15" y1="1" x2="15" y2="4"></line>
-              <line x1="9" y1="20" x2="9" y2="23"></line>
-              <line x1="15" y1="20" x2="15" y2="23"></line>
-              <line x1="20" y1="9" x2="23" y2="9"></line>
-              <line x1="20" y1="14" x2="23" y2="14"></line>
-              <line x1="1" y1="9" x2="4" y2="9"></line>
-              <line x1="1" y1="14" x2="4" y2="14"></line>
-            </svg>
-          </div>
-          <h3>Hardware integration</h3>
-          <p>Arduino, RFID, sensors, and database-connected prototypes.</p>
-        </article>
-      </div>
-      <!-- Tech Stack — Single RTL Marquee (all techs compiled) -->
-      <div class="tech-marquee-wrapper" aria-label="Technologies and frameworks">
-        <div class="tech-marquee-header">
-          <span class="tech-marquee-label">Technologies I work with</span>
+    </section>
+
+    <!-- B. About Me -->
+    <section id="about" class="shell section reveal border-t border-slate-200 dark:border-slate-800 py-16 md:py-20">
+      <div class="text-xs font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400 mb-4">01 / About</div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14">
+        <div class="lg:col-span-5">
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight leading-tight text-slate-900 dark:text-white m-0">
+            Designing, building, and deploying dependable web systems from code to cloud.
+          </h2>
         </div>
+        <div class="lg:col-span-7 space-y-4 text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
+          <p class="m-0">
+            I am a Full-Stack Software Developer with hands-on experience building database-driven web applications and
+            deploying them to cloud-hosted and Ubuntu-based servers. My core development stack includes <strong>PHP
+              (Laravel and CodeIgniter 4)</strong>, <strong>JavaScript</strong>,
+            <strong>MySQL</strong>, and <strong>REST API integration</strong> following clean MVC architecture.
+          </p>
+          <p class="m-0">
+            Beyond application code, I configure and maintain hosting environments using <strong>AWS EC2</strong>,
+            <strong>Microsoft Azure</strong>, <strong>Nginx</strong>, <strong>PHP-FPM</strong>, <strong>Docker</strong>,
+            <strong>Docker Compose</strong>, <strong>Git</strong>, <strong>SSH</strong>, and custom <strong>DNS
+              records</strong>. Across 100+ repositories, I also connect web dashboards with hardware and IoT systems
+            using <strong>Arduino</strong>, <strong>ESP32</strong>, <strong>ESP8266</strong>, <strong>RFID</strong>,
+            and <strong>QR codes</strong>.
+          </p>
+        </div>
+      </div>
+    </section>
 
-        <div class="tech-marquee-row tech-marquee-rtl" aria-label="Technologies">
-          <div class="tech-marquee-track">
+    <!-- C. Technical Expertise -->
+    <section id="skills" class="shell section reveal border-t border-slate-200 dark:border-slate-800 py-16 md:py-20">
+      <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-4 mb-10">
+        <div>
+          <div class="text-xs font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">02 / Technical
+            Expertise</div>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
+            Core Engineering &amp; Infrastructure Stack
+          </h2>
+        </div>
+        <p class="max-w-md text-sm text-slate-600 dark:text-slate-400 m-0">
+          Capabilities across full-stack application architecture, relational databases, cloud servers, and IoT systems.
+        </p>
+      </div>
 
-            <!-- Primary set -->
-            <div class="tech-marquee-group">
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="24"
-                  height="24" loading="lazy" alt="PHP logo"><strong>PHP</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
-                  width="24" height="24" loading="lazy" alt="JavaScript logo"><strong>JavaScript</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg"
-                  width="24" height="24" loading="lazy" alt="Laravel logo"><strong>Laravel</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codeigniter/codeigniter-plain.svg"
-                  width="24" height="24" loading="lazy" alt="CodeIgniter logo"><strong>CodeIgniter 4</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg"
-                  width="24" height="24" loading="lazy" alt="Bootstrap logo"><strong>Bootstrap</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"
-                  width="24" height="24" loading="lazy" alt="Tailwind CSS logo"><strong>Tailwind CSS</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/composer/composer-original.svg"
-                  width="24" height="24" loading="lazy" alt="Composer logo"><strong>Composer</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="24"
-                  height="24" loading="lazy" alt="MySQL logo"><strong>MySQL</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="24"
-                  height="24" loading="lazy" alt="Git logo"><strong>Git</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg"
-                  width="24" height="24" loading="lazy" alt="Arduino logo"><strong>Arduino</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" width="24"
-                  height="24" loading="lazy" alt="Nginx logo"><strong>Nginx</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" width="24"
-                  height="24" loading="lazy" alt="Ubuntu logo"><strong>Ubuntu</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="24"
-                  height="24" loading="lazy" alt="Azure logo"><strong>Azure</strong></article>
-              <article class="tech-card tech-card-aws"><svg class="tech-icon" width="24" height="24" viewBox="0 0 48 48"
-                  fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                  <path
-                    d="M13.527 21.529c0 .528.057 1.055.17 1.527.113.527.283.998.51 1.413.084.169.113.338.113.508 0 .22-.113.44-.396.66l-1.303.868c-.17.112-.34.168-.509.168-.226 0-.396-.112-.566-.28a5.95 5.95 0 01-.679-.882 14.9 14.9 0 01-.566-1.133c-1.416 1.667-3.172 2.5-5.267 2.5-1.53 0-2.72-.44-3.624-1.32-.905-.882-1.36-2.07-1.36-3.555 0-1.57.566-2.84 1.698-3.835 1.132-.995 2.605-1.47 4.473-1.47.622 0 1.245.056 1.924.14.68.085 1.36.225 2.095.395v-1.33c0-1.385-.283-2.35-.906-2.896-.622-.54-1.698-.817-3.17-.817-.679 0-1.359.084-2.038.253-.679.169-1.359.395-2.038.65-.283.112-.51.169-.623.197a1.067 1.067 0 01-.283.028c-.226 0-.396-.197-.396-.59v-.938c0-.309.056-.535.17-.675.112-.14.339-.281.622-.422.679-.338 1.472-.619 2.378-.826.905-.225 1.867-.338 2.887-.338 2.208 0 3.794.5 4.812 1.47 1.019.97 1.528 2.47 1.528 4.47v5.882h-.057zm-7.247 2.714c.622 0 1.245-.112 1.924-.338.679-.225 1.302-.619 1.812-1.17.283-.338.51-.732.622-1.161.113-.422.17-.938.17-1.526v-.732c-.51-.14-1.075-.253-1.641-.309a14.73 14.73 0 00-1.641-.112c-1.188 0-2.038.225-2.66.703-.623.478-.905 1.14-.905 2.013 0 .788.17 1.4.566 1.808.396.395 1.019.624 1.753.624zm14.044 1.892c-.283 0-.51-.056-.622-.197-.113-.112-.226-.365-.34-.732l-3.68-12.082c-.113-.422-.17-.704-.17-.845 0-.338.17-.507.509-.507h1.98c.283 0 .51.057.623.197.113.113.225.338.339.732l2.605 10.33 2.435-10.33c.113-.394.226-.62.34-.732.112-.113.339-.197.622-.197h1.585c.283 0 .51.057.623.197.113.113.225.338.34.732l2.434 10.47 2.66-10.47c.113-.394.227-.62.34-.732.112-.113.339-.197.622-.197h1.924c.34 0 .51.169.51.507 0 .112-.03.225-.057.366-.028.112-.113.337-.226.703l-3.794 12.082c-.113.394-.227.619-.34.732-.112.112-.339.197-.622.197h-1.698c-.283 0-.51-.056-.622-.197-.113-.14-.226-.394-.34-.759l-2.434-10.19-2.378 10.19c-.113.394-.226.619-.34.76-.112.14-.339.196-.622.196h-1.698zm19.65.394c-1.019 0-2.038-.14-3.001-.394-.963-.253-1.698-.506-2.208-.788-.283-.169-.453-.338-.509-.506a1.277 1.277 0 01-.113-.507v-.97c0-.394.17-.59.509-.59.113 0 .226 0 .34.056.112.057.282.113.452.197.622.281 1.302.506 2.038.647.735.14 1.471.225 2.207.225 1.19 0 2.095-.197 2.774-.59.679-.394 1.019-.995 1.019-1.779 0-.507-.17-.938-.509-1.3-.338-.365-.962-.704-1.924-1.02l-2.774-.87c-1.358-.422-2.378-1.048-3.001-1.86-.622-.815-.963-1.715-.963-2.741 0-.788.17-1.49.566-2.097.396-.619.905-1.153 1.528-1.575.622-.45 1.302-.76 2.095-1.013.792-.225 1.64-.338 2.49-.338.396 0 .849.028 1.246.084.396.057.792.14 1.188.225.37.084.736.197 1.075.338.339.141.623.281.849.422.283.197.51.394.623.59.113.197.17.422.17.703v.903c0 .394-.17.59-.51.59-.17 0-.452-.085-.848-.281-.679-.31-1.473-.563-2.208-.704-.736-.14-1.471-.225-2.208-.225-.963 0-1.754.168-2.264.478-.509.31-.792.787-.792 1.527 0 .506.17.9.509 1.244.339.338.962.675 1.924.98l2.717.871c1.302.422 2.321 1.02 2.943 1.804.623.787.906 1.675.906 2.656 0 .844-.17 1.63-.566 2.29-.396.675-.905 1.237-1.584 1.715-.68.479-1.472.844-2.378 1.1-.905.26-1.868.395-2.887.395z"
-                    fill="currentColor" />
-                </svg><strong>AWS EC2</strong></article>
+      @php
+        $skillCategories = [
+          [
+            'code' => '01',
+            'title' => 'Frontend Development',
+            'summary' => 'Responsive, accessible user interfaces and client-side interactivity.',
+            'items' => ['HTML5', 'CSS3', 'JavaScript', 'Blade', 'Tailwind CSS', 'Bootstrap'],
+          ],
+          [
+            'code' => '02',
+            'title' => 'Backend Development',
+            'summary' => 'Structured MVC applications, authentication, and third-party API workflows.',
+            'items' => ['PHP', 'Laravel', 'CodeIgniter 4', 'Python', 'Java', 'REST APIs', 'JSON', 'MVC'],
+          ],
+          [
+            'code' => '03',
+            'title' => 'Database Management',
+            'summary' => 'Normalized relational schemas, migrations, and reporting queries.',
+            'items' => ['MySQL', 'Relational Design', 'Migrations', 'Query Optimization'],
+          ],
+          [
+            'code' => '04',
+            'title' => 'Cloud & Infrastructure',
+            'summary' => 'Virtual machine provisioning, domain routing, and live production hosting.',
+            'items' => ['AWS EC2', 'Microsoft Azure', 'Ubuntu Server', 'VPS Hosting', 'DNS / A Records'],
+          ],
+          [
+            'code' => '05',
+            'title' => 'DevOps & Deployment',
+            'summary' => 'Web server configuration, containerized stacks, and remote administration.',
+            'items' => ['Nginx', 'PHP-FPM', 'Docker', 'Docker Compose', 'SSH', 'Linux CLI'],
+          ],
+          [
+            'code' => '06',
+            'title' => 'Tools & Hardware / IoT',
+            'summary' => 'Version control, dependency management, and microcontroller-connected UIs.',
+            'items' => ['Git', 'GitHub', 'GitHub CLI', 'Composer', 'npm / Node.js', 'Arduino', 'ESP32 / ESP8266', 'RFID & QR'],
+          ],
+        ];
+      @endphp
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        @foreach ($skillCategories as $cat)
+          <article
+            class="rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-6 transition-all duration-500 ease-out hover:-translate-y-0.5 hover:border-blue-300 dark:hover:border-blue-800 hover:shadow-sm">
+            <div class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400 mb-2">
+              {{ $cat['code'] }}
             </div>
-
-            <!-- Duplicate for seamless loop (aria-hidden) -->
-            <div class="tech-marquee-group" aria-hidden="true">
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="24"
-                  height="24" loading="lazy" alt=""><strong>PHP</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
-                  width="24" height="24" loading="lazy" alt=""><strong>JavaScript</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg"
-                  width="24" height="24" loading="lazy" alt=""><strong>Laravel</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codeigniter/codeigniter-plain.svg"
-                  width="24" height="24" loading="lazy" alt=""><strong>CodeIgniter 4</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg"
-                  width="24" height="24" loading="lazy" alt=""><strong>Bootstrap</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"
-                  width="24" height="24" loading="lazy" alt=""><strong>Tailwind CSS</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/composer/composer-original.svg"
-                  width="24" height="24" loading="lazy" alt=""><strong>Composer</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="24"
-                  height="24" loading="lazy" alt=""><strong>MySQL</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="24"
-                  height="24" loading="lazy" alt=""><strong>Git</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg"
-                  width="24" height="24" loading="lazy" alt=""><strong>Arduino</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" width="24"
-                  height="24" loading="lazy" alt=""><strong>Nginx</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" width="24"
-                  height="24" loading="lazy" alt=""><strong>Ubuntu</strong></article>
-              <article class="tech-card"><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="24"
-                  height="24" loading="lazy" alt=""><strong>Azure</strong></article>
-              <article class="tech-card tech-card-aws"><svg class="tech-icon" width="24" height="24" viewBox="0 0 48 48"
-                  fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                  <path
-                    d="M13.527 21.529c0 .528.057 1.055.17 1.527.113.527.283.998.51 1.413.084.169.113.338.113.508 0 .22-.113.44-.396.66l-1.303.868c-.17.112-.34.168-.509.168-.226 0-.396-.112-.566-.28a5.95 5.95 0 01-.679-.882 14.9 14.9 0 01-.566-1.133c-1.416 1.667-3.172 2.5-5.267 2.5-1.53 0-2.72-.44-3.624-1.32-.905-.882-1.36-2.07-1.36-3.555 0-1.57.566-2.84 1.698-3.835 1.132-.995 2.605-1.47 4.473-1.47.622 0 1.245.056 1.924.14.68.085 1.36.225 2.095.395v-1.33c0-1.385-.283-2.35-.906-2.896-.622-.54-1.698-.817-3.17-.817-.679 0-1.359.084-2.038.253-.679.169-1.359.395-2.038.65-.283.112-.51.169-.623.197a1.067 1.067 0 01-.283.028c-.226 0-.396-.197-.396-.59v-.938c0-.309.056-.535.17-.675.112-.14.339-.281.622-.422.679-.338 1.472-.619 2.378-.826.905-.225 1.867-.338 2.887-.338 2.208 0 3.794.5 4.812 1.47 1.019.97 1.528 2.47 1.528 4.47v5.882h-.057zm-7.247 2.714c.622 0 1.245-.112 1.924-.338.679-.225 1.302-.619 1.812-1.17.283-.338.51-.732.622-1.161.113-.422.17-.938.17-1.526v-.732c-.51-.14-1.075-.253-1.641-.309a14.73 14.73 0 00-1.641-.112c-1.188 0-2.038.225-2.66.703-.623.478-.905 1.14-.905 2.013 0 .788.17 1.4.566 1.808.396.395 1.019.624 1.753.624zm14.044 1.892c-.283 0-.51-.056-.622-.197-.113-.112-.226-.365-.34-.732l-3.68-12.082c-.113-.422-.17-.704-.17-.845 0-.338.17-.507.509-.507h1.98c.283 0 .51.057.623.197.113.113.225.338.339.732l2.605 10.33 2.435-10.33c.113-.394.226-.62.34-.732.112-.113.339-.197.622-.197h1.585c.283 0 .51.057.623.197.113.113.225.338.34.732l2.434 10.47 2.66-10.47c.113-.394.227-.62.34-.732.112-.113.339-.197.622-.197h1.924c.34 0 .51.169.51.507 0 .112-.03.225-.057.366-.028.112-.113.337-.226.703l-3.794 12.082c-.113.394-.227.619-.34.732-.112.112-.339.197-.622.197h-1.698c-.283 0-.51-.056-.622-.197-.113-.14-.226-.394-.34-.759l-2.434-10.19-2.378 10.19c-.113.394-.226.619-.34.76-.112.14-.339.196-.622.196h-1.698zm19.65.394c-1.019 0-2.038-.14-3.001-.394-.963-.253-1.698-.506-2.208-.788-.283-.169-.453-.338-.509-.506a1.277 1.277 0 01-.113-.507v-.97c0-.394.17-.59.509-.59.113 0 .226 0 .34.056.112.057.282.113.452.197.622.281 1.302.506 2.038.647.735.14 1.471.225 2.207.225 1.19 0 2.095-.197 2.774-.59.679-.394 1.019-.995 1.019-1.779 0-.507-.17-.938-.509-1.3-.338-.365-.962-.704-1.924-1.02l-2.774-.87c-1.358-.422-2.378-1.048-3.001-1.86-.622-.815-.963-1.715-.963-2.741 0-.788.17-1.49.566-2.097.396-.619.905-1.153 1.528-1.575.622-.45 1.302-.76 2.095-1.013.792-.225 1.64-.338 2.49-.338.396 0 .849.028 1.246.084.396.057.792.14 1.188.225.37.084.736.197 1.075.338.339.141.623.281.849.422.283.197.51.394.623.59.113.197.17.422.17.703v.903c0 .394-.17.59-.51.59-.17 0-.452-.085-.848-.281-.679-.31-1.473-.563-2.208-.704-.736-.14-1.471-.225-2.208-.225-.963 0-1.754.168-2.264.478-.509.31-.792.787-.792 1.527 0 .506.17.9.509 1.244.339.338.962.675 1.924.98l2.717.871c1.302.422 2.321 1.02 2.943 1.804.623.787.906 1.675.906 2.656 0 .844-.17 1.63-.566 2.29-.396.675-.905 1.237-1.584 1.715-.68.479-1.472.844-2.378 1.1-.905.26-1.868.395-2.887.395z"
-                    fill="currentColor" />
-                </svg><strong>AWS EC2</strong></article>
+            <h3 class="text-base font-bold text-slate-900 dark:text-white m-0">{{ $cat['title'] }}</h3>
+            <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">{{ $cat['summary'] }}</p>
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              @foreach ($cat['items'] as $skill)
+                <span
+                  class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/80 px-2.5 py-1 text-[11px] font-semibold text-slate-700 dark:text-slate-200">
+                  {{ $skill }}
+                </span>
+              @endforeach
             </div>
+          </article>
+        @endforeach
+      </div>
 
+      @php
+        $stackLogos = [
+          ['name' => 'PHP', 'icon' => 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg'],
+          ['name' => 'Laravel', 'icon' => 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg'],
+          ['name' => 'CodeIgniter 4', 'icon' => 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codeigniter/codeigniter-plain.svg'],
+          ['name' => 'JavaScript', 'icon' => 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg'],
+          ['name' => 'Python', 'icon' => 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg'],
+          ['name' => 'Java', 'icon' => 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg'],
+          ['name' => 'HTML5', 'icon' => 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg'],
+          ['name' => 'CSS3', 'icon' => 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg'],
+          ['name' => 'Tailwind CSS', 'icon' => 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg'],
+          ['name' => 'Bootstrap', 'icon' => 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg'],
+          ['name' => 'MySQL', 'icon' => 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg'],
+          ['name' => 'AWS EC2', 'icon' => 'aws-inline'],
+          ['name' => 'Azure', 'icon' => 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg'],
+          ['name' => 'Ubuntu', 'icon' => 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg'],
+          ['name' => 'Nginx', 'icon' => 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg'],
+          ['name' => 'Docker', 'icon' => 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg'],
+          ['name' => 'Git', 'icon' => 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg'],
+          ['name' => 'Composer', 'icon' => 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/composer/composer-original.svg'],
+          ['name' => 'Node.js', 'icon' => 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg'],
+          ['name' => 'Arduino', 'icon' => 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg'],
+        ];
+      @endphp
+
+      <div class="mt-10" aria-label="Technology stack logos">
+        <div class="text-xs font-bold tracking-[0.14em] uppercase text-slate-500 dark:text-slate-400 mb-4">
+          Technologies &amp; Tools
+        </div>
+        <div class="stack-marquee overflow-hidden py-1 [mask-image:linear-gradient(to_right,transparent,black_5%,black_95%,transparent)]">
+          <div class="stack-marquee-track">
+            <div class="flex items-center gap-3 shrink-0 pr-3">
+              @foreach ($stackLogos as $stack)
+                <div
+                  class="group flex items-center gap-2.5 shrink-0 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 px-3.5 py-2.5 transition-all duration-500 ease-out hover:-translate-y-0.5 hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
+                  @if ($stack['icon'] === 'aws-inline')
+                    <svg class="h-5 w-5 shrink-0 text-amber-500 transition-transform duration-200 group-hover:scale-110" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M6.7 13.8c3.4 2.2 7.7 2.4 11.4.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                      <path d="M16.8 12.8l2 .8-.6 2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                      <text x="12" y="10.5" text-anchor="middle" fill="currentColor" font-size="6.8" font-weight="800" font-family="Inter, Arial, sans-serif">AWS</text>
+                    </svg>
+                  @else
+                    <img src="{{ $stack['icon'] }}" width="20" height="20" loading="lazy" alt="{{ $stack['name'] }} logo"
+                      class="h-5 w-5 shrink-0 object-contain transition-transform duration-200 group-hover:scale-110">
+                  @endif
+                  <span class="text-xs font-semibold text-slate-800 dark:text-slate-200 whitespace-nowrap">{{ $stack['name'] }}</span>
+                </div>
+              @endforeach
+            </div>
+            <div class="flex items-center gap-3 shrink-0 pr-3" aria-hidden="true">
+              @foreach ($stackLogos as $stack)
+                <div
+                  class="group flex items-center gap-2.5 shrink-0 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 px-3.5 py-2.5 transition-all duration-500 ease-out hover:-translate-y-0.5 hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
+                  @if ($stack['icon'] === 'aws-inline')
+                    <svg class="h-5 w-5 shrink-0 text-amber-500 transition-transform duration-200 group-hover:scale-110" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M6.7 13.8c3.4 2.2 7.7 2.4 11.4.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                      <path d="M16.8 12.8l2 .8-.6 2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                      <text x="12" y="10.5" text-anchor="middle" fill="currentColor" font-size="6.8" font-weight="800" font-family="Inter, Arial, sans-serif">AWS</text>
+                    </svg>
+                  @else
+                    <img src="{{ $stack['icon'] }}" width="20" height="20" loading="lazy" alt=""
+                      class="h-5 w-5 shrink-0 object-contain transition-transform duration-200 group-hover:scale-110">
+                  @endif
+                  <span class="text-xs font-semibold text-slate-800 dark:text-slate-200 whitespace-nowrap">{{ $stack['name'] }}</span>
+                </div>
+              @endforeach
+            </div>
           </div>
         </div>
       </div>
     </section>
-    <section id="work" class="shell section work-section reveal">
-      <div class="section-heading">
-        <div class="section-label">02 / Selected work</div>
-        <p>Three systems that show how I approach real operational problems.</p>
+
+    <!-- D. Featured Projects -->
+    <section id="projects" class="shell section reveal border-t border-slate-200 dark:border-slate-800 py-16 md:py-20">
+      <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-4 mb-10">
+        <div>
+          <div class="text-xs font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">03 / Featured
+            Projects</div>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
+            Production Web Systems &amp; Case Studies
+          </h2>
+        </div>
+        <p class="max-w-md text-sm text-slate-600 dark:text-slate-400 m-0">
+          Selected systems demonstrating full-stack architecture, database operations, and live cloud deployment.
+        </p>
       </div>
-      <div class="selected-grid">
-        <article class="project"><a class="project-image" href="https://scholarship.vonessonvergara.me/" target="_blank"
-            rel="noopener noreferrer" title="View live Scholarship Data Profiling system"><img
-              src="{{ asset('images/sdp.png') }}" width="1898" height="866" loading="lazy"
-              alt="Dashboard of the Scholarship Data Profiling System"><span class="live-pill"><span class="live-dot"
-                aria-hidden="true"></span>Live Demo</span></a>
-          <div class="project-meta"><span>01</span><span>Records &amp; analytics</span></div>
-          <h2>Scholarship Data Profiling</h2>
-          <p class="project-lead">A centralized workspace for maintaining scholar records and supporting program
-            monitoring.</p>
-          <dl class="case-study">
-            <div>
-              <dt>Problem</dt>
-              <dd>Scholar information, reporting, and compliance data can be difficult to review when handled across
-                disconnected records.</dd>
+
+      <!-- Top 3 Live Systems -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- Project 1: ScholarSync / Scholarship Data Profiling -->
+        <article
+          class="flex flex-col rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-5 transition-all duration-500 ease-out hover:-translate-y-0.5 hover:border-blue-300 dark:hover:border-blue-800 hover:shadow-md">
+          <a href="https://scholarship.vonessonvergara.me/" target="_blank" rel="noopener noreferrer"
+            title="View live Scholarship Data Profiling system"
+            class="group block overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950">
+            <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
+              <div class="flex items-center gap-1.5" aria-hidden="true">
+                <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+              </div>
+              <span
+                class="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase text-emerald-700 dark:text-emerald-300">
+                <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
+                Live Demo
+              </span>
             </div>
-            <div>
-              <dt>Approach</dt>
-              <dd>Combined structured profiles, reporting tools, and visual analytics in one MySQL-backed system.</dd>
+            <div class="aspect-[16/9] w-full overflow-hidden bg-slate-100 dark:bg-slate-900">
+              <img src="{{ asset('images/sdp.png') }}" width="1898" height="866" loading="lazy"
+                class="h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
+                alt="Dashboard of the Scholarship Data Profiling System">
             </div>
+          </a>
+
+          <div class="mt-4 flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
+            <span>01</span>
+            <span>Records &amp; Analytics</span>
+          </div>
+          <h3 class="mt-1.5 text-lg font-bold tracking-tight text-slate-900 dark:text-white m-0">
+            ScholarSync &amp; Scholarship Profiling
+          </h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+            Centralized scholarship management and profiling workspace for applicant records and compliance monitoring.
+          </p>
+
+          <dl class="mt-4 space-y-2.5 border-t border-slate-200 dark:border-slate-800 pt-3.5 text-xs flex-1">
             <div>
-              <dt>Key features</dt>
-              <dd>Scholar profiles · Reports · Analytics dashboard</dd>
-            </div>
-          </dl>
-          <div class="tag-row"><span>PHP</span><span>MySQL</span><span>Chart.js</span></div>
-          <div class="project-actions"><a class="project-link"
-              href="https://github.com/Vonnnnnnnnn05/Scholarship-Data-Profiling-System" target="_blank"
-              rel="noopener noreferrer">Explore repository ↗</a><a class="project-link project-live-link"
-              href="https://scholarship.vonessonvergara.me/" target="_blank" rel="noopener noreferrer"><span
-                class="live-dot" aria-hidden="true"></span>Live demo ↗</a></div>
-        </article>
-        <article class="project"><a class="project-image" href="https://carwash.vongarces.tech/" target="_blank"
-            rel="noopener noreferrer" title="View live Carwash CRM system"><img src="{{ asset('images/carwash.png') }}"
-              width="1919" height="878" loading="lazy" alt="Interface of the Carwash CRM system"><span
-              class="live-pill"><span class="live-dot" aria-hidden="true"></span>Live Demo</span></a>
-          <div class="project-meta"><span>02</span><span>Customer workflow</span></div>
-          <h2>Carwash CRM</h2>
-          <p class="project-lead">An operational system that keeps customer details, services, and visit history
-            together.</p>
-          <dl class="case-study">
-            <div>
-              <dt>Problem</dt>
-              <dd>Manual customer and transaction records make it harder to follow service history and daily activity.
+              <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Problem</dt>
+              <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                Scholar records, eligibility verification, and compliance reporting were fragmented across disconnected spreadsheets.
               </dd>
             </div>
             <div>
-              <dt>Approach</dt>
-              <dd>Designed a connected workflow around reusable customer records and service transactions.</dd>
+              <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Solution</dt>
+              <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                Built an MVC-structured PHP/Laravel &amp; MySQL platform with Composer dependencies, migrations, and visual analytics.
+              </dd>
             </div>
             <div>
-              <dt>Key features</dt>
-              <dd>Customer records · Transactions · Visit history</dd>
+              <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features</dt>
+              <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                Scholar profiles &middot; Eligibility checker &middot; Reporting &amp; Chart.js analytics
+              </dd>
             </div>
           </dl>
-          <div class="tag-row"><span>PHP</span><span>MySQL</span><span>JavaScript</span></div>
-          <div class="project-actions"><a class="project-link"
-              href="https://github.com/Vonnnnnnnnn05/Carwash-Management-System" target="_blank"
-              rel="noopener noreferrer">Explore repository ↗</a><a class="project-link project-live-link"
-              href="https://carwash.vongarces.tech/" target="_blank" rel="noopener noreferrer"><span class="live-dot"
-                aria-hidden="true"></span>Live demo ↗</a></div>
+
+          <div class="mt-4 flex flex-wrap gap-1.5">
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP / Laravel</span>
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Blade</span>
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Azure</span>
+          </div>
+
+          <div class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
+            <a href="https://github.com/Vonnnnnnnnn05/Scholarship-Data-Profiling-System" target="_blank"
+              rel="noopener noreferrer"
+              class="text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+              GitHub Repository ↗
+            </a>
+            <a href="https://scholarship.vonessonvergara.me/" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-300 hover:underline">
+              <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
+              Live demo ↗
+            </a>
+          </div>
         </article>
-        <article class="project"><a class="project-image" href="https://dentaflow.vonessonvergara.me/" target="_blank"
-            rel="noopener noreferrer" title="View live DentaFlow system"><img src="{{ asset('images/dentaflow.png') }}"
-              width="1024" height="477" loading="lazy"
-              alt="Landing page and interface of the DentaFlow Dental Clinic Management System"><span
-              class="live-pill"><span class="live-dot" aria-hidden="true"></span>Live Demo</span></a>
-          <div class="project-meta"><span>03</span><span>Clinic management</span></div>
-          <h2>DentaFlow</h2>
-          <p class="project-lead">A web-based dental clinic management system that centralizes patient profiles,
-            appointments, treatment records, and billing.</p>
-          <dl class="case-study">
+
+        <!-- Project 2: Carwash CRM -->
+        <article
+          class="flex flex-col rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-5 transition-all duration-500 ease-out hover:-translate-y-0.5 hover:border-blue-300 dark:hover:border-blue-800 hover:shadow-md">
+          <a href="https://carwash.vongarces.tech/" target="_blank" rel="noopener noreferrer"
+            title="View live Carwash CRM system"
+            class="group block overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950">
+            <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
+              <div class="flex items-center gap-1.5" aria-hidden="true">
+                <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+              </div>
+              <span
+                class="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase text-emerald-700 dark:text-emerald-300">
+                <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
+                Live Demo
+              </span>
+            </div>
+            <div class="aspect-[16/9] w-full overflow-hidden bg-slate-100 dark:bg-slate-900">
+              <img src="{{ asset('images/carwash.png') }}" width="1919" height="878" loading="lazy"
+                class="h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
+                alt="Interface of the Carwash CRM system">
+            </div>
+          </a>
+
+          <div class="mt-4 flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
+            <span>02</span>
+            <span>POS &amp; Customer Workflow</span>
+          </div>
+          <h3 class="mt-1.5 text-lg font-bold tracking-tight text-slate-900 dark:text-white m-0">
+            Carwash CRM &amp; Operations
+          </h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+            Operational management system unifying customer records, service transactions, and daily visit tracking.
+          </p>
+
+          <dl class="mt-4 space-y-2.5 border-t border-slate-200 dark:border-slate-800 pt-3.5 text-xs flex-1">
             <div>
-              <dt>Problem</dt>
-              <dd>Dental clinics struggle with scattered paper records, disorganized appointment schedules, and manual
-                payment tracking.</dd>
+              <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Problem</dt>
+              <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                Manual logbooks made it difficult to track repeat customer visits, service packages, and daily revenue.
+              </dd>
             </div>
             <div>
-              <dt>Approach</dt>
-              <dd>Built a centralized administrative web system to manage patient records, appointments, treatments,
-                medical history, and payments in one place.</dd>
+              <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Solution</dt>
+              <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                Engineered a relational PHP &amp; MySQL workflow linking reusable customer profiles to service transactions on AWS EC2.
+              </dd>
             </div>
             <div>
-              <dt>Key features</dt>
-              <dd>Patient profiles · Appointments · Treatment records · Billing</dd>
+              <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features</dt>
+              <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                Customer directory &middot; Service billing &middot; Visit history &amp; reports
+              </dd>
             </div>
           </dl>
-          <div class="tag-row"><span>PHP</span><span>MySQL</span><span>Azure</span><span>Nginx</span></div>
-          <div class="project-actions"><a class="project-link" href="https://github.com/Vonnnnnnnnn05/DentComs"
-              target="_blank" rel="noopener noreferrer">Explore repository ↗</a><a
-              class="project-link project-live-link" href="https://dentaflow.vonessonvergara.me/" target="_blank"
-              rel="noopener noreferrer"><span class="live-dot" aria-hidden="true"></span>Live demo ↗</a></div>
+
+          <div class="mt-4 flex flex-wrap gap-1.5">
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP</span>
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">JavaScript</span>
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">AWS EC2</span>
+          </div>
+
+          <div class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
+            <a href="https://github.com/Vonnnnnnnnn05/Carwash-Management-System" target="_blank"
+              rel="noopener noreferrer"
+              class="text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+              GitHub Repository ↗
+            </a>
+            <a href="https://carwash.vongarces.tech/" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-300 hover:underline">
+              <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
+              Live demo ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 3: DentaFlow -->
+        <article
+          class="flex flex-col rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-5 transition-all duration-500 ease-out hover:-translate-y-0.5 hover:border-blue-300 dark:hover:border-blue-800 hover:shadow-md">
+          <a href="https://dentaflow.vonessonvergara.me/" target="_blank" rel="noopener noreferrer"
+            title="View live DentaFlow system"
+            class="group block overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950">
+            <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
+              <div class="flex items-center gap-1.5" aria-hidden="true">
+                <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+              </div>
+              <span
+                class="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase text-emerald-700 dark:text-emerald-300">
+                <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
+                Live Demo
+              </span>
+            </div>
+            <div class="aspect-[16/9] w-full overflow-hidden bg-slate-100 dark:bg-slate-900">
+              <img src="{{ asset('images/dentaflow.png') }}" width="1024" height="477" loading="lazy"
+                class="h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
+                alt="Interface of the DentaFlow Dental Clinic Management System">
+            </div>
+          </a>
+
+          <div class="mt-4 flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
+            <span>03</span>
+            <span>Clinic Management</span>
+          </div>
+          <h3 class="mt-1.5 text-lg font-bold tracking-tight text-slate-900 dark:text-white m-0">
+            DentaFlow Clinic System
+          </h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+            Web-based dental clinic platform centralizing patient profiles, appointments, treatments, and billing.
+          </p>
+
+          <dl class="mt-4 space-y-2.5 border-t border-slate-200 dark:border-slate-800 pt-3.5 text-xs flex-1">
+            <div>
+              <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Problem</dt>
+              <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                Clinics struggled with scattered paper charts, scheduling conflicts, and manual payment tracking.
+              </dd>
+            </div>
+            <div>
+              <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Solution</dt>
+              <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                Built a centralized administrative web portal deployed on Microsoft Azure &amp; Nginx with structured MySQL schemas.
+              </dd>
+            </div>
+            <div>
+              <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features</dt>
+              <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                Patient records &middot; Appointments &middot; Treatment history &amp; billing
+              </dd>
+            </div>
+          </dl>
+
+          <div class="mt-4 flex flex-wrap gap-1.5">
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP</span>
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Azure</span>
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Nginx</span>
+          </div>
+
+          <div class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
+            <a href="https://github.com/Vonnnnnnnnn05/DentComs" target="_blank" rel="noopener noreferrer"
+              class="text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+              GitHub Repository ↗
+            </a>
+            <a href="https://dentaflow.vonessonvergara.me/" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-300 hover:underline">
+              <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
+              Live demo ↗
+            </a>
+          </div>
         </article>
       </div>
-      <div class="additional-work">
-        <div class="section-heading">
-          <div class="section-label">Additional work</div>
-          <p>Technical services, practical client work, web systems, and hardware prototypes.</p>
+
+      <!-- Additional Systems & Domains Index -->
+      <div class="mt-14 border-t border-slate-200 dark:border-slate-800 pt-10">
+        <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-3 mb-8">
+          <div class="text-xs font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">More Repositories
+            &amp; Live Domains (100+ Total)</div>
+          <p class="text-sm text-slate-600 dark:text-slate-400 m-0">
+            Enterprise POS/inventory systems, API integrations, IoT prototypes, and hosted web applications.
+          </p>
         </div>
 
-        <div class="work-index">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
           <div class="work-group">
-            <h3>Web systems</h3>
+            <h3>Web &amp; API Systems</h3>
             <a href="https://github.com/Vonnnnnnnnn05/CodeIgnighter4-Crud" target="_blank"
-              rel="noopener noreferrer"><span>Product Management System</span><small>CodeIgniter 4 ·
-                MySQL</small><b>↗</b></a>
-            <a href="https://scholarship.vonessonvergara.me/" target="_blank"
-              rel="noopener noreferrer"><span>Scholarship Eligibility Checker</span><small>PHP · MySQL · Live
-                demo</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>Product Management System</span><small>CodeIgniter 4 · MySQL</small><b>↗</b></a>
             <a href="https://github.com/Vonnnnnnnnn05/Weather-API-Integration" target="_blank"
-              rel="noopener noreferrer"><span>Weather Forecasting System</span><small>CodeIgniter 4 ·
-                API</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>Weather &amp; API Integrations</span><small>REST API · JSON</small><b>↗</b></a>
             <a href="https://github.com/Vonnnnnnnnn05/Boarding-House-V2" target="_blank"
-              rel="noopener noreferrer"><span>Boarding House Management</span><small>PHP · MySQL</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>Boarding House Billing</span><small>PHP · MySQL · Bootstrap</small><b>↗</b></a>
             <a href="https://github.com/Vonnnnnnnnn05/Healthworker-Patient-System" target="_blank"
-              rel="noopener noreferrer"><span>Healthcare Management System</span><small>PHP · MySQL</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>Barangay Health &amp; Patient</span><small>PHP · MySQL</small><b>↗</b></a>
             <a href="https://github.com/Vonnnnnnnnn05/cosmetics-Inventory-Management-System" target="_blank"
-              rel="noopener noreferrer"><span>Inventory Management System</span><small>PHP ·
-                Chart.js</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>POS &amp; Inventory Tracking</span><small>PHP · Barcode · Chart.js</small><b>↗</b></a>
           </div>
+
           <div class="work-group">
-            <h3>Arduino &amp; Hardware</h3>
+            <h3>IoT, RFID &amp; Hardware</h3>
             <a href="https://github.com/Vonnnnnnnnn05/RFID-ATTENDANCE-WITH-WEB-UI-AND-DATABASE" target="_blank"
-              rel="noopener noreferrer"><span>RFID Attendance System</span><small>Arduino · RFID ·
-                MySQL</small><b>↗</b></a>
-            <a href="https://github.com/Vonnnnnnnnn05/Arduino-Reaction-Time-Game-With-Web-UI-and-Database"
-              target="_blank" rel="noopener noreferrer"><span>Reaction Time Game</span><small>Arduino · Web UI ·
-                MySQL</small><b>↗</b></a>
-            <a href="https://github.com/Vonnnnnnnnn05/Arduino-Fortune-Teller-With-Web-UI-and-Database" target="_blank"
-              rel="noopener noreferrer"><span>Fortune Teller System</span><small>Arduino · Web UI ·
-                MySQL</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>RFID Attendance System</span><small>Arduino · RFID · MySQL</small><b>↗</b></a>
             <a href="https://github.com/Vonnnnnnnnn05/Motion-Detector-with-Web-Based-UI-and-Database" target="_blank"
-              rel="noopener noreferrer"><span>Motion Detector System</span><small>Arduino · PIR ·
-                MySQL</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>Motion Detector Web UI</span><small>Arduino · PIR · MySQL</small><b>↗</b></a>
             <a href="https://github.com/Vonnnnnnnnn05/Security-System-Using-Keypad-with-Web-UI-and-Database"
-              target="_blank" rel="noopener noreferrer"><span>Keypad Security System</span><small>Arduino · Keypad ·
-                MySQL</small><b>↗</b></a>
+              target="_blank" rel="noopener noreferrer"><span>Keypad Security System</span><small>Arduino · Keypad · MySQL</small><b>↗</b></a>
             <a href="https://github.com/Vonnnnnnnnn05/LDR-System-with-Web-UI-and-Database" target="_blank"
-              rel="noopener noreferrer"><span>LDR Sensor System</span><small>Arduino · LDR ·
-                MySQL</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>LDR Sensor Monitoring</span><small>Arduino · LDR · MySQL</small><b>↗</b></a>
+            <a href="https://github.com/Vonnnnnnnnn05/Arduino-Reaction-Time-Game-With-Web-UI-and-Database"
+              target="_blank" rel="noopener noreferrer"><span>Reaction Time Telemetry</span><small>Arduino · Web UI · MySQL</small><b>↗</b></a>
           </div>
+
           <div class="work-group">
-            <h3>Domains &amp; Hosting</h3>
+            <h3>Live Hosted Domains</h3>
             <a href="https://scholarship.vonessonvergara.me/" target="_blank"
-              rel="noopener noreferrer"><span>scholarship.vonessonvergara.me</span><small>Live · PHP · MySQL ·
-                Azure</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>scholarship.vonessonvergara.me</span><small>Live · PHP · MySQL · Azure</small><b>↗</b></a>
             <a href="https://dentaflow.vonessonvergara.me/" target="_blank"
-              rel="noopener noreferrer"><span>dentaflow.vonessonvergara.me</span><small>Live · Laravel · Nginx ·
-                Azure</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>dentaflow.vonessonvergara.me</span><small>Live · PHP · Nginx · Azure</small><b>↗</b></a>
             <a href="https://carwash.vongarces.tech/" target="_blank"
-              rel="noopener noreferrer"><span>carwash.vongarces.tech</span><small>Live · PHP · MySQL · AWS
-                EC2</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>carwash.vongarces.tech</span><small>Live · PHP · MySQL · AWS EC2</small><b>↗</b></a>
             <a href="https://vonessonvergara.me/" target="_blank"
-              rel="noopener noreferrer"><span>vonessonvergara.me</span><small>Portfolio · AWS EC2 ·
-                Nginx</small><b>↗</b></a>
-          </div>
-          <div class="work-group">
-            <h3>Technical &amp; IT Services</h3>
-            <a href="#experience" class="work-service-item"><span>Reformatting Windows</span><small>OS Clean Install ·
-                Recovery</small><b>View ↘</b></a>
-            <a href="#experience" class="work-service-item"><span>Microsoft Office Setup</span><small>Download &amp;
-                Activation</small><b>View ↘</b></a>
-            <a href="#experience" class="work-service-item"><span>Web Prototyping</span><small>HTML · CSS · JS ·
-                Bootstrap · Tailwind</small><b>View ↘</b></a>
+              rel="noopener noreferrer"><span>vonessonvergara.me</span><small>Portfolio · AWS EC2 · Nginx</small><b>↗</b></a>
           </div>
         </div>
       </div>
     </section>
-    <section id="experience" class="shell section reveal">
-      <div class="section-label">03 / Experience &amp; education</div>
-      <div class="resume-grid">
+
+    <!-- F. Cloud & DevOps Section -->
+    <section id="cloud-devops" class="shell section reveal border-t border-slate-200 dark:border-slate-800 py-16 md:py-20">
+      <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-4 mb-10">
         <div>
-          <h2>Experience</h2>
-          <ol class="timeline">
-            <li>
-              <h3>Encoder / Inventory Manager</h3>
-              <p>Alocada Enterprises</p>
-              <span>Managed inventory data and improved stock-management workflows through digital tools.</span>
-              <div class="leadership-gallery">
-                <div class="leadership-gallery-heading"><strong>Inventory data operations</strong><span>Encode · Verify
-                    · Label</span></div>
-                <div class="encoding-photos">
-                  <figure><img src="{{ asset('encoding/3e722534-94c3-49df-983e-1b0d50a564e6.jpg') }}" width="950"
-                      height="1920" loading="lazy"
-                      alt="Inventory master list with product descriptions and prices being encoded"></figure>
-                  <figure><img src="{{ asset('encoding/437ce2a5-4f83-4c12-89d6-4c4228d42acf.jpg') }}" width="950"
-                      height="1920" loading="lazy"
-                      alt="Product inventory and barcode data being verified in a spreadsheet"></figure>
-                  <figure><img src="{{ asset('encoding/4b063139-381c-4c83-81e0-e0362e49c835.jpg') }}" width="950"
-                      height="1920" loading="lazy" alt="Product records displayed in inventory management software">
-                  </figure>
-                  <figure><img src="{{ asset('encoding/6e092d96-e090-48fd-a9b0-a52dba3f642f.jpg') }}" width="950"
-                      height="1920" loading="lazy"
-                      alt="Hardware inventory item codes, prices, and descriptions in a spreadsheet"></figure>
-                  <figure><img src="{{ asset('encoding/9437138e-c6fe-4bd7-b8bf-177586fd13e7.jpg') }}" width="950"
-                      height="1920" loading="lazy" alt="Barcode label being prepared from encoded product information">
-                  </figure>
-                </div>
-              </div>
-            </li>
-            <li>
-              <h3>System Developer</h3>
-              <p>Independent projects</p>
-              <span>Designed custom web-based management systems and hardware-integrated solutions.</span>
-              <div class="leadership-gallery">
-                <div class="leadership-gallery-heading"><strong>Development in practice</strong><span>Build · Test ·
-                    Iterate</span></div>
-                <div class="leadership-photos">
-                  <figure><img src="{{ asset('developer/developer.jpg') }}" width="1536" height="2048" loading="lazy"
-                      alt="Von developing a software project on a laptop"></figure>
-                  <figure><img src="{{ asset('developer/download%20(2).jpg') }}" width="1536" height="2048"
-                      loading="lazy" alt="A dual-screen development workspace with source code open"></figure>
-                  <figure><img src="{{ asset('developer/image.png') }}" width="3024" height="4032" loading="lazy"
-                      alt="Von working on a laptop while away from his usual workspace"></figure>
-                </div>
-              </div>
-            </li>
-            <li class="timeline-it-services">
-              <h3>IT Support &amp; Technical Services</h3>
-              <p>Freelance &amp; Client Projects</p>
-              <span>Delivered practical technical solutions including reformatting Windows,
-                activation or download of Microsoft Office, and web prototyping.</span>
-              <div class="leadership-gallery it-services-gallery">
-                <div class="leadership-gallery-heading it-services-heading"><strong>Additional works in
-                    practice</strong></div>
-                <div class="leadership-photos additional-works-photos">
-                  <figure><img src="{{ asset('images/additional/windows-reformat.png') }}" width="1024" height="768"
-                      loading="lazy" alt="Reformatting Windows, driver setup, and Microsoft Office installation">
-                  </figure>
-                  <figure><img src="{{ asset('images/additional/server-prototyping.png') }}" width="1024" height="768"
-                      loading="lazy"
-                      alt="Web prototyping on multi-display setup with HTML, CSS, JavaScript, Bootstrap, and Tailwind CSS">
-                  </figure>
-                </div>
-                <div class="additional-works-list">
-                  <div class="work-detail-item">
-                    <strong>Reformatting Windows</strong>
-                    <span>Clean OS installation, recovery &amp; driver setup</span>
-                  </div>
-                  <div class="work-detail-item">
-                    <strong>Microsoft Office Suite</strong>
-                    <span>Download, productivity setup &amp; activation</span>
-                  </div>
-                  <div class="work-detail-item">
-                    <strong>Web Prototyping</strong>
-                    <span>HTML, CSS, JS, Bootstrap &amp; Tailwind</span>
-                  </div>
-                </div>
-              </div>
-            </li>
-          </ol>
+          <div class="text-xs font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">04 / Cloud &amp;
+            DevOps</div>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
+            Infrastructure, Linux Servers &amp; Application Deployment
+          </h2>
         </div>
-        <div>
-          <h2>Education</h2>
-          <ol class="timeline">
-            <li>
-              <h3>BS Information Technology</h3>
-              <p>Sultan Kudarat State University</p>
-              <span>Current student; recognized on the Dean's List and President's List.</span>
-            </li>
-            <li>
-              <h3>STEM Track, With Honors</h3>
-              <p>Sto. Niño National High School</p>
-              <span>Built a foundation in analytical thinking and technical problem-solving.</span>
-            </li>
-          </ol>
-          <div class="education-gallery">
-            <div class="education-gallery-heading">
-              <h3>Academic recognition</h3><span>Dean’s List · President’s List</span>
-            </div>
-            <div class="education-photos">
-              <figure class="education-photo education-photo-featured"><img
-                  src="{{ asset('education/photo_2026-01-18_14-28-47.jpg') }}" width="1920" height="2560" loading="lazy"
-                  alt="Von holding President's List certificates at the university academic recognition ceremony">
-              </figure>
-              <figure class="education-photo"><img src="{{ asset('education/photo_2026-08-07_17-30-48.jpg') }}"
-                  width="1920" height="2560" loading="lazy"
-                  alt="President's List certificates and university academic recognition program"></figure>
-              <figure class="education-photo"><img src="{{ asset('education/photo_2026-01-18_14-28-44.jpg') }}"
-                  width="1920" height="2560" loading="lazy"
-                  alt="Von showing an academic honor ribbon and recognition certificates"></figure>
-              <figure class="education-photo"><img src="{{ asset('education/download%20(1).jpg') }}" width="960"
-                  height="1280" loading="lazy"
-                  alt="Von holding two academic certificates outside the university administration building"></figure>
-              <figure class="education-photo"><img src="{{ asset('education/download.jpg') }}" width="960" height="1280"
-                  loading="lazy" alt="Von holding an academic certificate on the university campus"></figure>
-            </div>
+        <p class="max-w-md text-sm text-slate-600 dark:text-slate-400 m-0">
+          Hands-on deployment, server administration, and container workflows from my Cloud &amp; DevOps practice.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-6">
+          <p class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400 m-0">
+            CLOUD HOSTING &amp; LINUX
+          </p>
+          <h3 class="mt-2 text-base font-bold text-slate-900 dark:text-white m-0">
+            AWS EC2, Azure &amp; Ubuntu Server
+          </h3>
+          <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+            Hosted and maintained client and personal web applications on cloud virtual machines. Administered remote
+            servers via SSH and Linux CLI, managed services, and configured DNS / A records for custom domains.
+          </p>
+          <div class="mt-4 flex flex-wrap gap-1.5">
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">AWS EC2</span>
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Azure</span>
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">SSH</span>
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">DNS</span>
           </div>
-          <ol class="timeline team-leader-timeline">
-            <li>
-              <h3>Team Leader</h3>
-              <p>Academic projects</p>
-              <span>Coordinated school development teams across software and hardware work.</span>
-              <div class="leadership-gallery">
-                <div class="capstone-lead-wrap">
-                  <figure class="capstone-lead-figure"><img src="{{ asset('team_leader/team_leader.jpg') }}"
-                      width="2048" height="1152" loading="lazy"
-                      alt="Von and his project team after successfully completing their capstone defense"></figure>
-                </div>
-                <div class="capstone-sub-container">
-                  <div class="leadership-photos capstone-subphotos">
-                    <figure><img src="{{ asset('team_leader/team_leader2.jpg') }}" width="960" height="1280"
-                        loading="lazy"
-                        alt="Von holding a laptop displaying the word Defended after the capstone presentation">
-                    </figure>
-                    <figure><img src="{{ asset('team_leader/team_leader3.jpg') }}" width="960" height="1280"
-                        loading="lazy" alt="Von standing beside the successful capstone defense presentation screen">
-                    </figure>
-                  </div>
-                </div>
-              </div>
-            </li>
-          </ol>
-        </div>
+        </article>
+
+        <article class="rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-6">
+          <p class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400 m-0">
+            WEB SERVERS &amp; RUNTIME
+          </p>
+          <h3 class="mt-2 text-base font-bold text-slate-900 dark:text-white m-0">
+            Nginx, PHP-FPM &amp; Git Workflows
+          </h3>
+          <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+            Configured Nginx virtual hosts, reverse proxies, and PHP-FPM pools for dynamic PHP/Laravel applications.
+            Managed production updates via Git repository cloning and pulls, Composer dependencies, and environment configs.
+          </p>
+          <div class="mt-4 flex flex-wrap gap-1.5">
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Nginx</span>
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP-FPM</span>
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Git</span>
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Composer</span>
+          </div>
+        </article>
+
+        <article class="rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-6">
+          <p class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400 m-0">
+            CONTAINERS &amp; DATABASES
+          </p>
+          <h3 class="mt-2 text-base font-bold text-slate-900 dark:text-white m-0">
+            Docker Compose &amp; Multi-Service Stacks
+          </h3>
+          <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+            Built and ran multi-service containerized application environments, including Nginx and MySQL, using Docker
+            Compose to eliminate local XAMPP dependencies and keep development and deployment consistent.
+          </p>
+          <div class="mt-4 flex flex-wrap gap-1.5">
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Docker</span>
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Docker Compose</span>
+            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
+          </div>
+        </article>
       </div>
     </section>
-    <section id="contact" class="contact-section reveal">
-      <div class="shell contact-inner">
-        <div>
-          <p class="eyebrow">04 / Contact</p>
-          <h2>Let’s build something useful.</h2>
+
+    <!-- E & G. Technical Experience & Professional Journey (Branching Zigzag) -->
+    <section id="experience" class="shell section reveal border-t border-slate-200 dark:border-slate-800 py-16 md:py-20">
+      <div class="text-xs font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">05 / Technical
+        Experience &amp; Journey</div>
+      <div class="mt-3 mb-6">
+        <h2 class="text-2xl md:text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-100 m-0">
+          Experience, Projects &amp; Education
+        </h2>
+      </div>
+
+      <div class="relative space-y-8 pl-6 border-l border-slate-300 dark:border-slate-700 md:pl-0 md:border-l-0 md:before:content-[''] md:before:absolute md:before:left-1/2 md:before:top-4 md:before:bottom-4 md:before:w-px md:before:-translate-x-1/2 md:before:bg-slate-300 dark:md:before:bg-slate-700">
+        <!-- Entry 1 (Odd: Card Left, Media Right on md+) -->
+        <article class="relative grid grid-cols-1 md:grid-cols-2 items-center gap-6 md:gap-14 lg:gap-16 py-2">
+          <span class="absolute -left-[30.5px] top-8 md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 h-3.5 w-3.5 rounded-full border-2 border-blue-600 dark:border-blue-400 bg-white dark:bg-[#0b1120] z-10 shadow-sm" aria-hidden="true"></span>
+          <span class="hidden md:block absolute right-1/2 top-1/2 -translate-y-1/2 w-6 lg:w-8 h-px bg-slate-300 dark:bg-slate-700" aria-hidden="true"></span>
+          <div class="order-last md:order-first rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">01 &bull; Software Development</span>
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300">2022 – Present</span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
+              Full-Stack &amp; Project-Based Developer
+            </h3>
+            <p class="mt-0.5 text-sm font-medium text-slate-500 dark:text-slate-400 m-0">
+              Independent &amp; Client-Focused Systems
+            </p>
+            <ul class="mt-3.5 space-y-2 list-none p-0 m-0 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
+                <span>Built database-driven web applications and REST APIs using PHP, Laravel, CodeIgniter 4, JavaScript, and MySQL.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
+                <span>Deployed and maintained production apps on Ubuntu cloud servers with Nginx, PHP-FPM, Docker, and Git.</span>
+              </li>
+            </ul>
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Laravel</span>
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">CodeIgniter 4</span>
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Nginx</span>
+            </div>
+          </div>
+          <figure class="order-first md:order-last m-0 mx-auto max-w-[400px] aspect-[4/3] w-full overflow-hidden rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm bg-slate-100 dark:bg-slate-900">
+            <img src="{{ asset('developer/download%20(2).jpg') }}" width="1536" height="2048" loading="lazy"
+              class="w-full h-full object-cover transition-transform duration-700 ease-out hover:scale-[1.02]"
+              alt="Dual-screen software development workspace with application code open">
+          </figure>
+        </article>
+
+        <!-- Entry 2 (Even: Media Left, Card Right on md+) -->
+        <article class="relative grid grid-cols-1 md:grid-cols-2 items-center gap-6 md:gap-14 lg:gap-16 py-2">
+          <span class="absolute -left-[30.5px] top-8 md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 h-3.5 w-3.5 rounded-full border-2 border-blue-600 dark:border-blue-400 bg-white dark:bg-[#0b1120] z-10 shadow-sm" aria-hidden="true"></span>
+          <span class="hidden md:block absolute left-1/2 top-1/2 -translate-y-1/2 w-6 lg:w-8 h-px bg-slate-300 dark:bg-slate-700" aria-hidden="true"></span>
+          <div class="order-last md:order-last rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">02 &bull; Operations &amp; Data</span>
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300">Retail Systems</span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
+              Encoder / Inventory Manager
+            </h3>
+            <p class="mt-0.5 text-sm font-medium text-slate-500 dark:text-slate-400 m-0">
+              Alocada Enterprises
+            </p>
+            <ul class="mt-3.5 space-y-2 list-none p-0 m-0 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
+                <span>Audited and maintained product master lists, pricing sheets, and stock-control records in digital inventory tools.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
+                <span>Verified SKUs, reconciled stock discrepancies, and standardized barcode labeling workflows for daily operations.</span>
+              </li>
+            </ul>
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Inventory Control</span>
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Data Auditing</span>
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Barcode Labeling</span>
+            </div>
+          </div>
+          <figure class="order-first md:order-first m-0 mx-auto max-w-[400px] aspect-[4/3] w-full overflow-hidden rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm bg-slate-100 dark:bg-slate-900">
+            <img src="{{ asset('encoding/inventory-management.jpg') }}" width="506" height="1024" loading="lazy"
+              class="w-full h-full object-cover object-[center_35%] transition-transform duration-700 ease-out hover:scale-[1.02]"
+              alt="MAINSITE Inventory Management software displaying Search Product records and product IDs">
+          </figure>
+        </article>
+
+        <!-- Entry 3 (Odd: Card Left, Media Right on md+) -->
+        <article class="relative grid grid-cols-1 md:grid-cols-2 items-center gap-6 md:gap-14 lg:gap-16 py-2">
+          <span class="absolute -left-[30.5px] top-8 md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 h-3.5 w-3.5 rounded-full border-2 border-blue-600 dark:border-blue-400 bg-white dark:bg-[#0b1120] z-10 shadow-sm" aria-hidden="true"></span>
+          <span class="hidden md:block absolute right-1/2 top-1/2 -translate-y-1/2 w-6 lg:w-8 h-px bg-slate-300 dark:bg-slate-700" aria-hidden="true"></span>
+          <div class="order-last md:order-first rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">03 &bull; Cloud &amp; Systems</span>
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300">Infrastructure</span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
+              IT Support &amp; Application Hosting
+            </h3>
+            <p class="mt-0.5 text-sm font-medium text-slate-500 dark:text-slate-400 m-0">
+              Client &amp; Personal Infrastructure
+            </p>
+            <ul class="mt-3.5 space-y-2 list-none p-0 m-0 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
+                <span>Hosted and configured live web applications, including the UP Cebu webpage, on Azure, AWS EC2, and GitHub Pages.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
+                <span>Delivered workstation OS provisioning, driver setup, and responsive web prototyping with Bootstrap and Tailwind CSS.</span>
+              </li>
+            </ul>
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">AWS EC2</span>
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Azure</span>
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">OS Provisioning</span>
+            </div>
+          </div>
+          <figure class="order-first md:order-last m-0 mx-auto max-w-[400px] aspect-[4/3] w-full overflow-hidden rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm bg-slate-100 dark:bg-slate-900">
+            <img src="{{ asset('images/additional/server-prototyping.png') }}" width="1024" height="768" loading="lazy"
+              class="w-full h-full object-cover transition-transform duration-700 ease-out hover:scale-[1.02]"
+              alt="Multi-display web prototyping and server configuration environment">
+          </figure>
+        </article>
+
+        <!-- Entry 4 (Even: Media Left, Card Right on md+) -->
+        <article class="relative grid grid-cols-1 md:grid-cols-2 items-center gap-6 md:gap-14 lg:gap-16 py-2">
+          <span class="absolute -left-[30.5px] top-8 md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 h-3.5 w-3.5 rounded-full border-2 border-blue-600 dark:border-blue-400 bg-white dark:bg-[#0b1120] z-10 shadow-sm" aria-hidden="true"></span>
+          <span class="hidden md:block absolute left-1/2 top-1/2 -translate-y-1/2 w-6 lg:w-8 h-px bg-slate-300 dark:bg-slate-700" aria-hidden="true"></span>
+          <div class="order-last md:order-last rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">04 &bull; Project Leadership</span>
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300">Capstone Delivery</span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
+              Development Team Lead
+            </h3>
+            <p class="mt-0.5 text-sm font-medium text-slate-500 dark:text-slate-400 m-0">
+              Software &amp; Hardware Capstone Delivery
+            </p>
+            <ul class="mt-3.5 space-y-2 list-none p-0 m-0 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
+                <span>Led cross-functional engineering teams across backend architecture, relational schemas, and IoT hardware integration.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
+                <span>Coordinated GitHub workflows, sprint milestones, and technical documentation through successful panel defense.</span>
+              </li>
+            </ul>
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">System Architecture</span>
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">GitHub Workflows</span>
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Team Lead</span>
+            </div>
+          </div>
+          <figure class="order-first md:order-first m-0 mx-auto max-w-[420px] aspect-[16/10] w-full overflow-hidden rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm bg-slate-100 dark:bg-slate-900">
+            <img src="{{ asset('team_leader/team_leader.jpg') }}" width="2048" height="1152" loading="lazy"
+              class="w-full h-full object-cover object-center transition-transform duration-700 ease-out hover:scale-[1.02]"
+              alt="Von Esson Vergara and his project team after completing system defense">
+          </figure>
+        </article>
+
+        <!-- Entry 5 (Odd: Card Left, Media Right on md+) -->
+        <article class="relative grid grid-cols-1 md:grid-cols-2 items-center gap-6 md:gap-14 lg:gap-16 py-2">
+          <span class="absolute -left-[30.5px] top-8 md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 h-3.5 w-3.5 rounded-full border-2 border-blue-600 dark:border-blue-400 bg-white dark:bg-[#0b1120] z-10 shadow-sm" aria-hidden="true"></span>
+          <span class="hidden md:block absolute right-1/2 top-1/2 -translate-y-1/2 w-6 lg:w-8 h-px bg-slate-300 dark:bg-slate-700" aria-hidden="true"></span>
+          <div class="order-last md:order-first rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">05 &bull; Higher Education</span>
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300">2022 – Present</span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
+              BS Information Technology
+            </h3>
+            <p class="mt-0.5 text-sm font-medium text-slate-500 dark:text-slate-400 m-0">
+              Sultan Kudarat State University
+            </p>
+            <ul class="mt-3.5 space-y-2 list-none p-0 m-0 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
+                <span>Specialized in software engineering, relational database design, networking, and Linux systems administration.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
+                <span>Consistently recognized on the Dean’s List and President’s List while deploying live institutional web systems.</span>
+              </li>
+            </ul>
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Dean’s List</span>
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">President’s List</span>
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Full-Stack</span>
+            </div>
+          </div>
+          <figure class="order-first md:order-last m-0 mx-auto max-w-[400px] aspect-[4/3] w-full overflow-hidden rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm bg-slate-100 dark:bg-slate-900">
+            <img src="{{ asset('education/photo_2026-01-18_14-28-47.jpg') }}" width="1920" height="2560" loading="lazy"
+              class="w-full h-full object-cover object-[center_72%] transition-transform duration-700 ease-out hover:scale-[1.02]"
+              alt="Von holding President's List certificates at the university academic recognition ceremony">
+          </figure>
+        </article>
+
+        <!-- Entry 6 (Even: Media Left, Card Right on md+) -->
+        <article class="relative grid grid-cols-1 md:grid-cols-2 items-center gap-6 md:gap-14 lg:gap-16 py-2">
+          <span class="absolute -left-[30.5px] top-8 md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 h-3.5 w-3.5 rounded-full border-2 border-blue-600 dark:border-blue-400 bg-white dark:bg-[#0b1120] z-10 shadow-sm" aria-hidden="true"></span>
+          <span class="hidden md:block absolute left-1/2 top-1/2 -translate-y-1/2 w-6 lg:w-8 h-px bg-slate-300 dark:bg-slate-700" aria-hidden="true"></span>
+          <div class="order-last md:order-last rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">06 &bull; Secondary Education</span>
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300">With Honors</span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
+              STEM Track, With Honors
+            </h3>
+            <p class="mt-0.5 text-sm font-medium text-slate-500 dark:text-slate-400 m-0">
+              Sto. Niño National High School
+            </p>
+            <ul class="mt-3.5 space-y-2 list-none p-0 m-0 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
+                <span>Completed the Science, Technology, Engineering, and Mathematics (STEM) strand with academic honors.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
+                <span>Built a strong analytical foundation in mathematics, logic, and technical problem-solving for software engineering.</span>
+              </li>
+            </ul>
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">STEM</span>
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">With Honors</span>
+              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Analytical Logic</span>
+            </div>
+          </div>
+          <figure class="order-first md:order-first m-0 mx-auto max-w-[290px] aspect-[4/5] w-full overflow-hidden rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm bg-slate-100 dark:bg-slate-900">
+            <img src="{{ asset('education/stem-graduate.jpg') }}" width="768" height="1024" loading="lazy"
+              class="w-full h-full object-cover object-center transition-transform duration-700 ease-out hover:scale-[1.02]"
+              alt="Von Esson Vergara at his Sto. Niño National High School STEM graduation holding his diploma and honors medals">
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <!-- H. Contact Section -->
+    <section id="contact" class="contact-section reveal bg-[#0f172a] text-white py-20">
+      <div class="shell grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
+        <div class="lg:col-span-7">
+          <p class="text-xs font-bold tracking-[0.14em] uppercase text-blue-400 m-0">06 / Contact</p>
+          <h2 class="mt-4 text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[0.95] text-white m-0">
+            Let’s build something reliable.
+          </h2>
+          <p class="mt-4 text-xs sm:text-sm text-slate-400 m-0">
+            Sto. Niño, South Cotabato, Philippines &middot; 0948-244-4339
+          </p>
         </div>
-        <div>
-          <p>I’m open to opportunities, collaboration, and conversations about web systems and hardware projects.</p><a
-            class="button button-light" href="mailto:von.vergara.399@gmail.com">Email Von ↗</a>
+        <div class="lg:col-span-5 space-y-6">
+          <p class="text-slate-300 leading-relaxed m-0">
+            Open to Full-Stack Developer, Backend Developer, and Cloud/DevOps opportunities, as well as technical
+            collaborations and web system builds.
+          </p>
+          <div class="flex flex-wrap items-center gap-3">
+            <a class="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-bold text-slate-900 transition-all hover:bg-blue-50 hover:-translate-y-0.5"
+              href="mailto:von.vergara.399@gmail.com">
+              <span>Email Von</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <button type="button" id="copy-email-btn" data-email="von.vergara.399@gmail.com"
+              class="inline-flex items-center gap-2 rounded-lg border border-slate-700 bg-slate-800/80 px-5 py-3 text-sm font-semibold text-slate-100 transition-all hover:border-blue-400 hover:bg-slate-800 cursor-pointer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span id="copy-email-label">Copy Email</span>
+            </button>
+          </div>
         </div>
       </div>
     </section>
   </main>
-  <footer class="site-footer">
-    <div class="shell"><span>© 2026 Von Esson Vergara</span>
-      <div><a href="mailto:von.vergara.399@gmail.com">Email</a><a href="https://github.com/Vonnnnnnnnn05"
-          target="_blank" rel="noopener noreferrer">GitHub</a><a
-          href="https://ph.linkedin.com/in/von-esson-vergara-8454063b8" target="_blank"
-          rel="noopener noreferrer">LinkedIn</a></div>
+
+  <footer class="site-footer border-t border-slate-200 dark:border-slate-800 py-6 text-xs text-slate-500 dark:text-slate-400">
+    <div class="shell flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <span>© 2026 Von Esson A. Vergara</span>
+      <div class="flex items-center gap-5">
+        <a href="mailto:von.vergara.399@gmail.com" class="hover:text-slate-900 dark:hover:text-white">Email</a>
+        <a href="https://github.com/Vonnnnnnnnn05" target="_blank" rel="noopener noreferrer"
+          class="hover:text-slate-900 dark:hover:text-white">GitHub</a>
+        <a href="https://ph.linkedin.com/in/von-esson-vergara-8454063b8" target="_blank" rel="noopener noreferrer"
+          class="hover:text-slate-900 dark:hover:text-white">LinkedIn</a>
+      </div>
     </div>
   </footer>
+
   <button class="back-to-top" type="button" aria-label="Back to top"><svg width="24" height="24" viewBox="0 0 24 24"
       fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
       <polyline points="18 15 12 9 6 15" />
     </svg></button>
-  <script src="{{ asset('script.js?v=27') }}"></script>
+  <script src="{{ asset('script.js?v=30') }}"></script>
 </body>
 
 </html>
