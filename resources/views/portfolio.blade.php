@@ -19,7 +19,7 @@
   <meta name="theme-color" content="#ffffff">
   <script>try { const t = localStorage.getItem('portfolio-theme'); document.documentElement.dataset.theme = t === 'dark' ? 'dark' : 'light' } catch (e) { }</script>
   <link rel="manifest" href="{{ asset('manifest.json?v=3') }}">
-  <link rel="icon" type="image/svg+xml" href="{{ asset('favicon.svg?v=3') }}">
+  <link rel="icon" type="image/svg+xml" href="{{ asset('favicon.svg?v=4') }}">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('images/favicon-32x32.png?v=3') }}">
   <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('images/favicon-16x16.png?v=3') }}">
   <link rel="icon" type="image/png" sizes="192x192" href="{{ asset('images/vt-logo-badge.png?v=3') }}">
@@ -175,22 +175,21 @@
     </div>
     <div class="splash-container">
       <div class="splash-badge-wrap">
-        <div class="splash-pulse-rings">
-          <div class="splash-ring-wave splash-ring-wave-1"></div>
-          <div class="splash-ring-wave splash-ring-wave-2"></div>
-        </div>
-        <div class="splash-orbit-outer"></div>
-        <div class="splash-orbit-inner"></div>
-        <div class="splash-logo-core">
-          <img src="{{ asset('images/vt-logo-dark.png?v=5') }}" alt="Von Tech Logo" class="splash-logo-image"
-            width="112" height="112">
+        <div class="splash-logo-core" style="border-radius: 22px; overflow: hidden; background: transparent; box-shadow: none;">
+          <svg width="104" height="104" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Von Esson Vergara Logo">
+            <rect x="2" y="2" width="60" height="60" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+            <path d="M13 18L25.5 46L38 18" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M38 20H52" stroke="#3b82f6" stroke-width="5.5" stroke-linecap="round"/>
+            <path d="M45 20V46" stroke="#3b82f6" stroke-width="5.5" stroke-linecap="round"/>
+          </svg>
         </div>
       </div>
       <div class="splash-text-group">
-        <div class="splash-title">
-          <span class="brand-von">VON</span><span class="brand-tech">TECH</span>
+        <div class="splash-title" style="white-space: nowrap; display: flex; align-items: center; justify-content: center; gap: 0.45em; font-size: clamp(1.25rem, 2.8vw, 1.75rem); letter-spacing: 0.14em;">
+          <span class="brand-von">VON ESSON</span>
+          <span class="brand-tech" style="color: #2563eb;">VERGARA</span>
         </div>
-        <p class="splash-caption">VON ESSON VERGARA &bull; FULL-STACK &bull; CLOUD</p>
+        <p class="splash-caption">FULL-STACK DEVELOPER &bull; CLOUD &amp; DEVOPS</p>
       </div>
       <div class="splash-progress-container">
         <div class="splash-progress-track">
@@ -216,9 +215,15 @@
   <!-- Sticky Navigation -->
   <header class="site-header sticky top-0 z-40 border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-[#0b1120]/95 backdrop-blur">
     <div class="shell nav-wrap">
-      <a href="#top" class="wordmark" aria-label="Von Esson Vergara - Home">
-        <img src="{{ asset('images/vt-logo-badge.png?v=3') }}" alt="Von Tech Logo" class="nav-brand-icon" width="36"
-          height="36">
+      <a href="#top" class="wordmark group inline-flex items-center gap-2.5 no-underline" aria-label="Von Esson Vergara - Home">
+        <span class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#0f172a] dark:bg-slate-800 border border-slate-800 dark:border-slate-700 shadow-sm transition-transform duration-300 group-hover:scale-105">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4.5 6.5L9.5 17.5L14.5 6.5" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M14.5 7.5H20" stroke="#3b82f6" stroke-width="2.3" stroke-linecap="round"/>
+            <path d="M17.25 7.5V17.5" stroke="#3b82f6" stroke-width="2.3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="text-sm font-extrabold tracking-tight text-slate-900 dark:text-white leading-none">VON ESSON VERGARA</span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" class="site-nav" aria-label="Main navigation">
