@@ -297,10 +297,15 @@
           </ul>
         </div>
         <div class="lg:col-span-5 order-first lg:order-last">
-          <figure class="mx-auto lg:ml-auto lg:mr-0 w-full max-w-[260px] sm:max-w-[300px] lg:max-w-[340px] aspect-square overflow-hidden rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-900 shadow-md m-0">
+          <figure class="group relative mx-auto lg:ml-auto lg:mr-0 w-full max-w-[260px] sm:max-w-[300px] lg:max-w-[340px] aspect-square overflow-hidden rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-900 shadow-md m-0">
             <img src="{{ asset('image.png') }}" width="1024" height="1055"
-              class="w-full h-full object-cover object-top block grayscale hover:grayscale-0 transition-all duration-500"
+              class="w-full h-full object-cover object-top block grayscale group-hover:grayscale-0 transition-all duration-700 ease-out"
               alt="Portrait of Von Esson A. Vergara">
+            @if (file_exists(public_path('image-doom.png')))
+              <img src="{{ asset('image-doom.png') }}" width="1024" height="1055"
+                class="absolute inset-0 w-full h-full object-cover object-top opacity-0 group-hover:opacity-100 transition-opacity duration-700 ease-out pointer-events-none"
+                alt="Portrait of Von Esson A. Vergara as Victor Von Doom">
+            @endif
           </figure>
         </div>
       </div>
@@ -767,9 +772,9 @@
                     </span>
                   </div>
                   <div class="w-full overflow-hidden bg-white dark:bg-slate-950">
-                    <img src="{{ asset('images/barangay-health.png') }}" width="1024" height="474" loading="lazy"
+                    <img src="{{ asset('images/barangay-health.jpg') }}" width="1024" height="472" loading="lazy"
                       class="w-full h-auto block object-contain transition-transform duration-700 ease-out group-hover:scale-[1.02]"
-                      alt="Admin Dashboard of the Barangay Health Management System">
+                      alt="Barangay Health Center Community Health Portal">
                   </div>
                 </a>
 
