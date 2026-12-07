@@ -11,8 +11,9 @@ use Illuminate\Support\Facades\Log;
 class GitHubActivityController extends Controller
 {
     private const USERNAME = 'Vonnnnnnnnn05';
-    private const CACHE_KEY = 'github_activity_data_v1';
-    private const CACHE_TTL = 3600; // 1 hour
+    private const RAW_JSON_URL = 'https://raw.githubusercontent.com/Vonnnnnnnnn05/Portfolio/main/public/data/github-contributions.json';
+    private const CACHE_KEY = 'github_activity_data_v3';
+    private const CACHE_TTL = 60; // 1 minute for near-realtime updates
 
     public function __invoke(Request $request): JsonResponse
     {
@@ -31,15 +32,61 @@ class GitHubActivityController extends Controller
 
     private function fetchGitHubData(): array
     {
-        $contributionsData = $this->fetchContributions();
+        $contributionsData = $this->fetchFromRepositoryJson()
+            ?? $this->fetchFromLocalJson()
+            ?? $this->fetchContributions();
 
         return [
             'username' => self::USERNAME,
             'profile_url' => 'https://github.com/' . self::USERNAME,
             'totals' => $contributionsData['totals'],
             'contributions' => $contributionsData['contributions'],
-            'fetched_at' => now()->toIso8601String(),
+            'fetched_at' => $contributionsData['fetched_at'] ?? now()->toIso8601String(),
         ];
+    }
+
+    private function fetchFromRepositoryJson(): ?array
+    {
+        try {
+            $response = Http::timeout(4)->get(self::RAW_JSON_URL);
+            if ($response->successful()) {
+                $json = $response->json();
+                if (! empty($json['contributions']) && ! empty($json['totals'])) {
+                    return [
+                        'totals' => $json['totals'],
+                        'contributions' => $json['contributions'],
+                        'fetched_at' => $json['fetched_at'] ?? null,
+                    ];
+                }
+            }
+        } catch (\Throwable $e) {
+            Log::info('GitHub raw repository JSON unavailable: ' . $e->getMessage());
+        }
+
+        return null;
+    }
+
+    private function fetchFromLocalJson(): ?array
+    {
+        $path = public_path('data/github-contributions.json');
+        if (! is_file($path)) {
+            return null;
+        }
+
+        try {
+            $json = json_decode(file_get_contents($path), true, 512, JSON_THROW_ON_ERROR);
+            if (! empty($json['contributions']) && ! empty($json['totals'])) {
+                return [
+                    'totals' => $json['totals'],
+                    'contributions' => $json['contributions'],
+                    'fetched_at' => $json['fetched_at'] ?? null,
+                ];
+            }
+        } catch (\Throwable $e) {
+            Log::warning('Failed to parse local github-contributions.json: ' . $e->getMessage());
+        }
+
+        return null;
     }
 
     private function fetchContributions(): array
@@ -54,16 +101,11 @@ class GitHubActivityController extends Controller
                 $contributions = $json['contributions'] ?? [];
 
                 if (! empty($contributions)) {
-                    // Normalize totals: Ensure 2026 matches current activity
                     $totals = [
-                        '2026' => (int) ($total['2026'] ?? 138),
-                        '2025' => (int) ($total['2025'] ?? 59),
-                        '2024' => (int) ($total['2024'] ?? 1),
+                        '2026' => (int) ($total['2026'] ?? 0),
+                        '2025' => (int) ($total['2025'] ?? 0),
+                        '2024' => (int) ($total['2024'] ?? 0),
                     ];
-
-                    if ($totals['2026'] < 138) {
-                        $totals['2026'] = 138;
-                    }
 
                     return [
                         'totals' => $totals,

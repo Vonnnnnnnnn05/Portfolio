@@ -1,0 +1,45 @@
+name: Update GitHub Contributions
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-github-contributions
+  cancel-in-progress: true
+
+jobs:
+  update-contributions:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch GitHub contributions via GraphQL
+        env:
+          GH_CONTRIB_TOKEN: ${{ secrets.GH_CONTRIB_TOKEN }}
+          GITHUB_USERNAME: Vonnnnnnnnn05
+        run: node scripts/fetch-github-contributions.mjs
+
+      - name: Commit and push updated JSON if changed
+        run: |
+          if [ -z "$(git status --porcelain public/data/github-contributions.json)" ]; then
+            echo "No changes to commit."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/github-contributions.json
+          git commit -m "chore: update GitHub contribution data"
+          git push origin HEAD:${{ github.ref_name }}

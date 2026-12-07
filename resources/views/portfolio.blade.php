@@ -4,6 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="chat-endpoint" content="{{ route('chat') }}">
+  <meta name="github-activity-endpoint" content="{{ url('/github-activity') }}">
   <meta name="service-worker-url" content="{{ asset('sw.js') }}">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
@@ -950,6 +951,66 @@
           </div>
         </div>
       </div>
+
+      <!-- Live GitHub Contributions Calendar -->
+      <div class="mt-14 border-t border-slate-200 dark:border-slate-800 pt-10" aria-label="GitHub contribution activity">
+        <div class="flex flex-col lg:flex-row lg:items-start gap-6">
+          <div class="flex-1 min-w-0">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+              <h3 class="calendar-headline text-base sm:text-lg font-bold text-slate-900 dark:text-white m-0">
+                <span id="github-total-contributions">{{ $githubData['totals']['2026'] ?? '—' }}</span> contributions in
+                <span id="github-selected-year">2026</span>
+              </h3>
+              <div class="flex items-center gap-2">
+                <span class="inline-flex items-center gap-1.5 rounded-full border border-blue-200 dark:border-blue-800/70 bg-blue-50/80 dark:bg-blue-950/40 px-2.5 py-0.5 text-[11px] font-semibold text-blue-700 dark:text-blue-300">
+                  <span class="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" aria-hidden="true"></span>
+                  Live Sync
+                </span>
+                <button type="button" id="github-refresh-btn" title="Refresh GitHub contributions"
+                  class="inline-flex items-center gap-1 rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-2.5 py-1 text-[11px] font-semibold text-slate-600 dark:text-slate-300 hover:border-blue-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors cursor-pointer">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="23 4 23 10 17 10"></polyline>
+                    <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+                  </svg>
+                  <span>Refresh</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 p-4 sm:p-5">
+              <div id="calendar-scroll-wrapper" class="calendar-scroll-wrapper">
+                <div id="calendar-stage" class="calendar-stage">
+                  <p class="calendar-skeleton">Loading GitHub contributions…</p>
+                </div>
+              </div>
+              <div class="calendar-footer mt-4 pt-3 border-t border-slate-200 dark:border-slate-800">
+                <a class="calendar-info-link" href="https://github.com/Vonnnnnnnnn05" target="_blank"
+                  rel="noopener noreferrer">github.com/Vonnnnnnnnn05 ↗</a>
+                <div class="calendar-legend" aria-label="Contribution intensity legend">
+                  <span class="legend-text">Less</span>
+                  <span class="legend-cell level-0" aria-hidden="true"></span>
+                  <span class="legend-cell level-1" aria-hidden="true"></span>
+                  <span class="legend-cell level-2" aria-hidden="true"></span>
+                  <span class="legend-cell level-3" aria-hidden="true"></span>
+                  <span class="legend-cell level-4" aria-hidden="true"></span>
+                  <span class="legend-text">More</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Year Selector Sidebar -->
+          <div class="flex lg:flex-col gap-2 shrink-0 lg:pt-9" role="tablist" aria-label="Select contribution year">
+            <button type="button" class="year-btn active" data-year="2026" aria-selected="true">2026</button>
+            <button type="button" class="year-btn" data-year="2025" aria-selected="false">2025</button>
+            <button type="button" class="year-btn" data-year="2024" aria-selected="false">2024</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="calendar-tooltip" class="calendar-tooltip" role="tooltip" aria-hidden="true"></div>
+      <script id="github-initial-data" type="application/json">@json($githubData ?? null)</script>
     </section>
 
     <!-- F. Cloud & DevOps Section -->
@@ -1323,7 +1384,7 @@
       fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
       <polyline points="18 15 12 9 6 15" />
     </svg></button>
-  <script src="{{ asset('script.js?v=34') }}"></script>
+  <script src="{{ asset('script.js?v=35') }}"></script>
 </body>
 
 </html>

@@ -553,24 +553,42 @@
       }
     }
 
-    // 2. Fetch fresh updates from API endpoint
-    try {
-      const res = await fetch(endpoint, { headers: { 'Accept': 'application/json' } });
-      if (res.ok) {
-        const fresh = await res.json();
-        if (fresh && Array.isArray(fresh.contributions) && fresh.contributions.length > 0) {
-          cachedData = fresh;
-          renderYear(currentYear);
+    // 2. Fetch fresh updates from API endpoint (supports ?refresh=1 & periodic polling)
+    const refreshBtn = document.getElementById('github-refresh-btn');
+    const fetchFresh = async (forceRefresh = false) => {
+      try {
+        const url = forceRefresh
+          ? `${endpoint}${endpoint.includes('?') ? '&' : '?'}refresh=1`
+          : endpoint;
+        const res = await fetch(url, { headers: { 'Accept': 'application/json' }, cache: 'no-store' });
+        if (res.ok) {
+          const fresh = await res.json();
+          if (fresh && Array.isArray(fresh.contributions) && fresh.contributions.length > 0) {
+            cachedData = fresh;
+            renderYear(currentYear);
+          }
+        }
+      } catch (err) {
+        if (!cachedData) {
+          console.warn('Could not fetch GitHub activity:', err);
+          if (calendarStage) {
+            calendarStage.innerHTML = '<p class="calendar-skeleton">Could not load live GitHub activity at this time. Please visit <a href="https://github.com/Vonnnnnnnnn05" target="_blank" class="text-link">GitHub ↗</a>.</p>';
+          }
         }
       }
-    } catch (err) {
-      if (!cachedData) {
-        console.warn('Could not fetch GitHub activity:', err);
-        if (calendarStage) {
-          calendarStage.innerHTML = '<p class="calendar-skeleton">Could not load live GitHub activity at this time. Please visit <a href="https://github.com/Vonnnnnnnnn05" target="_blank" class="text-link">GitHub ↗</a>.</p>';
-        }
-      }
-    }
+    };
+
+    refreshBtn?.addEventListener('click', async () => {
+      refreshBtn.disabled = true;
+      await fetchFresh(true);
+      refreshBtn.disabled = false;
+    });
+
+    await fetchFresh(false);
+    setInterval(() => fetchFresh(false), 60000);
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') fetchFresh(false);
+    });
   };
 
   initGitHubActivity();
