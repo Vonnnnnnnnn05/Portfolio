@@ -166,6 +166,14 @@
       filter: blur(6px);
     }
 
+    body:not(.splash-active) .site-header {
+      transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1), opacity 1050ms cubic-bezier(0.16, 1, 0.3, 1), filter 1050ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .site-header.nav-hidden {
+      transform: translateY(-100%);
+    }
+
     body.splash-active {
       overflow: hidden !important;
       height: 100vh !important;
@@ -1315,7 +1323,7 @@
       fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
       <polyline points="18 15 12 9 6 15" />
     </svg></button>
-  <script src="{{ asset('script.js?v=33') }}"></script>
+  <script src="{{ asset('script.js?v=34') }}"></script>
 </body>
 
 </html>

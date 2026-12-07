@@ -245,6 +245,24 @@
     });
   }
   window.addEventListener('scroll', () => backToTop?.classList.toggle('visible', window.scrollY > 600), { passive: true });
+
+  // Hide navbar on scroll down, reveal on scroll up
+  const siteHeader = document.querySelector('.site-header');
+  if (siteHeader) {
+    let lastScrollY = window.scrollY;
+    window.addEventListener('scroll', () => {
+      const currentY = window.scrollY;
+      const menuOpen = nav?.classList.contains('open');
+      if (currentY <= 80 || menuOpen) {
+        siteHeader.classList.remove('nav-hidden');
+      } else if (currentY > lastScrollY + 6) {
+        siteHeader.classList.add('nav-hidden');
+      } else if (currentY < lastScrollY - 6) {
+        siteHeader.classList.remove('nav-hidden');
+      }
+      lastScrollY = currentY;
+    }, { passive: true });
+  }
   backToTop?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
   if (footer && backToTop) {
     const footerObserver = new IntersectionObserver(([entry]) => {
