@@ -51,7 +51,7 @@ class GitHubActivityController extends Controller
 
     private function fetchFromGitHubGraphQL(): ?array
     {
-        $token = env('GITHUB_TOKEN');
+        $token = config('services.github.token') ?: env('GITHUB_TOKEN');
         if (empty($token)) {
             return null;
         }

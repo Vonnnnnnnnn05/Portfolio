@@ -7,6 +7,10 @@ return [
         'model' => env('GROQ_MODEL', 'openai/gpt-oss-20b'),
     ],
 
+    'github' => [
+        'token' => env('GITHUB_TOKEN', ''),
+    ],
+
     /*
     |--------------------------------------------------------------------------
     | Third Party Services
