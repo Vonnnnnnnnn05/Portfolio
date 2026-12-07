@@ -135,6 +135,85 @@
     heroObserver.observe(heroSection);
   }
 
+  // Featured Projects Carousel (3.0s auto-advance + smooth crossfade + Prev/Next + pause on hover)
+  const carouselWrap = document.getElementById('projects-carousel-wrap');
+  const carouselTrack = document.getElementById('projects-carousel-track');
+  const prevBtn = document.getElementById('projects-prev');
+  const nextBtn = document.getElementById('projects-next');
+  const counterEl = document.getElementById('projects-counter');
+  const dots = [...document.querySelectorAll('#projects-dots button[data-slide]')];
+  const slides = carouselTrack ? [...carouselTrack.querySelectorAll('.project-slide')] : [];
+
+  if (carouselWrap && carouselTrack && slides.length > 0 && dots.length > 0) {
+    const totalSlides = slides.length;
+    let currentSlide = 0;
+    let autoTimer = null;
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const updateCarousel = (index) => {
+      currentSlide = (index + totalSlides) % totalSlides;
+      slides.forEach((slide, idx) => {
+        const active = idx === currentSlide;
+        slide.classList.toggle('is-active', active);
+        slide.setAttribute('aria-hidden', String(!active));
+      });
+      if (counterEl) {
+        counterEl.textContent = `${String(currentSlide + 1).padStart(2, '0')} / ${String(totalSlides).padStart(2, '0')}`;
+      }
+      dots.forEach((dot, idx) => {
+        const active = idx === currentSlide;
+        dot.setAttribute('aria-selected', String(active));
+        dot.classList.toggle('w-6', active);
+        dot.classList.toggle('w-2', !active);
+        dot.classList.toggle('bg-blue-600', active);
+        dot.classList.toggle('dark:bg-blue-400', active);
+        dot.classList.toggle('bg-slate-300', !active);
+        dot.classList.toggle('dark:bg-slate-700', !active);
+      });
+    };
+
+    const stopAuto = () => {
+      if (autoTimer) {
+        clearInterval(autoTimer);
+        autoTimer = null;
+      }
+    };
+
+    const startAuto = () => {
+      if (prefersReducedMotion) return;
+      stopAuto();
+      autoTimer = setInterval(() => {
+        updateCarousel(currentSlide + 1);
+      }, 3000);
+    };
+
+    prevBtn?.addEventListener('click', () => {
+      updateCarousel(currentSlide - 1);
+      startAuto();
+    });
+
+    nextBtn?.addEventListener('click', () => {
+      updateCarousel(currentSlide + 1);
+      startAuto();
+    });
+
+    dots.forEach((dot) => {
+      dot.addEventListener('click', () => {
+        const idx = parseInt(dot.dataset.slide || '0', 10);
+        updateCarousel(idx);
+        startAuto();
+      });
+    });
+
+    carouselWrap.addEventListener('mouseenter', stopAuto);
+    carouselWrap.addEventListener('mouseleave', startAuto);
+    carouselWrap.addEventListener('focusin', stopAuto);
+    carouselWrap.addEventListener('focusout', startAuto);
+
+    updateCarousel(0);
+    startAuto();
+  }
+
   // Copy email button in Contact section
   const copyEmailBtn = document.getElementById('copy-email-btn');
   const copyEmailLabel = document.getElementById('copy-email-label');

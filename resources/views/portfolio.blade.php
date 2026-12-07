@@ -107,6 +107,26 @@
       transition: color 300ms ease, border-color 380ms ease;
     }
 
+    /* Smooth crossfade for Featured Projects carousel */
+    .project-slide {
+      grid-column: 1 / 1;
+      grid-row: 1 / 1;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(6px);
+      transition: opacity 850ms cubic-bezier(0.22, 1, 0.36, 1), transform 850ms cubic-bezier(0.22, 1, 0.36, 1), visibility 850ms;
+      z-index: 1;
+    }
+
+    .project-slide.is-active {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateY(0);
+      z-index: 2;
+    }
+
     @media (prefers-reduced-motion: reduce) {
       .stack-marquee-track {
         animation: none;
@@ -473,240 +493,368 @@
         </p>
       </div>
 
-      <!-- Top 3 Live Systems -->
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        <!-- Project 1: ScholarSync / Scholarship Data Profiling -->
-        <article
-          class="flex flex-col rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-5 transition-all duration-500 ease-out hover:-translate-y-0.5 hover:border-blue-300 dark:hover:border-blue-800 hover:shadow-md">
-          <a href="https://scholarship.vonessonvergara.me/" target="_blank" rel="noopener noreferrer"
-            title="View live Scholarship Data Profiling system"
-            class="group block overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950">
-            <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
-              <div class="flex items-center gap-1.5" aria-hidden="true">
-                <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
-                <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
-                <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
-              </div>
-              <span
-                class="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase text-emerald-700 dark:text-emerald-300">
-                <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
-                Live Demo
-              </span>
-            </div>
-            <div class="aspect-[16/9] w-full overflow-hidden bg-slate-100 dark:bg-slate-900">
-              <img src="{{ asset('images/sdp.png') }}" width="1898" height="866" loading="lazy"
-                class="h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
-                alt="Dashboard of the Scholarship Data Profiling System">
-            </div>
-          </a>
+      <!-- Featured Projects Carousel (1 Project at a Time, 3.0s Auto-Advance) -->
+      <div id="projects-carousel-wrap" class="relative">
+        <div class="overflow-hidden rounded-lg">
+          <div id="projects-carousel-track" class="grid">
+            <!-- Slide 1: ScholarSync / Scholarship Data Profiling -->
+            <div class="project-slide is-active w-full px-0.5" aria-hidden="false">
+              <article
+                class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-5 sm:p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-800 hover:shadow-md">
+                <a href="https://scholarship.vonessonvergara.me/" target="_blank" rel="noopener noreferrer"
+                  title="View live Scholarship Data Profiling system"
+                  class="lg:col-span-6 group block overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950">
+                  <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
+                    <div class="flex items-center gap-1.5" aria-hidden="true">
+                      <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                      <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                      <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                    </div>
+                    <span
+                      class="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase text-emerald-700 dark:text-emerald-300">
+                      <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
+                      Live Demo
+                    </span>
+                  </div>
+                  <div class="w-full overflow-hidden bg-white dark:bg-slate-950">
+                    <img src="{{ asset('images/sdp.png') }}" width="1898" height="866" loading="lazy"
+                      class="w-full h-auto block object-contain transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+                      alt="Dashboard of the Scholarship Data Profiling System">
+                  </div>
+                </a>
 
-          <div class="mt-4 flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
-            <span>01</span>
-            <span>Records &amp; Analytics</span>
+                <div class="lg:col-span-6 flex flex-col">
+                  <div class="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
+                    <span>01</span>
+                    <span>Records &amp; Analytics</span>
+                  </div>
+                  <h3 class="mt-1.5 text-xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
+                    ScholarSync &amp; Scholarship Profiling
+                  </h3>
+                  <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                    Centralized scholarship management and profiling workspace for applicant records and compliance monitoring.
+                  </p>
+
+                  <dl class="mt-4 space-y-2.5 border-t border-slate-200 dark:border-slate-800 pt-3.5 text-xs">
+                    <div>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Problem</dt>
+                      <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                        Scholar records, eligibility verification, and compliance reporting were fragmented across disconnected spreadsheets.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Solution</dt>
+                      <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                        Built an MVC-structured PHP/Laravel &amp; MySQL platform with Composer dependencies, migrations, and visual analytics.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features</dt>
+                      <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                        Scholar profiles &middot; Eligibility checker &middot; Reporting &amp; Chart.js analytics
+                      </dd>
+                    </div>
+                  </dl>
+
+                  <div class="mt-4 flex flex-wrap gap-1.5">
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP / Laravel</span>
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Blade</span>
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Azure</span>
+                  </div>
+
+                  <div class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
+                    <a href="https://github.com/Vonnnnnnnnn05/Scholarship-Data-Profiling-System" target="_blank"
+                      rel="noopener noreferrer"
+                      class="text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+                      GitHub Repository ↗
+                    </a>
+                    <a href="https://scholarship.vonessonvergara.me/" target="_blank" rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-300 hover:underline">
+                      <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
+                      Live demo ↗
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Slide 2: Carwash CRM -->
+            <div class="project-slide w-full px-0.5" aria-hidden="true">
+              <article
+                class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-5 sm:p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-800 hover:shadow-md">
+                <a href="https://carwash.vongarces.tech/" target="_blank" rel="noopener noreferrer"
+                  title="View live Carwash CRM system"
+                  class="lg:col-span-6 group block overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950">
+                  <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
+                    <div class="flex items-center gap-1.5" aria-hidden="true">
+                      <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                      <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                      <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                    </div>
+                    <span
+                      class="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase text-emerald-700 dark:text-emerald-300">
+                      <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
+                      Live Demo
+                    </span>
+                  </div>
+                  <div class="w-full overflow-hidden bg-white dark:bg-slate-950">
+                    <img src="{{ asset('images/carwash.png') }}" width="1919" height="878" loading="lazy"
+                      class="w-full h-auto block object-contain transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+                      alt="Interface of the Carwash CRM system">
+                  </div>
+                </a>
+
+                <div class="lg:col-span-6 flex flex-col">
+                  <div class="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
+                    <span>02</span>
+                    <span>POS &amp; Customer Workflow</span>
+                  </div>
+                  <h3 class="mt-1.5 text-xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
+                    Carwash CRM &amp; Operations
+                  </h3>
+                  <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                    Operational management system unifying customer records, service transactions, and daily visit tracking.
+                  </p>
+
+                  <dl class="mt-4 space-y-2.5 border-t border-slate-200 dark:border-slate-800 pt-3.5 text-xs">
+                    <div>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Problem</dt>
+                      <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                        Manual logbooks made it difficult to track repeat customer visits, service packages, and daily revenue.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Solution</dt>
+                      <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                        Engineered a relational PHP &amp; MySQL workflow linking reusable customer profiles to service transactions on AWS EC2.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features</dt>
+                      <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                        Customer directory &middot; Service billing &middot; Visit history &amp; reports
+                      </dd>
+                    </div>
+                  </dl>
+
+                  <div class="mt-4 flex flex-wrap gap-1.5">
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP</span>
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">JavaScript</span>
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">AWS EC2</span>
+                  </div>
+
+                  <div class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
+                    <a href="https://github.com/Vonnnnnnnnn05/Carwash-Management-System" target="_blank"
+                      rel="noopener noreferrer"
+                      class="text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+                      GitHub Repository ↗
+                    </a>
+                    <a href="https://carwash.vongarces.tech/" target="_blank" rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-300 hover:underline">
+                      <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
+                      Live demo ↗
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Slide 3: DentaFlow -->
+            <div class="project-slide w-full px-0.5" aria-hidden="true">
+              <article
+                class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-5 sm:p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-800 hover:shadow-md">
+                <a href="https://dentaflow.vonessonvergara.me/" target="_blank" rel="noopener noreferrer"
+                  title="View live DentaFlow system"
+                  class="lg:col-span-6 group block overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950">
+                  <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
+                    <div class="flex items-center gap-1.5" aria-hidden="true">
+                      <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                      <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                      <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                    </div>
+                    <span
+                      class="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase text-emerald-700 dark:text-emerald-300">
+                      <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
+                      Live Demo
+                    </span>
+                  </div>
+                  <div class="w-full overflow-hidden bg-white dark:bg-slate-950">
+                    <img src="{{ asset('images/dentaflow.png') }}" width="1024" height="477" loading="lazy"
+                      class="w-full h-auto block object-contain transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+                      alt="Interface of the DentaFlow Dental Clinic Management System">
+                  </div>
+                </a>
+
+                <div class="lg:col-span-6 flex flex-col">
+                  <div class="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
+                    <span>03</span>
+                    <span>Clinic Management</span>
+                  </div>
+                  <h3 class="mt-1.5 text-xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
+                    DentaFlow Clinic System
+                  </h3>
+                  <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                    Web-based dental clinic platform centralizing patient profiles, appointments, treatments, and billing.
+                  </p>
+
+                  <dl class="mt-4 space-y-2.5 border-t border-slate-200 dark:border-slate-800 pt-3.5 text-xs">
+                    <div>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Problem</dt>
+                      <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                        Clinics struggled with scattered paper charts, scheduling conflicts, and manual payment tracking.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Solution</dt>
+                      <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                        Built a centralized administrative web portal deployed on Microsoft Azure &amp; Nginx with structured MySQL schemas.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features</dt>
+                      <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                        Patient records &middot; Appointments &middot; Treatment history &amp; billing
+                      </dd>
+                    </div>
+                  </dl>
+
+                  <div class="mt-4 flex flex-wrap gap-1.5">
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP</span>
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Azure</span>
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Nginx</span>
+                  </div>
+
+                  <div class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
+                    <a href="https://github.com/Vonnnnnnnnn05/DentComs" target="_blank" rel="noopener noreferrer"
+                      class="text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+                      GitHub Repository ↗
+                    </a>
+                    <a href="https://dentaflow.vonessonvergara.me/" target="_blank" rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-300 hover:underline">
+                      <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
+                      Live demo ↗
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Slide 4: Barangay Health System -->
+            <div class="project-slide w-full px-0.5" aria-hidden="true">
+              <article
+                class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-5 sm:p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-800 hover:shadow-md">
+                <a href="http://barangay.vongarces.tech/" target="_blank" rel="noopener noreferrer"
+                  title="View live Barangay Health Management System"
+                  class="lg:col-span-6 group block overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950">
+                  <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
+                    <div class="flex items-center gap-1.5" aria-hidden="true">
+                      <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                      <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                      <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                    </div>
+                    <span
+                      class="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase text-emerald-700 dark:text-emerald-300">
+                      <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
+                      Live Demo
+                    </span>
+                  </div>
+                  <div class="w-full overflow-hidden bg-white dark:bg-slate-950">
+                    <img src="{{ asset('images/barangay-health.png') }}" width="1024" height="474" loading="lazy"
+                      class="w-full h-auto block object-contain transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+                      alt="Admin Dashboard of the Barangay Health Management System">
+                  </div>
+                </a>
+
+                <div class="lg:col-span-6 flex flex-col">
+                  <div class="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
+                    <span>04</span>
+                    <span>Public Health &amp; Inventory</span>
+                  </div>
+                  <h3 class="mt-1.5 text-xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
+                    Barangay Health Management System
+                  </h3>
+                  <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                    Community health center admin panel for tracking patients, appointments, medicine inventory, and immunizations.
+                  </p>
+
+                  <dl class="mt-4 space-y-2.5 border-t border-slate-200 dark:border-slate-800 pt-3.5 text-xs">
+                    <div>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Problem</dt>
+                      <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                        Local health centers relied on paper logs for patient visits, medicine stock levels, and immunization schedules.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Solution</dt>
+                      <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                        Built a role-based PHP &amp; MySQL dashboard featuring real-time metrics, 6-month trend charts, and report generation.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features</dt>
+                      <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                        Patient records &middot; Appointments &middot; Medicine inventory &middot; Immunizations
+                      </dd>
+                    </div>
+                  </dl>
+
+                  <div class="mt-4 flex flex-wrap gap-1.5">
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP</span>
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">JavaScript</span>
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">AWS EC2</span>
+                  </div>
+
+                  <div class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
+                    <a href="https://github.com/Vonnnnnnnnn05/Healthworker-Patient-System" target="_blank"
+                      rel="noopener noreferrer"
+                      class="text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+                      GitHub Repository ↗
+                    </a>
+                    <a href="http://barangay.vongarces.tech/" target="_blank" rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-300 hover:underline">
+                      <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
+                      Live demo ↗
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
           </div>
-          <h3 class="mt-1.5 text-lg font-bold tracking-tight text-slate-900 dark:text-white m-0">
-            ScholarSync &amp; Scholarship Profiling
-          </h3>
-          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-            Centralized scholarship management and profiling workspace for applicant records and compliance monitoring.
-          </p>
+        </div>
 
-          <dl class="mt-4 space-y-2.5 border-t border-slate-200 dark:border-slate-800 pt-3.5 text-xs flex-1">
-            <div>
-              <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Problem</dt>
-              <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                Scholar records, eligibility verification, and compliance reporting were fragmented across disconnected spreadsheets.
-              </dd>
-            </div>
-            <div>
-              <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Solution</dt>
-              <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                Built an MVC-structured PHP/Laravel &amp; MySQL platform with Composer dependencies, migrations, and visual analytics.
-              </dd>
-            </div>
-            <div>
-              <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features</dt>
-              <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                Scholar profiles &middot; Eligibility checker &middot; Reporting &amp; Chart.js analytics
-              </dd>
-            </div>
-          </dl>
+        <!-- Carousel Controls & Dots -->
+        <div class="mt-5 flex items-center justify-center gap-3">
+          <button type="button" id="projects-prev" aria-label="Previous project"
+            class="inline-flex h-8 w-8 items-center justify-center rounded-full border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 transition-colors hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 cursor-pointer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
 
-          <div class="mt-4 flex flex-wrap gap-1.5">
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP / Laravel</span>
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Blade</span>
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Azure</span>
+          <div id="projects-dots" class="flex items-center justify-center gap-2" role="tablist" aria-label="Select featured project">
+            <button type="button" data-slide="0" aria-label="Project 1" aria-selected="true"
+              class="h-2 w-6 rounded-full bg-blue-600 dark:bg-blue-400 transition-all duration-300 cursor-pointer"></button>
+            <button type="button" data-slide="1" aria-label="Project 2" aria-selected="false"
+              class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-700 transition-all duration-300 cursor-pointer"></button>
+            <button type="button" data-slide="2" aria-label="Project 3" aria-selected="false"
+              class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-700 transition-all duration-300 cursor-pointer"></button>
+            <button type="button" data-slide="3" aria-label="Project 4" aria-selected="false"
+              class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-700 transition-all duration-300 cursor-pointer"></button>
           </div>
 
-          <div class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
-            <a href="https://github.com/Vonnnnnnnnn05/Scholarship-Data-Profiling-System" target="_blank"
-              rel="noopener noreferrer"
-              class="text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
-              GitHub Repository ↗
-            </a>
-            <a href="https://scholarship.vonessonvergara.me/" target="_blank" rel="noopener noreferrer"
-              class="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-300 hover:underline">
-              <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
-              Live demo ↗
-            </a>
-          </div>
-        </article>
-
-        <!-- Project 2: Carwash CRM -->
-        <article
-          class="flex flex-col rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-5 transition-all duration-500 ease-out hover:-translate-y-0.5 hover:border-blue-300 dark:hover:border-blue-800 hover:shadow-md">
-          <a href="https://carwash.vongarces.tech/" target="_blank" rel="noopener noreferrer"
-            title="View live Carwash CRM system"
-            class="group block overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950">
-            <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
-              <div class="flex items-center gap-1.5" aria-hidden="true">
-                <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
-                <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
-                <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
-              </div>
-              <span
-                class="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase text-emerald-700 dark:text-emerald-300">
-                <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
-                Live Demo
-              </span>
-            </div>
-            <div class="aspect-[16/9] w-full overflow-hidden bg-slate-100 dark:bg-slate-900">
-              <img src="{{ asset('images/carwash.png') }}" width="1919" height="878" loading="lazy"
-                class="h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
-                alt="Interface of the Carwash CRM system">
-            </div>
-          </a>
-
-          <div class="mt-4 flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
-            <span>02</span>
-            <span>POS &amp; Customer Workflow</span>
-          </div>
-          <h3 class="mt-1.5 text-lg font-bold tracking-tight text-slate-900 dark:text-white m-0">
-            Carwash CRM &amp; Operations
-          </h3>
-          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-            Operational management system unifying customer records, service transactions, and daily visit tracking.
-          </p>
-
-          <dl class="mt-4 space-y-2.5 border-t border-slate-200 dark:border-slate-800 pt-3.5 text-xs flex-1">
-            <div>
-              <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Problem</dt>
-              <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                Manual logbooks made it difficult to track repeat customer visits, service packages, and daily revenue.
-              </dd>
-            </div>
-            <div>
-              <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Solution</dt>
-              <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                Engineered a relational PHP &amp; MySQL workflow linking reusable customer profiles to service transactions on AWS EC2.
-              </dd>
-            </div>
-            <div>
-              <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features</dt>
-              <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                Customer directory &middot; Service billing &middot; Visit history &amp; reports
-              </dd>
-            </div>
-          </dl>
-
-          <div class="mt-4 flex flex-wrap gap-1.5">
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP</span>
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">JavaScript</span>
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">AWS EC2</span>
-          </div>
-
-          <div class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
-            <a href="https://github.com/Vonnnnnnnnn05/Carwash-Management-System" target="_blank"
-              rel="noopener noreferrer"
-              class="text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
-              GitHub Repository ↗
-            </a>
-            <a href="https://carwash.vongarces.tech/" target="_blank" rel="noopener noreferrer"
-              class="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-300 hover:underline">
-              <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
-              Live demo ↗
-            </a>
-          </div>
-        </article>
-
-        <!-- Project 3: DentaFlow -->
-        <article
-          class="flex flex-col rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-5 transition-all duration-500 ease-out hover:-translate-y-0.5 hover:border-blue-300 dark:hover:border-blue-800 hover:shadow-md">
-          <a href="https://dentaflow.vonessonvergara.me/" target="_blank" rel="noopener noreferrer"
-            title="View live DentaFlow system"
-            class="group block overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950">
-            <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
-              <div class="flex items-center gap-1.5" aria-hidden="true">
-                <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
-                <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
-                <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
-              </div>
-              <span
-                class="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase text-emerald-700 dark:text-emerald-300">
-                <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
-                Live Demo
-              </span>
-            </div>
-            <div class="aspect-[16/9] w-full overflow-hidden bg-slate-100 dark:bg-slate-900">
-              <img src="{{ asset('images/dentaflow.png') }}" width="1024" height="477" loading="lazy"
-                class="h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
-                alt="Interface of the DentaFlow Dental Clinic Management System">
-            </div>
-          </a>
-
-          <div class="mt-4 flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
-            <span>03</span>
-            <span>Clinic Management</span>
-          </div>
-          <h3 class="mt-1.5 text-lg font-bold tracking-tight text-slate-900 dark:text-white m-0">
-            DentaFlow Clinic System
-          </h3>
-          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-            Web-based dental clinic platform centralizing patient profiles, appointments, treatments, and billing.
-          </p>
-
-          <dl class="mt-4 space-y-2.5 border-t border-slate-200 dark:border-slate-800 pt-3.5 text-xs flex-1">
-            <div>
-              <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Problem</dt>
-              <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                Clinics struggled with scattered paper charts, scheduling conflicts, and manual payment tracking.
-              </dd>
-            </div>
-            <div>
-              <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Solution</dt>
-              <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                Built a centralized administrative web portal deployed on Microsoft Azure &amp; Nginx with structured MySQL schemas.
-              </dd>
-            </div>
-            <div>
-              <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features</dt>
-              <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                Patient records &middot; Appointments &middot; Treatment history &amp; billing
-              </dd>
-            </div>
-          </dl>
-
-          <div class="mt-4 flex flex-wrap gap-1.5">
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP</span>
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Azure</span>
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Nginx</span>
-          </div>
-
-          <div class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
-            <a href="https://github.com/Vonnnnnnnnn05/DentComs" target="_blank" rel="noopener noreferrer"
-              class="text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
-              GitHub Repository ↗
-            </a>
-            <a href="https://dentaflow.vonessonvergara.me/" target="_blank" rel="noopener noreferrer"
-              class="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-300 hover:underline">
-              <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
-              Live demo ↗
-            </a>
-          </div>
-        </article>
+          <button type="button" id="projects-next" aria-label="Next project"
+            class="inline-flex h-8 w-8 items-center justify-center rounded-full border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 transition-colors hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 cursor-pointer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
       </div>
 
       <!-- Additional Systems & Domains Index -->
@@ -756,6 +904,8 @@
               rel="noopener noreferrer"><span>dentaflow.vonessonvergara.me</span><small>Live · PHP · Nginx · Azure</small><b>↗</b></a>
             <a href="https://carwash.vongarces.tech/" target="_blank"
               rel="noopener noreferrer"><span>carwash.vongarces.tech</span><small>Live · PHP · MySQL · AWS EC2</small><b>↗</b></a>
+            <a href="http://barangay.vongarces.tech/" target="_blank"
+              rel="noopener noreferrer"><span>barangay.vongarces.tech</span><small>Live · PHP · MySQL · AWS EC2</small><b>↗</b></a>
             <a href="https://vonessonvergara.me/" target="_blank"
               rel="noopener noreferrer"><span>vonessonvergara.me</span><small>Portfolio · AWS EC2 · Nginx</small><b>↗</b></a>
           </div>
@@ -1134,7 +1284,7 @@
       fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
       <polyline points="18 15 12 9 6 15" />
     </svg></button>
-  <script src="{{ asset('script.js?v=30') }}"></script>
+  <script src="{{ asset('script.js?v=33') }}"></script>
 </body>
 
 </html>
