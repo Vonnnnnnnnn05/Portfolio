@@ -518,8 +518,8 @@
     </section>
 
     <!-- D. Featured Projects -->
-    <section id="projects" class="shell section reveal border-t border-slate-200 dark:border-slate-800 py-16 md:py-20">
-      <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-4 mb-10">
+    <section id="projects" class="shell reveal border-t border-slate-200 dark:border-slate-800 py-10 md:py-12 scroll-mt-4">
+      <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-3 mb-6">
         <div>
           <div class="text-xs font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">03 / Featured
             Projects</div>
