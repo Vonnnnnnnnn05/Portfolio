@@ -12,8 +12,8 @@ class GitHubActivityController extends Controller
 {
     private const USERNAME = 'Vonnnnnnnnn05';
     private const RAW_JSON_URL = 'https://raw.githubusercontent.com/Vonnnnnnnnn05/Portfolio/main/public/data/github-contributions.json';
-    private const CACHE_KEY = 'github_activity_data_v3';
-    private const CACHE_TTL = 60; // 1 minute for near-realtime updates
+    private const CACHE_KEY = 'github_activity_data_v4';
+    private const CACHE_TTL = 15; // 15 seconds for real-time updates
 
     public function __invoke(Request $request): JsonResponse
     {
@@ -27,14 +27,18 @@ class GitHubActivityController extends Controller
             return $this->fetchGitHubData();
         });
 
-        return response()->json($data);
+        return response()
+            ->json($data)
+            ->header('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0');
     }
 
     private function fetchGitHubData(): array
     {
-        $contributionsData = $this->fetchFromRepositoryJson()
+        $contributionsData = $this->fetchFromGitHubGraphQL()
+            ?? $this->fetchContributions(false)
+            ?? $this->fetchFromRepositoryJson()
             ?? $this->fetchFromLocalJson()
-            ?? $this->fetchContributions();
+            ?? $this->getFallbackContributions();
 
         return [
             'username' => self::USERNAME,
@@ -43,6 +47,91 @@ class GitHubActivityController extends Controller
             'contributions' => $contributionsData['contributions'],
             'fetched_at' => $contributionsData['fetched_at'] ?? now()->toIso8601String(),
         ];
+    }
+
+    private function fetchFromGitHubGraphQL(): ?array
+    {
+        $token = env('GITHUB_TOKEN');
+        if (empty($token)) {
+            return null;
+        }
+
+        $levelMap = [
+            'NONE' => 0,
+            'FIRST_QUARTILE' => 1,
+            'SECOND_QUARTILE' => 2,
+            'THIRD_QUARTILE' => 3,
+            'FOURTH_QUARTILE' => 4,
+        ];
+
+        $query = <<<'GRAPHQL'
+query($username: String!, $from: DateTime!, $to: DateTime!) {
+  user(login: $username) {
+    contributionsCollection(from: $from, to: $to) {
+      contributionCalendar {
+        totalContributions
+        weeks {
+          contributionDays {
+            date
+            contributionCount
+            contributionLevel
+          }
+        }
+      }
+    }
+  }
+}
+GRAPHQL;
+
+        try {
+            $totals = [];
+            $contributions = [];
+
+            foreach ([2024, 2025, 2026] as $year) {
+                $response = Http::timeout(6)
+                    ->withToken($token)
+                    ->withHeaders(['User-Agent' => 'Portfolio-Live-Sync'])
+                    ->post('https://api.github.com/graphql', [
+                        'query' => $query,
+                        'variables' => [
+                            'username' => self::USERNAME,
+                            'from' => "{$year}-01-01T00:00:00Z",
+                            'to' => "{$year}-12-31T23:59:59Z",
+                        ],
+                    ]);
+
+                if (! $response->successful()) {
+                    return null;
+                }
+
+                $json = $response->json();
+                $calendar = $json['data']['user']['contributionsCollection']['contributionCalendar'] ?? null;
+                if (! $calendar) {
+                    return null;
+                }
+
+                $totals[(string) $year] = (int) ($calendar['totalContributions'] ?? 0);
+
+                foreach ($calendar['weeks'] ?? [] as $week) {
+                    foreach ($week['contributionDays'] ?? [] as $day) {
+                        $contributions[] = [
+                            'date' => $day['date'],
+                            'count' => (int) ($day['contributionCount'] ?? 0),
+                            'level' => $levelMap[$day['contributionLevel'] ?? 'NONE'] ?? 0,
+                        ];
+                    }
+                }
+            }
+
+            return [
+                'totals' => $totals,
+                'contributions' => $contributions,
+                'fetched_at' => now()->toIso8601String(),
+            ];
+        } catch (\Throwable $e) {
+            Log::warning('GitHub GraphQL query failed: ' . $e->getMessage());
+            return null;
+        }
     }
 
     private function fetchFromRepositoryJson(): ?array
@@ -89,9 +178,9 @@ class GitHubActivityController extends Controller
         return null;
     }
 
-    private function fetchContributions(): array
+    private function fetchContributions(bool $useFallback = true): ?array
     {
-        // Try public contributions API first
+        // Try public contributions API
         try {
             $response = Http::timeout(6)->get('https://github-contributions-api.jogruber.de/v4/' . self::USERNAME);
 
@@ -117,7 +206,7 @@ class GitHubActivityController extends Controller
             Log::warning('GitHub contributions API call failed: ' . $e->getMessage());
         }
 
-        return $this->getFallbackContributions();
+        return $useFallback ? $this->getFallbackContributions() : null;
     }
 
     private function getFallbackContributions(): array

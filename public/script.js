@@ -584,10 +584,10 @@
       refreshBtn.disabled = false;
     });
 
-    await fetchFresh(false);
-    setInterval(() => fetchFresh(false), 60000);
+    await fetchFresh(true);
+    setInterval(() => fetchFresh(true), 30000);
     document.addEventListener('visibilitychange', () => {
-      if (document.visibilityState === 'visible') fetchFresh(false);
+      if (document.visibilityState === 'visible') fetchFresh(true);
     });
   };
 
