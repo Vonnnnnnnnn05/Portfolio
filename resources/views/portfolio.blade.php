@@ -904,6 +904,87 @@
                 </div>
               </article>
             </div>
+
+            <!-- Slide 5: RecoSystem (Job Recommendation System) -->
+            <div class="project-slide w-full px-0.5" aria-hidden="true">
+              <article
+                class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-5 sm:p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-800 hover:shadow-md">
+                <a href="https://jobreco.vongarces.tech/" target="_blank" rel="noopener noreferrer"
+                  title="View live RecoSystem Job Recommendation System"
+                  class="lg:col-span-6 group block overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950">
+                  <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
+                    <div class="flex items-center gap-1.5" aria-hidden="true">
+                      <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                      <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                      <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+                    </div>
+                    <span
+                      class="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase text-emerald-700 dark:text-emerald-300">
+                      <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
+                      Live Demo
+                    </span>
+                  </div>
+                  <div class="w-full overflow-hidden bg-white dark:bg-slate-950">
+                    <img src="{{ asset('images/jobreco.jpg') }}" width="1024" height="474" loading="lazy"
+                      class="w-full h-auto block object-contain transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+                      alt="RecoSystem Skill-Based Job Recommendation System">
+                  </div>
+                </a>
+
+                <div class="lg:col-span-6 flex flex-col">
+                  <div class="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
+                    <span>05</span>
+                    <span>Job Matching &amp; Recruitment</span>
+                  </div>
+                  <h3 class="mt-1.5 text-xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
+                    RecoSystem Job Matching
+                  </h3>
+                  <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                    Skill-based job recommendation platform connecting applicants with hiring companies and built-in interview scheduling.
+                  </p>
+
+                  <dl class="mt-4 space-y-2.5 border-t border-slate-200 dark:border-slate-800 pt-3.5 text-xs">
+                    <div>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Problem</dt>
+                      <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                        Job seekers and employers spent too much time sorting through mismatched listings and disconnected interview threads.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Solution</dt>
+                      <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                        Built a full-stack PHP &amp; MySQL recruitment portal matching candidate skills to open roles with streamlined applications.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features</dt>
+                      <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
+                        Skill-based matching &middot; Employer &amp; applicant portals &middot; Interview scheduling
+                      </dd>
+                    </div>
+                  </dl>
+
+                  <div class="mt-4 flex flex-wrap gap-1.5">
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP</span>
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">JavaScript</span>
+                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">AWS EC2</span>
+                  </div>
+
+                  <div class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
+                    <a href="https://github.com/Vonnnnnnnnn05" target="_blank" rel="noopener noreferrer"
+                      class="text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+                      GitHub Profile ↗
+                    </a>
+                    <a href="https://jobreco.vongarces.tech/" target="_blank" rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-300 hover:underline">
+                      <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
+                      Live demo ↗
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
           </div>
         </div>
 
@@ -925,6 +1006,8 @@
             <button type="button" data-slide="2" aria-label="Project 3" aria-selected="false"
               class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-700 transition-all duration-300 cursor-pointer"></button>
             <button type="button" data-slide="3" aria-label="Project 4" aria-selected="false"
+              class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-700 transition-all duration-300 cursor-pointer"></button>
+            <button type="button" data-slide="4" aria-label="Project 5" aria-selected="false"
               class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-700 transition-all duration-300 cursor-pointer"></button>
           </div>
 
@@ -987,6 +1070,8 @@
               rel="noopener noreferrer"><span>carwash.vongarces.tech</span><small>Live · PHP · MySQL · AWS EC2</small><b>↗</b></a>
             <a href="http://barangay.vongarces.tech/" target="_blank"
               rel="noopener noreferrer"><span>barangay.vongarces.tech</span><small>Live · PHP · MySQL · AWS EC2</small><b>↗</b></a>
+            <a href="https://jobreco.vongarces.tech/" target="_blank"
+              rel="noopener noreferrer"><span>jobreco.vongarces.tech</span><small>Live · PHP · MySQL · AWS EC2</small><b>↗</b></a>
             <a href="https://vonessonvergara.me/" target="_blank"
               rel="noopener noreferrer"><span>vonessonvergara.me</span><small>Portfolio · AWS EC2 · Nginx</small><b>↗</b></a>
           </div>
