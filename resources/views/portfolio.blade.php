@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="chat-endpoint" content="{{ route('chat') }}">
-  <meta name="github-activity-endpoint" content="{{ url('/github-activity') }}">
+  <meta name="github-activity-endpoint" content="/github-activity">
   <meta name="service-worker-url" content="{{ asset('sw.js') }}">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
