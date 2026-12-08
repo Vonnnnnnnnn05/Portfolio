@@ -544,7 +544,7 @@
     if (initialDataEl && initialDataEl.textContent.trim()) {
       try {
         const parsed = JSON.parse(initialDataEl.textContent);
-        if (parsed && Array.isArray(parsed.contributions) && parsed.contributions.length > 0) {
+        if (parsed && parsed.available !== false && Array.isArray(parsed.contributions) && parsed.contributions.length > 0) {
           cachedData = parsed;
           renderYear(2026);
         }
@@ -553,9 +553,18 @@
       }
     }
 
-    // 2. Fetch fresh updates from API endpoint (supports ?refresh=1 & periodic polling)
+    // 2. Fetch fresh updates from Laravel backend (5-minute refresh, manual refresh, and graceful fallback)
     const refreshBtn = document.getElementById('github-refresh-btn');
+    const showUnavailableFallback = (msg) => {
+      if (calendarStage) {
+        calendarStage.innerHTML = `<p class="calendar-skeleton">${msg || 'GitHub contributions are temporarily unavailable.'} <a href="https://github.com/Vonnnnnnnnn05" target="_blank" rel="noopener noreferrer" class="text-link">View on GitHub ↗</a></p>`;
+      }
+    };
+
     const fetchFresh = async (forceRefresh = false) => {
+      if (!cachedData && calendarStage) {
+        calendarStage.innerHTML = '<p class="calendar-skeleton">Loading GitHub contributions…</p>';
+      }
       try {
         const url = forceRefresh
           ? `${endpoint}${endpoint.includes('?') ? '&' : '?'}refresh=1`
@@ -563,17 +572,19 @@
         const res = await fetch(url, { headers: { 'Accept': 'application/json' }, cache: 'no-store' });
         if (res.ok) {
           const fresh = await res.json();
-          if (fresh && Array.isArray(fresh.contributions) && fresh.contributions.length > 0) {
+          if (fresh && fresh.available !== false && Array.isArray(fresh.contributions) && fresh.contributions.length > 0) {
             cachedData = fresh;
             renderYear(currentYear);
+          } else if (!cachedData) {
+            showUnavailableFallback(fresh?.error);
           }
+        } else if (!cachedData) {
+          showUnavailableFallback();
         }
       } catch (err) {
         if (!cachedData) {
           console.warn('Could not fetch GitHub activity:', err);
-          if (calendarStage) {
-            calendarStage.innerHTML = '<p class="calendar-skeleton">Could not load live GitHub activity at this time. Please visit <a href="https://github.com/Vonnnnnnnnn05" target="_blank" class="text-link">GitHub ↗</a>.</p>';
-          }
+          showUnavailableFallback();
         }
       }
     };
@@ -584,11 +595,12 @@
       refreshBtn.disabled = false;
     });
 
-    await fetchFresh(true);
-    setInterval(() => fetchFresh(true), 30000);
-    document.addEventListener('visibilitychange', () => {
-      if (document.visibilityState === 'visible') fetchFresh(true);
-    });
+    if (!cachedData) {
+      await fetchFresh(false);
+    }
+
+    const FIVE_MINUTES_MS = 300000;
+    setInterval(() => fetchFresh(false), FIVE_MINUTES_MS);
   };
 
   initGitHubActivity();

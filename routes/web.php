@@ -4,7 +4,7 @@ use App\Http\Controllers\GitHubActivityController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    $githubData = (new GitHubActivityController)(request())->getData(true);
+    $githubData = app(GitHubActivityController::class)(request())->getData(true);
     return view('portfolio', compact('githubData'));
 })->name('portfolio');
 

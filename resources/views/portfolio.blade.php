@@ -1384,7 +1384,7 @@
       fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
       <polyline points="18 15 12 9 6 15" />
     </svg></button>
-  <script src="{{ asset('script.js?v=36') }}"></script>
+  <script src="{{ asset('script.js?v=37') }}"></script>
 </body>
 
 </html>

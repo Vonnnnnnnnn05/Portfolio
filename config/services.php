@@ -8,6 +8,7 @@ return [
     ],
 
     'github' => [
+        'username' => env('GITHUB_USERNAME', 'Vonnnnnnnnn05'),
         'token' => env('GITHUB_TOKEN', ''),
     ],
 
