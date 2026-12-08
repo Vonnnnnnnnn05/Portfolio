@@ -175,6 +175,47 @@
       transform: translateY(-100%);
     }
 
+    /* Modern, crisp GitHub contribution calendar styling */
+    .calendar-table {
+      border-collapse: separate !important;
+      border-spacing: 3px !important;
+    }
+
+    .calendar-day-cell {
+      width: 11px !important;
+      height: 11px !important;
+      border-radius: 2px !important;
+      outline: 1px solid rgba(27, 31, 36, 0.06) !important;
+      outline-offset: -1px;
+      transition: transform 140ms ease, outline-color 140ms ease !important;
+    }
+
+    html[data-theme="dark"] .calendar-day-cell {
+      outline-color: rgba(255, 255, 255, 0.06) !important;
+    }
+
+    html[data-theme="dark"] .level-4 {
+      box-shadow: none !important;
+    }
+
+    .calendar-day-cell:hover,
+    .calendar-day-cell:focus-visible {
+      transform: scale(1.18) !important;
+      outline: 1.5px solid #2563eb !important;
+      box-shadow: none !important;
+    }
+
+    .calendar-tooltip {
+      background: #0f172a !important;
+      color: #f8fafc !important;
+      font-size: 0.72rem !important;
+      font-weight: 500 !important;
+      padding: 6px 10px !important;
+      border-radius: 6px !important;
+      border: 1px solid rgba(148, 163, 184, 0.2) !important;
+      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.35) !important;
+    }
+
     body.splash-active {
       overflow: hidden !important;
       height: 100vh !important;
@@ -1009,7 +1050,6 @@
         </div>
       </div>
 
-      <div id="calendar-tooltip" class="calendar-tooltip" role="tooltip" aria-hidden="true"></div>
       <script id="github-initial-data" type="application/json">@json($githubData ?? null)</script>
     </section>
 
@@ -1380,11 +1420,12 @@
     </div>
   </footer>
 
+  <div id="calendar-tooltip" class="calendar-tooltip" role="tooltip" aria-hidden="true"></div>
   <button class="back-to-top" type="button" aria-label="Back to top"><svg width="24" height="24" viewBox="0 0 24 24"
       fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
       <polyline points="18 15 12 9 6 15" />
     </svg></button>
-  <script src="{{ asset('script.js?v=37') }}"></script>
+  <script src="{{ asset('script.js?v=38') }}"></script>
 </body>
 
 </html>

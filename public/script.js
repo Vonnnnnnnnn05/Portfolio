@@ -436,7 +436,8 @@
           if (!cell || !cell.inYear) {
             html += '<td class="calendar-day-cell" style="visibility:hidden" aria-hidden="true"></td>';
           } else {
-            html += `<td class="calendar-day-cell level-${cell.level}" data-date="${cell.date}" data-count="${cell.count}" tabindex="0" role="gridcell" aria-label="${formatTooltipDate(cell.date, cell.count)}"></td>`;
+            const label = formatTooltipDate(cell.date, cell.count);
+            html += `<td class="calendar-day-cell level-${cell.level}" data-date="${cell.date}" data-count="${cell.count}" title="${label}" tabindex="0" role="gridcell" aria-label="${label}"></td>`;
           }
         }
         html += '</tr>';
@@ -453,7 +454,12 @@
       const showTooltip = (cell) => {
         const date = cell.dataset.date;
         const count = parseInt(cell.dataset.count || '0', 10);
-        tooltip.textContent = formatTooltipDate(date, count);
+        const parts = date.split('-');
+        const dateLabel = parts.length === 3
+          ? `${fullMonthNames[parseInt(parts[1], 10) - 1]} ${parseInt(parts[2], 10)}, ${parts[0]}`
+          : date;
+        const countLabel = count === 0 ? 'No contributions' : (count === 1 ? '1 contribution' : `${count} contributions`);
+        tooltip.innerHTML = `<strong style="font-weight:700;color:#ffffff;">${countLabel}</strong> <span style="color:#cbd5e1;">on ${dateLabel}</span>`;
 
         const rect = cell.getBoundingClientRect();
         const padding = 12;
