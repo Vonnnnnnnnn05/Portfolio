@@ -559,23 +559,19 @@
       }
     }
 
-    // 2. Fetch fresh updates from Laravel backend (5-minute refresh, manual refresh, and graceful fallback)
-    const refreshBtn = document.getElementById('github-refresh-btn');
+    // 2. Fetch fresh updates from Laravel backend (5-minute refresh and graceful fallback)
     const showUnavailableFallback = (msg) => {
       if (calendarStage) {
         calendarStage.innerHTML = `<p class="calendar-skeleton">${msg || 'GitHub contributions are temporarily unavailable.'} <a href="https://github.com/Vonnnnnnnnn05" target="_blank" rel="noopener noreferrer" class="text-link">View on GitHub ↗</a></p>`;
       }
     };
 
-    const fetchFresh = async (forceRefresh = false) => {
+    const fetchFresh = async () => {
       if (!cachedData && calendarStage) {
         calendarStage.innerHTML = '<p class="calendar-skeleton">Loading GitHub contributions…</p>';
       }
       try {
-        const url = forceRefresh
-          ? `${endpoint}${endpoint.includes('?') ? '&' : '?'}refresh=1`
-          : endpoint;
-        const res = await fetch(url, { headers: { 'Accept': 'application/json' }, cache: 'no-store' });
+        const res = await fetch(endpoint, { headers: { 'Accept': 'application/json' }, cache: 'no-store' });
         if (res.ok) {
           const fresh = await res.json();
           if (fresh && fresh.available !== false && Array.isArray(fresh.contributions) && fresh.contributions.length > 0) {
@@ -595,18 +591,12 @@
       }
     };
 
-    refreshBtn?.addEventListener('click', async () => {
-      refreshBtn.disabled = true;
-      await fetchFresh(true);
-      refreshBtn.disabled = false;
-    });
-
     if (!cachedData) {
-      await fetchFresh(false);
+      await fetchFresh();
     }
 
     const FIVE_MINUTES_MS = 300000;
-    setInterval(() => fetchFresh(false), FIVE_MINUTES_MS);
+    setInterval(fetchFresh, FIVE_MINUTES_MS);
   };
 
   initGitHubActivity();
