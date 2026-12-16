@@ -3,7 +3,7 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta name="chat-endpoint" content="{{ route('chat') }}">
+  <meta name="chat-endpoint" content="{{ route('chat', [], false) }}">
   <meta name="github-activity-endpoint" content="/github-activity">
   <meta name="service-worker-url" content="{{ asset('sw.js') }}">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -46,7 +46,7 @@
     };
   </script>
   <link rel="stylesheet" href="{{ asset('styles.css') }}">
-  <link rel="stylesheet" href="{{ asset('enhancements.css?v=31') }}">
+  <link rel="stylesheet" href="{{ asset('enhancements.css?v=35') }}">
   <style>
     *,
     ::before,
@@ -1663,7 +1663,7 @@
   <div id="calendar-tooltip" class="calendar-tooltip" role="tooltip" aria-hidden="true"></div>
 
   <!-- Floating AI Portfolio Assistant -->
-  <div class="chat-widget fixed bottom-6 left-6 z-40 flex flex-col items-start">
+  <div class="chat-widget fixed bottom-4 left-4 z-40 flex flex-col items-start">
     <section id="chat-panel" class="chat-panel absolute left-0 w-[min(360px,calc(100vw-2rem))] overflow-hidden rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-2xl [&:not([hidden])]:flex flex-col"
       aria-label="Portfolio AI Assistant" hidden>
       <header class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 px-4 py-3">
@@ -1699,9 +1699,9 @@
       </div>
 
       <div class="chat-suggestions flex flex-wrap gap-1.5 border-t border-slate-200 dark:border-slate-800 px-3 py-2">
-        <button type="button" data-message="Tell me about the UP Cebu TTBDO project."
+        <button type="button" data-message="Tell me about Von Esson Vergara."
           class="rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 px-2.5 py-1 text-[11px] font-semibold text-slate-700 dark:text-slate-200 hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 cursor-pointer">
-          UP Cebu TTBDO
+          About Von
         </button>
         <button type="button" data-message="What is Von's tech stack?"
           class="rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 px-2.5 py-1 text-[11px] font-semibold text-slate-700 dark:text-slate-200 hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 cursor-pointer">
@@ -1726,9 +1726,9 @@
       <p class="chat-privacy">Answers are generated from Von’s portfolio details via Groq.</p>
     </section>
 
-    <button type="button" class="chat-toggle inline-flex items-center justify-center shadow-lg cursor-pointer"
+    <button type="button" class="chat-toggle inline-flex items-center justify-center cursor-pointer"
       aria-expanded="false" aria-controls="chat-panel" aria-label="Open AI assistant" title="Ask Von's AI Bot">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M12 8V4H8" />
         <rect width="16" height="12" x="4" y="8" rx="2" />
         <path d="M2 14h2" />

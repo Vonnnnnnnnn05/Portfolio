@@ -33,7 +33,7 @@ class ChatController extends Controller
                 ->post('https://api.groq.com/openai/v1/chat/completions', [
                     'model' => 'openai/gpt-oss-20b',
                     'temperature' => 0.5,
-                    'max_tokens' => 220,
+                    'max_tokens' => 400,
                     'messages' => [
                         ['role' => 'system', 'content' => file_get_contents(resource_path('prompts/portfolio.txt'))],
                         ['role' => 'user', 'content' => trim($message)],
