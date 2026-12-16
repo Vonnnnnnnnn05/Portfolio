@@ -17,6 +17,10 @@ Selected work:
 - Scholarship Data Profiling: a PHP, MySQL, and Chart.js web system for centralized scholar records, reporting, visual analytics, monitoring, and program compliance. Live demo: https://scholarship.vonessonvergara.me/.
 - Carwash CRM: a PHP, MySQL, and JavaScript system for customer records, service transactions, visit history, and operational workflow. Live demo: https://carwash.vongarces.tech/.
 - DentaFlow: a PHP, MySQL, Nginx, and Azure-hosted dental clinic management system that centralizes patient profiles, appointments, clinical treatments, and billing into an administrative web platform. Live demo: https://dentaflow.vonessonvergara.me/.
+- Barangay Health Management System: a role-based PHP and MySQL dashboard featuring patient records, appointments, medicine inventory, immunizations, and 6-month trend charts. Live demo: http://barangay.vongarces.tech/.
+- RecoSystem Job Matching: a full-stack PHP and MySQL recruitment portal with skill-based job recommendations, employer and applicant portals, and built-in interview scheduling. Live demo: https://jobreco.vongarces.tech/.
+- VPS Deployment Notebook: step-by-step technical documentation covering Von's hands-on Ubuntu VPS workflow—SSH setup, Nginx server blocks, MySQL, DNS, and free Certbot SSL. Live docs: https://deploymentnotes-xi.vercel.app/.
+- UP Cebu TTBDO Web Portal: an official institutional web portal developed as Von's OJT task for the UP Cebu Technology Transfer and Business Development Office, featuring programs, news, events, and site search. Live demo: https://upttbdo.vonessonvergara.me/.
 - Other web projects include product management, scholarship eligibility checking, weather forecasting, boarding-house management, healthcare management, and inventory management.
 - Other Arduino and hardware projects include RFID attendance, a reaction time game, a fortune teller system, a motion detector system, a keypad security system, and an LDR sensor system (all connected with web UIs and MySQL databases).
 

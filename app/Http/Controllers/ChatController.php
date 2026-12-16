@@ -31,7 +31,7 @@ class ChatController extends Controller
         try {
             $response = Http::withToken($key)->acceptJson()->connectTimeout(10)->timeout(30)
                 ->post('https://api.groq.com/openai/v1/chat/completions', [
-                    'model' => config('services.groq.model'),
+                    'model' => 'openai/gpt-oss-20b',
                     'temperature' => 0.5,
                     'max_tokens' => 220,
                     'messages' => [

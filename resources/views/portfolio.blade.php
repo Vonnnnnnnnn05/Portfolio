@@ -1661,6 +1661,84 @@
   </footer>
 
   <div id="calendar-tooltip" class="calendar-tooltip" role="tooltip" aria-hidden="true"></div>
+
+  <!-- Floating AI Portfolio Assistant -->
+  <div class="chat-widget fixed bottom-6 left-6 z-40 flex flex-col items-start">
+    <section id="chat-panel" class="chat-panel absolute left-0 w-[min(360px,calc(100vw-2rem))] overflow-hidden rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-2xl [&:not([hidden])]:flex flex-col"
+      aria-label="Portfolio AI Assistant" hidden>
+      <header class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 px-4 py-3">
+        <div class="flex items-center gap-2.5">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-blue-600 text-white" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 8V4H8" />
+              <rect width="16" height="12" x="4" y="8" rx="2" />
+              <path d="M2 14h2" />
+              <path d="M20 14h2" />
+              <path d="M15 13v2" />
+              <path d="M9 13v2" />
+            </svg>
+          </span>
+          <div>
+            <strong class="block text-sm font-bold text-slate-900 dark:text-white leading-tight">Ask Von’s AI Bot</strong>
+            <span class="block text-[11px] text-slate-500 dark:text-slate-400">Powered by Groq</span>
+          </div>
+        </div>
+        <button type="button" class="chat-close inline-flex h-7 w-7 items-center justify-center rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white cursor-pointer"
+          aria-label="Close assistant">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </header>
+
+      <div class="chat-messages flex max-h-72 min-h-[180px] flex-col gap-2.5 overflow-y-auto p-4 text-xs leading-relaxed" aria-live="polite">
+        <p class="chat-message bot m-0 max-w-[88%] self-start rounded-lg bg-slate-100 dark:bg-slate-800 px-3 py-2 text-slate-800 dark:text-slate-100">
+          Hi! Ask me about Von’s projects (including UP Cebu TTBDO, RecoSystem, or DentaFlow), tech stack, or how to reach him.
+        </p>
+      </div>
+
+      <div class="chat-suggestions flex flex-wrap gap-1.5 border-t border-slate-200 dark:border-slate-800 px-3 py-2">
+        <button type="button" data-message="Tell me about the UP Cebu TTBDO project."
+          class="rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 px-2.5 py-1 text-[11px] font-semibold text-slate-700 dark:text-slate-200 hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 cursor-pointer">
+          UP Cebu TTBDO
+        </button>
+        <button type="button" data-message="What is Von's tech stack?"
+          class="rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 px-2.5 py-1 text-[11px] font-semibold text-slate-700 dark:text-slate-200 hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 cursor-pointer">
+          Tech Stack
+        </button>
+        <button type="button" data-message="How can I contact Von?"
+          class="rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 px-2.5 py-1 text-[11px] font-semibold text-slate-700 dark:text-slate-200 hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 cursor-pointer">
+          Contact
+        </button>
+      </div>
+
+      <form class="chat-form flex items-center gap-2 border-t border-slate-200 dark:border-slate-800 p-3">
+        <label for="chat-input" class="sr-only">Ask a question about Von</label>
+        <input id="chat-input" type="text" maxlength="1000" autocomplete="off" placeholder="Ask about projects or skills…"
+          class="flex-1 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 px-3 py-2 text-xs text-slate-900 dark:text-white placeholder-slate-400 focus:border-blue-500 focus:outline-none">
+        <button type="submit"
+          class="rounded-lg bg-blue-600 px-3.5 py-2 text-xs font-bold text-white transition-colors hover:bg-blue-700 disabled:opacity-50 cursor-pointer">
+          Send
+        </button>
+      </form>
+
+      <p class="chat-privacy">Answers are generated from Von’s portfolio details via Groq.</p>
+    </section>
+
+    <button type="button" class="chat-toggle inline-flex items-center justify-center shadow-lg cursor-pointer"
+      aria-expanded="false" aria-controls="chat-panel" aria-label="Open AI assistant" title="Ask Von's AI Bot">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 8V4H8" />
+        <rect width="16" height="12" x="4" y="8" rx="2" />
+        <path d="M2 14h2" />
+        <path d="M20 14h2" />
+        <path d="M15 13v2" />
+        <path d="M9 13v2" />
+      </svg>
+    </button>
+  </div>
+
   <button class="back-to-top" type="button" aria-label="Back to top"><svg width="24" height="24" viewBox="0 0 24 24"
       fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
       <polyline points="18 15 12 9 6 15" />
