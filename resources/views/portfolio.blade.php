@@ -46,7 +46,7 @@
     };
   </script>
   <link rel="stylesheet" href="{{ asset('styles.css') }}">
-  <link rel="stylesheet" href="{{ asset('enhancements.css?v=35') }}">
+  <link rel="stylesheet" href="{{ asset('enhancements.css?v=36') }}">
   <style>
     *,
     ::before,
@@ -1369,7 +1369,7 @@
       <!-- Verified cPanel University Certifications -->
       <div class="mt-12 border-t border-slate-200 dark:border-slate-800 pt-10">
         <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-3 mb-6">
-          <div class="text-xs font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">
+          <div class="text-xs font-bold tracking-[0.14em] uppercase text-slate-900 dark:text-white">
             Verified Certifications &middot; cPanel University (8)
           </div>
           <p class="text-sm text-slate-600 dark:text-slate-400 m-0">
@@ -1380,145 +1380,145 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           <a href="https://university.cpanel.net/certificate/3db86c9b-6c39-4023-aff8-b6ce52093bdb/" target="_blank"
             rel="noopener noreferrer"
-            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-4 transition-all duration-300 hover:border-blue-400 dark:hover:border-blue-700 hover:shadow-sm">
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
             <div>
               <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
                 <span>cPanel University</span>
                 <span>2026-12-27</span>
               </div>
-              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors m-0">
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white m-0">
                 cPanel &amp; WHM System Administrator I
               </h3>
             </div>
             <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
               <span class="font-mono truncate pr-2">ID: 3db86c9b-6c39-4023-aff8-b6ce52093bdb</span>
-              <span class="shrink-0 font-bold text-blue-600 dark:text-blue-400">Verify ↗</span>
+              <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
             </div>
           </a>
 
           <a href="https://university.cpanel.net/certificate/5a64f43d-df26-4a8a-ac16-3f97af47bbc8/" target="_blank"
             rel="noopener noreferrer"
-            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-4 transition-all duration-300 hover:border-blue-400 dark:hover:border-blue-700 hover:shadow-sm">
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
             <div>
               <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
                 <span>cPanel University</span>
                 <span>2026-12-27</span>
               </div>
-              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors m-0">
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white m-0">
                 cPanel &amp; WHM System Administrator II
               </h3>
             </div>
             <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
               <span class="font-mono truncate pr-2">ID: 5a64f43d-df26-4a8a-ac16-3f97af47bbc8</span>
-              <span class="shrink-0 font-bold text-blue-600 dark:text-blue-400">Verify ↗</span>
+              <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
             </div>
           </a>
 
           <a href="https://university.cpanel.net/certificate/a3cc5611-88bb-4ed6-98fc-7cce6fa7f4de/" target="_blank"
             rel="noopener noreferrer"
-            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-4 transition-all duration-300 hover:border-blue-400 dark:hover:border-blue-700 hover:shadow-sm">
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
             <div>
               <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
                 <span>cPanel University</span>
                 <span>2026-12-27</span>
               </div>
-              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors m-0">
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white m-0">
                 cPanel Professional
               </h3>
             </div>
             <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
               <span class="font-mono truncate pr-2">ID: a3cc5611-88bb-4ed6-98fc-7cce6fa7f4de</span>
-              <span class="shrink-0 font-bold text-blue-600 dark:text-blue-400">Verify ↗</span>
+              <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
             </div>
           </a>
 
           <a href="https://university.cpanel.net/certificate/f22a8b36-b016-423b-8de3-7abc5e703fcf/" target="_blank"
             rel="noopener noreferrer"
-            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-4 transition-all duration-300 hover:border-blue-400 dark:hover:border-blue-700 hover:shadow-sm">
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
             <div>
               <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
                 <span>cPanel University</span>
                 <span>2026-12-28</span>
               </div>
-              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors m-0">
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white m-0">
                 Imunify360
               </h3>
             </div>
             <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
               <span class="font-mono truncate pr-2">ID: f22a8b36-b016-423b-8de3-7abc5e703fcf</span>
-              <span class="shrink-0 font-bold text-blue-600 dark:text-blue-400">Verify ↗</span>
+              <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
             </div>
           </a>
 
           <a href="https://university.cpanel.net/certificate/d6c91e08-ebc8-4455-950e-ec9f9b4a1132/" target="_blank"
             rel="noopener noreferrer"
-            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-4 transition-all duration-300 hover:border-blue-400 dark:hover:border-blue-700 hover:shadow-sm">
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
             <div>
               <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
                 <span>cPanel University</span>
                 <span>2026-12-28</span>
               </div>
-              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors m-0">
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white m-0">
                 LiteSpeed
               </h3>
             </div>
             <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
               <span class="font-mono truncate pr-2">ID: d6c91e08-ebc8-4455-950e-ec9f9b4a1132</span>
-              <span class="shrink-0 font-bold text-blue-600 dark:text-blue-400">Verify ↗</span>
+              <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
             </div>
           </a>
 
           <a href="https://university.cpanel.net/certificate/6ecfed25-2a12-428c-8b6b-01c0c0aca8aa/" target="_blank"
             rel="noopener noreferrer"
-            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-4 transition-all duration-300 hover:border-blue-400 dark:hover:border-blue-700 hover:shadow-sm">
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
             <div>
               <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
                 <span>cPanel University</span>
                 <span>2026-12-28</span>
               </div>
-              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors m-0">
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white m-0">
                 JetBackup 5
               </h3>
             </div>
             <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
               <span class="font-mono truncate pr-2">ID: 6ecfed25-2a12-428c-8b6b-01c0c0aca8aa</span>
-              <span class="shrink-0 font-bold text-blue-600 dark:text-blue-400">Verify ↗</span>
+              <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
             </div>
           </a>
 
           <a href="https://university.cpanel.net/certificate/a6acf35f-d887-4b42-9ae3-78baad84aa49/" target="_blank"
             rel="noopener noreferrer"
-            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-4 transition-all duration-300 hover:border-blue-400 dark:hover:border-blue-700 hover:shadow-sm">
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
             <div>
               <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
                 <span>cPanel University</span>
                 <span>2026-12-28</span>
               </div>
-              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors m-0">
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white m-0">
                 cPanel &amp; WHM Sales Professional
               </h3>
             </div>
             <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
               <span class="font-mono truncate pr-2">ID: a6acf35f-d887-4b42-9ae3-78baad84aa49</span>
-              <span class="shrink-0 font-bold text-blue-600 dark:text-blue-400">Verify ↗</span>
+              <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
             </div>
           </a>
 
           <a href="https://university.cpanel.net/certificate/b8136f68-43ce-41b9-b282-816ad649153f/" target="_blank"
             rel="noopener noreferrer"
-            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-4 transition-all duration-300 hover:border-blue-400 dark:hover:border-blue-700 hover:shadow-sm">
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
             <div>
               <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
                 <span>cPanel University</span>
                 <span>2026-12-28</span>
               </div>
-              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors m-0">
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white m-0">
                 WHM Administration
               </h3>
             </div>
             <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
               <span class="font-mono truncate pr-2">ID: b8136f68-43ce-41b9-b282-816ad649153f</span>
-              <span class="shrink-0 font-bold text-blue-600 dark:text-blue-400">Verify ↗</span>
+              <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
             </div>
           </a>
         </div>
@@ -1826,7 +1826,7 @@
       aria-label="Portfolio AI Assistant" hidden>
       <header class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 px-4 py-3">
         <div class="flex items-center gap-2.5">
-          <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-blue-600 text-white" aria-hidden="true">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-slate-900 dark:bg-white text-white dark:text-slate-900" aria-hidden="true">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
               <path d="M12 8V4H8" />
               <rect width="16" height="12" x="4" y="8" rx="2" />
@@ -1858,15 +1858,15 @@
 
       <div class="chat-suggestions flex flex-wrap gap-1.5 border-t border-slate-200 dark:border-slate-800 px-3 py-2">
         <button type="button" data-message="Tell me about Von Esson Vergara."
-          class="rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 px-2.5 py-1 text-[11px] font-semibold text-slate-700 dark:text-slate-200 hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 cursor-pointer">
+          class="rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 px-2.5 py-1 text-[11px] font-semibold text-slate-700 dark:text-slate-200 hover:border-slate-900 hover:text-slate-900 dark:hover:border-white dark:hover:text-white cursor-pointer">
           About Von
         </button>
         <button type="button" data-message="What is Von's tech stack?"
-          class="rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 px-2.5 py-1 text-[11px] font-semibold text-slate-700 dark:text-slate-200 hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 cursor-pointer">
+          class="rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 px-2.5 py-1 text-[11px] font-semibold text-slate-700 dark:text-slate-200 hover:border-slate-900 hover:text-slate-900 dark:hover:border-white dark:hover:text-white cursor-pointer">
           Tech Stack
         </button>
         <button type="button" data-message="How can I contact Von?"
-          class="rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 px-2.5 py-1 text-[11px] font-semibold text-slate-700 dark:text-slate-200 hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 cursor-pointer">
+          class="rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 px-2.5 py-1 text-[11px] font-semibold text-slate-700 dark:text-slate-200 hover:border-slate-900 hover:text-slate-900 dark:hover:border-white dark:hover:text-white cursor-pointer">
           Contact
         </button>
       </div>
@@ -1874,9 +1874,9 @@
       <form class="chat-form flex items-center gap-2 border-t border-slate-200 dark:border-slate-800 p-3">
         <label for="chat-input" class="sr-only">Ask a question about Von</label>
         <input id="chat-input" type="text" maxlength="1000" autocomplete="off" placeholder="Ask about projects or skills…"
-          class="flex-1 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 px-3 py-2 text-xs text-slate-900 dark:text-white placeholder-slate-400 focus:border-blue-500 focus:outline-none">
+          class="flex-1 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 px-3 py-2 text-xs text-slate-900 dark:text-white placeholder-slate-400 focus:border-slate-900 dark:focus:border-white focus:outline-none">
         <button type="submit"
-          class="rounded-lg bg-blue-600 px-3.5 py-2 text-xs font-bold text-white transition-colors hover:bg-blue-700 disabled:opacity-50 cursor-pointer">
+          class="rounded-lg bg-slate-900 dark:bg-white px-3.5 py-2 text-xs font-bold text-white dark:text-slate-900 transition-colors hover:bg-slate-800 dark:hover:bg-slate-200 disabled:opacity-50 cursor-pointer">
           Send
         </button>
       </form>
