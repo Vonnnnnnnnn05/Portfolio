@@ -1365,6 +1365,146 @@
           </div>
         </article>
       </div>
+
+      <!-- Verified cPanel University Certifications -->
+      <div class="mt-12 border-t border-slate-200 dark:border-slate-800 pt-10">
+        <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-3 mb-6">
+          <div class="text-xs font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">
+            Verified Certifications &middot; cPanel University (7)
+          </div>
+          <p class="text-sm text-slate-600 dark:text-slate-400 m-0">
+            Server administration, security, LiteSpeed web servers, and automated backup credentials.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <a href="https://university.cpanel.net/certificate/3db86c9b-6c39-4023-aff8-b6ce52093bdb/" target="_blank"
+            rel="noopener noreferrer"
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-4 transition-all duration-300 hover:border-blue-400 dark:hover:border-blue-700 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+                <span>cPanel University</span>
+                <span>2026-12-27</span>
+              </div>
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors m-0">
+                cPanel &amp; WHM System Administrator I
+              </h3>
+            </div>
+            <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+              <span class="font-mono truncate pr-2">ID: 3db86c9b-6c39-4023-aff8-b6ce52093bdb</span>
+              <span class="shrink-0 font-bold text-blue-600 dark:text-blue-400">Verify ↗</span>
+            </div>
+          </a>
+
+          <a href="https://university.cpanel.net/certificate/5a64f43d-df26-4a8a-ac16-3f97af47bbc8/" target="_blank"
+            rel="noopener noreferrer"
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-4 transition-all duration-300 hover:border-blue-400 dark:hover:border-blue-700 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+                <span>cPanel University</span>
+                <span>2026-12-27</span>
+              </div>
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors m-0">
+                cPanel &amp; WHM System Administrator II
+              </h3>
+            </div>
+            <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+              <span class="font-mono truncate pr-2">ID: 5a64f43d-df26-4a8a-ac16-3f97af47bbc8</span>
+              <span class="shrink-0 font-bold text-blue-600 dark:text-blue-400">Verify ↗</span>
+            </div>
+          </a>
+
+          <a href="https://university.cpanel.net/certificate/a3cc5611-88bb-4ed6-98fc-7cce6fa7f4de/" target="_blank"
+            rel="noopener noreferrer"
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-4 transition-all duration-300 hover:border-blue-400 dark:hover:border-blue-700 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+                <span>cPanel University</span>
+                <span>2026-12-27</span>
+              </div>
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors m-0">
+                cPanel Professional
+              </h3>
+            </div>
+            <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+              <span class="font-mono truncate pr-2">ID: a3cc5611-88bb-4ed6-98fc-7cce6fa7f4de</span>
+              <span class="shrink-0 font-bold text-blue-600 dark:text-blue-400">Verify ↗</span>
+            </div>
+          </a>
+
+          <a href="https://university.cpanel.net/certificate/f22a8b36-b016-423b-8de3-7abc5e703fcf/" target="_blank"
+            rel="noopener noreferrer"
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-4 transition-all duration-300 hover:border-blue-400 dark:hover:border-blue-700 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+                <span>cPanel University</span>
+                <span>2026-12-28</span>
+              </div>
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors m-0">
+                Imunify360
+              </h3>
+            </div>
+            <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+              <span class="font-mono truncate pr-2">ID: f22a8b36-b016-423b-8de3-7abc5e703fcf</span>
+              <span class="shrink-0 font-bold text-blue-600 dark:text-blue-400">Verify ↗</span>
+            </div>
+          </a>
+
+          <a href="https://university.cpanel.net/certificate/d6c91e08-ebc8-4455-950e-ec9f9b4a1132/" target="_blank"
+            rel="noopener noreferrer"
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-4 transition-all duration-300 hover:border-blue-400 dark:hover:border-blue-700 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+                <span>cPanel University</span>
+                <span>2026-12-28</span>
+              </div>
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors m-0">
+                LiteSpeed
+              </h3>
+            </div>
+            <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+              <span class="font-mono truncate pr-2">ID: d6c91e08-ebc8-4455-950e-ec9f9b4a1132</span>
+              <span class="shrink-0 font-bold text-blue-600 dark:text-blue-400">Verify ↗</span>
+            </div>
+          </a>
+
+          <a href="https://university.cpanel.net/certificate/6ecfed25-2a12-428c-8b6b-01c0c0aca8aa/" target="_blank"
+            rel="noopener noreferrer"
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-4 transition-all duration-300 hover:border-blue-400 dark:hover:border-blue-700 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+                <span>cPanel University</span>
+                <span>2026-12-28</span>
+              </div>
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors m-0">
+                JetBackup 5
+              </h3>
+            </div>
+            <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+              <span class="font-mono truncate pr-2">ID: 6ecfed25-2a12-428c-8b6b-01c0c0aca8aa</span>
+              <span class="shrink-0 font-bold text-blue-600 dark:text-blue-400">Verify ↗</span>
+            </div>
+          </a>
+
+          <a href="https://university.cpanel.net/certificate/a6acf35f-d887-4b42-9ae3-78baad84aa49/" target="_blank"
+            rel="noopener noreferrer"
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-4 transition-all duration-300 hover:border-blue-400 dark:hover:border-blue-700 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+                <span>cPanel University</span>
+                <span>2026-12-28</span>
+              </div>
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors m-0">
+                cPanel &amp; WHM Sales Professional
+              </h3>
+            </div>
+            <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+              <span class="font-mono truncate pr-2">ID: a6acf35f-d887-4b42-9ae3-78baad84aa49</span>
+              <span class="shrink-0 font-bold text-blue-600 dark:text-blue-400">Verify ↗</span>
+            </div>
+          </a>
+        </div>
+      </div>
     </section>
 
     <!-- E & G. Technical Experience & Professional Journey (Branching Zigzag) -->

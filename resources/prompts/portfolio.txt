@@ -32,6 +32,15 @@ Experience and education:
 - He is pursuing a BS in Information Technology at Sultan Kudarat State University and has received Dean's List and President's List recognition.
 - He completed the STEM track with honors at Sto. Niño National High School.
 
+Certifications (cPanel University):
+- cPanel & WHM System Administrator I (Issued 2026-12-27, ID: 3db86c9b-6c39-4023-aff8-b6ce52093bdb)
+- cPanel & WHM System Administrator II (Issued 2026-12-27, ID: 5a64f43d-df26-4a8a-ac16-3f97af47bbc8)
+- cPanel Professional (Issued 2026-12-27, ID: a3cc5611-88bb-4ed6-98fc-7cce6fa7f4de)
+- Imunify360 (Issued 2026-12-28, ID: f22a8b36-b016-423b-8de3-7abc5e703fcf)
+- LiteSpeed (Issued 2026-12-28, ID: d6c91e08-ebc8-4455-950e-ec9f9b4a1132)
+- JetBackup 5 (Issued 2026-12-28, ID: 6ecfed25-2a12-428c-8b6b-01c0c0aca8aa)
+- cPanel & WHM Sales Professional (Issued 2026-12-28, ID: a6acf35f-d887-4b42-9ae3-78baad84aa49)
+
 Contact and links:
 - Email: von.vergara.399@gmail.com
 - GitHub: https://github.com/Vonnnnnnnnn05
