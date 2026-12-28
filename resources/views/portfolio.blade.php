@@ -1370,7 +1370,7 @@
       <div class="mt-12 border-t border-slate-200 dark:border-slate-800 pt-10">
         <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-3 mb-6">
           <div class="text-xs font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">
-            Verified Certifications &middot; cPanel University (7)
+            Verified Certifications &middot; cPanel University (8)
           </div>
           <p class="text-sm text-slate-600 dark:text-slate-400 m-0">
             Server administration, security, LiteSpeed web servers, and automated backup credentials.
@@ -1500,6 +1500,24 @@
             </div>
             <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
               <span class="font-mono truncate pr-2">ID: a6acf35f-d887-4b42-9ae3-78baad84aa49</span>
+              <span class="shrink-0 font-bold text-blue-600 dark:text-blue-400">Verify ↗</span>
+            </div>
+          </a>
+
+          <a href="https://university.cpanel.net/certificate/b8136f68-43ce-41b9-b282-816ad649153f/" target="_blank"
+            rel="noopener noreferrer"
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-4 transition-all duration-300 hover:border-blue-400 dark:hover:border-blue-700 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+                <span>cPanel University</span>
+                <span>2026-12-28</span>
+              </div>
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors m-0">
+                WHM Administration
+              </h3>
+            </div>
+            <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+              <span class="font-mono truncate pr-2">ID: b8136f68-43ce-41b9-b282-816ad649153f</span>
               <span class="shrink-0 font-bold text-blue-600 dark:text-blue-400">Verify ↗</span>
             </div>
           </a>

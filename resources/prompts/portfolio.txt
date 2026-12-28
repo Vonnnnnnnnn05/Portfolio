@@ -40,6 +40,7 @@ Certifications (cPanel University):
 - LiteSpeed (Issued 2026-12-28, ID: d6c91e08-ebc8-4455-950e-ec9f9b4a1132)
 - JetBackup 5 (Issued 2026-12-28, ID: 6ecfed25-2a12-428c-8b6b-01c0c0aca8aa)
 - cPanel & WHM Sales Professional (Issued 2026-12-28, ID: a6acf35f-d887-4b42-9ae3-78baad84aa49)
+- WHM Administration (Issued 2026-12-28, ID: b8136f68-43ce-41b9-b282-816ad649153f)
 
 Contact and links:
 - Email: von.vergara.399@gmail.com
