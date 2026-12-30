@@ -42,6 +42,13 @@ Certifications (cPanel University):
 - cPanel & WHM Sales Professional (Issued 2026-12-28, ID: a6acf35f-d887-4b42-9ae3-78baad84aa49)
 - WHM Administration (Issued 2026-12-28, ID: b8136f68-43ce-41b9-b282-816ad649153f)
 
+Certifications (Plesk University):
+- Plesk Obsidian Associate Certification (Issued 2026-12-30, ID: 3800e94b-bd85-46a3-b8e8-00d48c2d9750)
+- Plesk Obsidian Professional Certification (Issued 2026-12-30, ID: 479279c1-3cda-4abb-b059-42f72074688d)
+- Plesk Obsidian for Linux Expert Certification (Issued 2026-12-30, ID: fda5805b-61ec-4d53-bcf2-96951899396e)
+- Plesk Obsidian for Windows Expert Certification (Issued 2026-12-30, ID: 2bfe1bd8-b34f-4534-9486-63086ca2f95b)
+- SolusVM 2 Professional Certification (Issued 2026-12-30, ID: 2bf27049-b923-442b-b91b-ef03631bb243)
+
 Contact and links:
 - Email: von.vergara.399@gmail.com
 - GitHub: https://github.com/Vonnnnnnnnn05

@@ -59,6 +59,7 @@
       0% {
         transform: translateX(0);
       }
+
       100% {
         transform: translateX(-50%);
       }
@@ -248,16 +249,19 @@
     </div>
     <div class="splash-container">
       <div class="splash-badge-wrap">
-        <div class="splash-logo-core" style="border-radius: 22px; overflow: hidden; background: transparent; box-shadow: none;">
-          <svg width="104" height="104" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Von Esson Vergara Logo">
-            <rect x="2" y="2" width="60" height="60" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
-            <path d="M17 18L32 47" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M32 47L47 18" stroke="#3b82f6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <div class="splash-logo-core"
+          style="border-radius: 22px; overflow: hidden; background: transparent; box-shadow: none;">
+          <svg width="104" height="104" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img"
+            aria-label="Von Esson Vergara Logo">
+            <rect x="2" y="2" width="60" height="60" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="2" />
+            <path d="M17 18L32 47" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M32 47L47 18" stroke="#3b82f6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </div>
       </div>
       <div class="splash-text-group">
-        <div class="splash-title" style="white-space: nowrap; display: flex; align-items: center; justify-content: center; gap: 0.45em; font-size: clamp(1.25rem, 2.8vw, 1.75rem); letter-spacing: 0.14em;">
+        <div class="splash-title"
+          style="white-space: nowrap; display: flex; align-items: center; justify-content: center; gap: 0.45em; font-size: clamp(1.25rem, 2.8vw, 1.75rem); letter-spacing: 0.14em;">
           <span class="brand-von">VON ESSON</span>
           <span class="brand-tech" style="color: #2563eb;">VERGARA</span>
         </div>
@@ -285,16 +289,22 @@
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <!-- Sticky Navigation -->
-  <header class="site-header sticky top-0 z-40 border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-[#0b1120]/95 backdrop-blur">
+  <header
+    class="site-header sticky top-0 z-40 border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-[#0b1120]/95 backdrop-blur">
     <div class="shell nav-wrap">
-      <a href="#top" class="wordmark group inline-flex items-center gap-2.5 no-underline" aria-label="Von Esson Vergara - Home">
-        <span class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#0f172a] dark:bg-slate-800 border border-slate-800 dark:border-slate-700 shadow-sm transition-transform duration-300 group-hover:scale-105">
+      <a href="#top" class="wordmark group inline-flex items-center gap-2.5 no-underline"
+        aria-label="Von Esson Vergara - Home">
+        <span
+          class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#0f172a] dark:bg-slate-800 border border-slate-800 dark:border-slate-700 shadow-sm transition-transform duration-300 group-hover:scale-105">
           <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M6 6.5L12 17.5" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M12 17.5L18 6.5" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M6 6.5L12 17.5" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M12 17.5L18 6.5" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round" />
           </svg>
         </span>
-        <span class="text-sm font-extrabold tracking-tight text-slate-900 dark:text-white leading-none">VON ESSON VERGARA</span>
+        <span class="text-sm font-extrabold tracking-tight text-slate-900 dark:text-white leading-none">VON ESSON
+          VERGARA</span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" class="site-nav" aria-label="Main navigation">
@@ -328,7 +338,8 @@
           <p class="text-xs font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400 m-0">
             FULL-STACK DEVELOPER &bull; CLOUD &amp; DEVOPS
           </p>
-          <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[0.95] text-slate-900 dark:text-white m-0">
+          <h1
+            class="text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[0.95] text-slate-900 dark:text-white m-0">
             Von Esson<br>Vergara<span class="text-blue-600 dark:text-blue-400">.</span>
           </h1>
           <p class="max-w-2xl text-lg sm:text-xl leading-relaxed text-slate-600 dark:text-slate-300 m-0">
@@ -337,7 +348,8 @@
             <strong>Microsoft Azure</strong>, <strong>Ubuntu Linux</strong>, <strong>Nginx</strong>, and
             <strong>Docker</strong>.
           </p>
-          <div class="inline-flex items-center gap-2.5 rounded-full border border-blue-200 dark:border-blue-800/70 bg-blue-50/80 dark:bg-blue-950/40 px-4 py-2 text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200">
+          <div
+            class="inline-flex items-center gap-2.5 rounded-full border border-blue-200 dark:border-blue-800/70 bg-blue-50/80 dark:bg-blue-950/40 px-4 py-2 text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200">
             <span class="relative flex h-2 w-2 shrink-0" aria-hidden="true">
               <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
               <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-600 dark:bg-blue-400"></span>
@@ -355,12 +367,14 @@
               Download Resume
             </a>
           </div>
-          <ul class="flex flex-wrap items-center gap-6 pt-1 list-none p-0 m-0 text-sm font-semibold text-slate-600 dark:text-slate-400"
+          <ul
+            class="flex flex-wrap items-center gap-6 pt-1 list-none p-0 m-0 text-sm font-semibold text-slate-600 dark:text-slate-400"
             aria-label="Professional links">
             <li><a href="https://github.com/Vonnnnnnnnn05" target="_blank" rel="noopener noreferrer"
                 class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">GitHub ↗</a></li>
             <li><a href="https://ph.linkedin.com/in/von-esson-vergara-8454063b8" target="_blank"
-                rel="noopener noreferrer" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">LinkedIn
+                rel="noopener noreferrer"
+                class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">LinkedIn
                 ↗</a></li>
             <li><a href="mailto:von.vergara.399@gmail.com"
                 class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">von.vergara.399@gmail.com</a>
@@ -368,7 +382,8 @@
           </ul>
         </div>
         <div class="lg:col-span-5 order-first lg:order-last">
-          <figure class="group relative mx-auto lg:ml-auto lg:mr-0 w-full max-w-[260px] sm:max-w-[300px] lg:max-w-[340px] aspect-square overflow-hidden rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-900 shadow-md m-0">
+          <figure
+            class="group relative mx-auto lg:ml-auto lg:mr-0 w-full max-w-[260px] sm:max-w-[300px] lg:max-w-[340px] aspect-square overflow-hidden rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-900 shadow-md m-0">
             <img src="{{ asset('image.png') }}" width="1024" height="1055"
               class="w-full h-full object-cover object-top block grayscale group-hover:grayscale-0 transition-all duration-700 ease-out"
               alt="Portrait of Von Esson A. Vergara">
@@ -516,23 +531,29 @@
         <div class="text-xs font-bold tracking-[0.14em] uppercase text-slate-500 dark:text-slate-400 mb-4">
           Technologies &amp; Tools
         </div>
-        <div class="stack-marquee overflow-hidden py-1 [mask-image:linear-gradient(to_right,transparent,black_5%,black_95%,transparent)]">
+        <div
+          class="stack-marquee overflow-hidden py-1 [mask-image:linear-gradient(to_right,transparent,black_5%,black_95%,transparent)]">
           <div class="stack-marquee-track">
             <div class="flex items-center gap-3 shrink-0 pr-3">
               @foreach ($stackLogos as $stack)
                 <div
                   class="group flex items-center gap-2.5 shrink-0 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 px-3.5 py-2.5 transition-all duration-500 ease-out hover:-translate-y-0.5 hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
                   @if ($stack['icon'] === 'aws-inline')
-                    <svg class="h-5 w-5 shrink-0 text-amber-500 transition-transform duration-200 group-hover:scale-110" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                      <path d="M6.7 13.8c3.4 2.2 7.7 2.4 11.4.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                      <path d="M16.8 12.8l2 .8-.6 2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-                      <text x="12" y="10.5" text-anchor="middle" fill="currentColor" font-size="6.8" font-weight="800" font-family="Inter, Arial, sans-serif">AWS</text>
+                    <svg class="h-5 w-5 shrink-0 text-amber-500 transition-transform duration-200 group-hover:scale-110"
+                      viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M6.7 13.8c3.4 2.2 7.7 2.4 11.4.4" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" />
+                      <path d="M16.8 12.8l2 .8-.6 2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                      <text x="12" y="10.5" text-anchor="middle" fill="currentColor" font-size="6.8" font-weight="800"
+                        font-family="Inter, Arial, sans-serif">AWS</text>
                     </svg>
                   @else
                     <img src="{{ $stack['icon'] }}" width="20" height="20" loading="lazy" alt="{{ $stack['name'] }} logo"
                       class="h-5 w-5 shrink-0 object-contain transition-transform duration-200 group-hover:scale-110">
                   @endif
-                  <span class="text-xs font-semibold text-slate-800 dark:text-slate-200 whitespace-nowrap">{{ $stack['name'] }}</span>
+                  <span
+                    class="text-xs font-semibold text-slate-800 dark:text-slate-200 whitespace-nowrap">{{ $stack['name'] }}</span>
                 </div>
               @endforeach
             </div>
@@ -541,16 +562,21 @@
                 <div
                   class="group flex items-center gap-2.5 shrink-0 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 px-3.5 py-2.5 transition-all duration-500 ease-out hover:-translate-y-0.5 hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
                   @if ($stack['icon'] === 'aws-inline')
-                    <svg class="h-5 w-5 shrink-0 text-amber-500 transition-transform duration-200 group-hover:scale-110" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                      <path d="M6.7 13.8c3.4 2.2 7.7 2.4 11.4.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                      <path d="M16.8 12.8l2 .8-.6 2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-                      <text x="12" y="10.5" text-anchor="middle" fill="currentColor" font-size="6.8" font-weight="800" font-family="Inter, Arial, sans-serif">AWS</text>
+                    <svg class="h-5 w-5 shrink-0 text-amber-500 transition-transform duration-200 group-hover:scale-110"
+                      viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M6.7 13.8c3.4 2.2 7.7 2.4 11.4.4" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" />
+                      <path d="M16.8 12.8l2 .8-.6 2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                      <text x="12" y="10.5" text-anchor="middle" fill="currentColor" font-size="6.8" font-weight="800"
+                        font-family="Inter, Arial, sans-serif">AWS</text>
                     </svg>
                   @else
                     <img src="{{ $stack['icon'] }}" width="20" height="20" loading="lazy" alt=""
                       class="h-5 w-5 shrink-0 object-contain transition-transform duration-200 group-hover:scale-110">
                   @endif
-                  <span class="text-xs font-semibold text-slate-800 dark:text-slate-200 whitespace-nowrap">{{ $stack['name'] }}</span>
+                  <span
+                    class="text-xs font-semibold text-slate-800 dark:text-slate-200 whitespace-nowrap">{{ $stack['name'] }}</span>
                 </div>
               @endforeach
             </div>
@@ -560,7 +586,8 @@
     </section>
 
     <!-- D. Featured Projects -->
-    <section id="projects" class="shell reveal border-t border-slate-200 dark:border-slate-800 py-10 md:py-12 scroll-mt-4">
+    <section id="projects"
+      class="shell reveal border-t border-slate-200 dark:border-slate-800 py-10 md:py-12 scroll-mt-4">
       <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-3 mb-6">
         <div>
           <div class="text-xs font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">03 / Featured
@@ -585,7 +612,8 @@
                 <a href="https://scholarship.vonessonvergara.me/" target="_blank" rel="noopener noreferrer"
                   title="View live Scholarship Data Profiling system"
                   class="lg:col-span-6 group block overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950">
-                  <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
+                  <div
+                    class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
                     <div class="flex items-center gap-1.5" aria-hidden="true">
                       <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
                       <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
@@ -605,7 +633,8 @@
                 </a>
 
                 <div class="lg:col-span-6 flex flex-col">
-                  <div class="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
+                  <div
+                    class="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
                     <span>01</span>
                     <span>Records &amp; Analytics</span>
                   </div>
@@ -613,24 +642,28 @@
                     ScholarSync &amp; Scholarship Profiling
                   </h3>
                   <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                    Centralized scholarship management and profiling workspace for applicant records and compliance monitoring.
+                    Centralized scholarship management and profiling workspace for applicant records and compliance
+                    monitoring.
                   </p>
 
                   <dl class="mt-4 space-y-2.5 border-t border-slate-200 dark:border-slate-800 pt-3.5 text-xs">
                     <div>
                       <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Problem</dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                        Scholar records, eligibility verification, and compliance reporting were fragmented across disconnected spreadsheets.
+                        Scholar records, eligibility verification, and compliance reporting were fragmented across
+                        disconnected spreadsheets.
                       </dd>
                     </div>
                     <div>
                       <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Solution</dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                        Built an MVC-structured PHP/Laravel &amp; MySQL platform with Composer dependencies, migrations, and visual analytics.
+                        Built an MVC-structured PHP/Laravel &amp; MySQL platform with Composer dependencies, migrations,
+                        and visual analytics.
                       </dd>
                     </div>
                     <div>
-                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features</dt>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features
+                      </dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
                         Scholar profiles &middot; Eligibility checker &middot; Reporting &amp; Chart.js analytics
                       </dd>
@@ -638,13 +671,19 @@
                   </dl>
 
                   <div class="mt-4 flex flex-wrap gap-1.5">
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP / Laravel</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Blade</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Azure</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP
+                      / Laravel</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Blade</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Azure</span>
                   </div>
 
-                  <div class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
+                  <div
+                    class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
                     <a href="https://github.com/Vonnnnnnnnn05/Scholarship-Data-Profiling-System" target="_blank"
                       rel="noopener noreferrer"
                       class="text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
@@ -667,7 +706,8 @@
                 <a href="https://carwash.vongarces.tech/" target="_blank" rel="noopener noreferrer"
                   title="View live Carwash CRM system"
                   class="lg:col-span-6 group block overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950">
-                  <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
+                  <div
+                    class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
                     <div class="flex items-center gap-1.5" aria-hidden="true">
                       <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
                       <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
@@ -687,7 +727,8 @@
                 </a>
 
                 <div class="lg:col-span-6 flex flex-col">
-                  <div class="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
+                  <div
+                    class="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
                     <span>02</span>
                     <span>POS &amp; Customer Workflow</span>
                   </div>
@@ -695,24 +736,28 @@
                     Carwash CRM &amp; Operations
                   </h3>
                   <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                    Operational management system unifying customer records, service transactions, and daily visit tracking.
+                    Operational management system unifying customer records, service transactions, and daily visit
+                    tracking.
                   </p>
 
                   <dl class="mt-4 space-y-2.5 border-t border-slate-200 dark:border-slate-800 pt-3.5 text-xs">
                     <div>
                       <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Problem</dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                        Manual logbooks made it difficult to track repeat customer visits, service packages, and daily revenue.
+                        Manual logbooks made it difficult to track repeat customer visits, service packages, and daily
+                        revenue.
                       </dd>
                     </div>
                     <div>
                       <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Solution</dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                        Engineered a relational PHP &amp; MySQL workflow linking reusable customer profiles to service transactions on AWS EC2.
+                        Engineered a relational PHP &amp; MySQL workflow linking reusable customer profiles to service
+                        transactions on AWS EC2.
                       </dd>
                     </div>
                     <div>
-                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features</dt>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features
+                      </dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
                         Customer directory &middot; Service billing &middot; Visit history &amp; reports
                       </dd>
@@ -720,13 +765,19 @@
                   </dl>
 
                   <div class="mt-4 flex flex-wrap gap-1.5">
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">JavaScript</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">AWS EC2</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">JavaScript</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">AWS
+                      EC2</span>
                   </div>
 
-                  <div class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
+                  <div
+                    class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
                     <a href="https://github.com/Vonnnnnnnnn05/Carwash-Management-System" target="_blank"
                       rel="noopener noreferrer"
                       class="text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
@@ -749,7 +800,8 @@
                 <a href="https://dentaflow.vonessonvergara.me/" target="_blank" rel="noopener noreferrer"
                   title="View live DentaFlow system"
                   class="lg:col-span-6 group block overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950">
-                  <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
+                  <div
+                    class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
                     <div class="flex items-center gap-1.5" aria-hidden="true">
                       <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
                       <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
@@ -769,7 +821,8 @@
                 </a>
 
                 <div class="lg:col-span-6 flex flex-col">
-                  <div class="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
+                  <div
+                    class="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
                     <span>03</span>
                     <span>Clinic Management</span>
                   </div>
@@ -777,24 +830,28 @@
                     DentaFlow Clinic System
                   </h3>
                   <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                    Web-based dental clinic platform centralizing patient profiles, appointments, treatments, and billing.
+                    Web-based dental clinic platform centralizing patient profiles, appointments, treatments, and
+                    billing.
                   </p>
 
                   <dl class="mt-4 space-y-2.5 border-t border-slate-200 dark:border-slate-800 pt-3.5 text-xs">
                     <div>
                       <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Problem</dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                        Clinics struggled with scattered paper charts, scheduling conflicts, and manual payment tracking.
+                        Clinics struggled with scattered paper charts, scheduling conflicts, and manual payment
+                        tracking.
                       </dd>
                     </div>
                     <div>
                       <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Solution</dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                        Built a centralized administrative web portal deployed on Microsoft Azure &amp; Nginx with structured MySQL schemas.
+                        Built a centralized administrative web portal deployed on Microsoft Azure &amp; Nginx with
+                        structured MySQL schemas.
                       </dd>
                     </div>
                     <div>
-                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features</dt>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features
+                      </dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
                         Patient records &middot; Appointments &middot; Treatment history &amp; billing
                       </dd>
@@ -802,13 +859,18 @@
                   </dl>
 
                   <div class="mt-4 flex flex-wrap gap-1.5">
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Azure</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Nginx</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Azure</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Nginx</span>
                   </div>
 
-                  <div class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
+                  <div
+                    class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
                     <a href="https://github.com/Vonnnnnnnnn05/DentComs" target="_blank" rel="noopener noreferrer"
                       class="text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
                       GitHub Repository ↗
@@ -830,7 +892,8 @@
                 <a href="http://barangay.vongarces.tech/" target="_blank" rel="noopener noreferrer"
                   title="View live Barangay Health Management System"
                   class="lg:col-span-6 group block overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950">
-                  <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
+                  <div
+                    class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
                     <div class="flex items-center gap-1.5" aria-hidden="true">
                       <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
                       <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
@@ -850,7 +913,8 @@
                 </a>
 
                 <div class="lg:col-span-6 flex flex-col">
-                  <div class="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
+                  <div
+                    class="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
                     <span>04</span>
                     <span>Public Health &amp; Inventory</span>
                   </div>
@@ -858,24 +922,28 @@
                     Barangay Health Management System
                   </h3>
                   <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                    Community health center admin panel for tracking patients, appointments, medicine inventory, and immunizations.
+                    Community health center admin panel for tracking patients, appointments, medicine inventory, and
+                    immunizations.
                   </p>
 
                   <dl class="mt-4 space-y-2.5 border-t border-slate-200 dark:border-slate-800 pt-3.5 text-xs">
                     <div>
                       <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Problem</dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                        Local health centers relied on paper logs for patient visits, medicine stock levels, and immunization schedules.
+                        Local health centers relied on paper logs for patient visits, medicine stock levels, and
+                        immunization schedules.
                       </dd>
                     </div>
                     <div>
                       <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Solution</dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                        Built a role-based PHP &amp; MySQL dashboard featuring real-time metrics, 6-month trend charts, and report generation.
+                        Built a role-based PHP &amp; MySQL dashboard featuring real-time metrics, 6-month trend charts,
+                        and report generation.
                       </dd>
                     </div>
                     <div>
-                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features</dt>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features
+                      </dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
                         Patient records &middot; Appointments &middot; Medicine inventory &middot; Immunizations
                       </dd>
@@ -883,13 +951,19 @@
                   </dl>
 
                   <div class="mt-4 flex flex-wrap gap-1.5">
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">JavaScript</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">AWS EC2</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">JavaScript</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">AWS
+                      EC2</span>
                   </div>
 
-                  <div class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
+                  <div
+                    class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
                     <a href="https://github.com/Vonnnnnnnnn05/Healthworker-Patient-System" target="_blank"
                       rel="noopener noreferrer"
                       class="text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
@@ -912,7 +986,8 @@
                 <a href="https://jobreco.vongarces.tech/" target="_blank" rel="noopener noreferrer"
                   title="View live RecoSystem Job Recommendation System"
                   class="lg:col-span-6 group block overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950">
-                  <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
+                  <div
+                    class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
                     <div class="flex items-center gap-1.5" aria-hidden="true">
                       <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
                       <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
@@ -932,7 +1007,8 @@
                 </a>
 
                 <div class="lg:col-span-6 flex flex-col">
-                  <div class="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
+                  <div
+                    class="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
                     <span>05</span>
                     <span>Job Matching &amp; Recruitment</span>
                   </div>
@@ -940,24 +1016,28 @@
                     RecoSystem Job Matching
                   </h3>
                   <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                    Skill-based job recommendation platform connecting applicants with hiring companies and built-in interview scheduling.
+                    Skill-based job recommendation platform connecting applicants with hiring companies and built-in
+                    interview scheduling.
                   </p>
 
                   <dl class="mt-4 space-y-2.5 border-t border-slate-200 dark:border-slate-800 pt-3.5 text-xs">
                     <div>
                       <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Problem</dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                        Job seekers and employers spent too much time sorting through mismatched listings and disconnected interview threads.
+                        Job seekers and employers spent too much time sorting through mismatched listings and
+                        disconnected interview threads.
                       </dd>
                     </div>
                     <div>
                       <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Solution</dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                        Built a full-stack PHP &amp; MySQL recruitment portal matching candidate skills to open roles with streamlined applications.
+                        Built a full-stack PHP &amp; MySQL recruitment portal matching candidate skills to open roles
+                        with streamlined applications.
                       </dd>
                     </div>
                     <div>
-                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features</dt>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features
+                      </dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
                         Skill-based matching &middot; Employer &amp; applicant portals &middot; Interview scheduling
                       </dd>
@@ -965,13 +1045,19 @@
                   </dl>
 
                   <div class="mt-4 flex flex-wrap gap-1.5">
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">JavaScript</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">AWS EC2</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">JavaScript</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">AWS
+                      EC2</span>
                   </div>
 
-                  <div class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
+                  <div
+                    class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
                     <a href="https://github.com/Vonnnnnnnnn05" target="_blank" rel="noopener noreferrer"
                       class="text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
                       GitHub Profile ↗
@@ -993,7 +1079,8 @@
                 <a href="https://deploymentnotes-xi.vercel.app/" target="_blank" rel="noopener noreferrer"
                   title="View live VPS Deployment Notebook"
                   class="lg:col-span-6 group block overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950">
-                  <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
+                  <div
+                    class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
                     <div class="flex items-center gap-1.5" aria-hidden="true">
                       <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
                       <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
@@ -1013,7 +1100,8 @@
                 </a>
 
                 <div class="lg:col-span-6 flex flex-col">
-                  <div class="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
+                  <div
+                    class="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
                     <span>06</span>
                     <span>DevOps &amp; VPS Documentation</span>
                   </div>
@@ -1021,38 +1109,49 @@
                     VPS Deployment Notebook
                   </h3>
                   <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                    Step-by-step technical documentation built from my hands-on Ubuntu VPS learning—covering SSH setup, Nginx server blocks, MySQL, DNS, and free Certbot SSL.
+                    Step-by-step technical documentation built from my hands-on Ubuntu VPS learning—covering SSH setup,
+                    Nginx server blocks, MySQL, DNS, and free Certbot SSL.
                   </p>
 
                   <dl class="mt-4 space-y-2.5 border-t border-slate-200 dark:border-slate-800 pt-3.5 text-xs">
                     <div>
                       <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Problem</dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                        Deploying PHP &amp; MySQL apps to a fresh Ubuntu server involves scattered CLI commands, permissions, and Nginx configs that are easy to forget.
+                        Deploying PHP &amp; MySQL apps to a fresh Ubuntu server involves scattered CLI commands,
+                        permissions, and Nginx configs that are easy to forget.
                       </dd>
                     </div>
                     <div>
                       <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Solution</dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                        Organized my VPS deployment workflow into a searchable 10-chapter notebook with color-coded terminal, SQL, Nginx, and PHP references.
+                        Organized my VPS deployment workflow into a searchable 10-chapter notebook with color-coded
+                        terminal, SQL, Nginx, and PHP references.
                       </dd>
                     </div>
                     <div>
-                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features</dt>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features
+                      </dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                        10-chapter guide &middot; Instant command search &middot; Personal server notes &middot; SSL &amp; DNS setup
+                        10-chapter guide &middot; Instant command search &middot; Personal server notes &middot; SSL
+                        &amp; DNS setup
                       </dd>
                     </div>
                   </dl>
 
                   <div class="mt-4 flex flex-wrap gap-1.5">
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Ubuntu VPS</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Nginx</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Vercel</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Ubuntu
+                      VPS</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Nginx</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Vercel</span>
                   </div>
 
-                  <div class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
+                  <div
+                    class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
                     <a href="https://github.com/Vonnnnnnnnn05" target="_blank" rel="noopener noreferrer"
                       class="text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
                       GitHub Profile ↗
@@ -1074,7 +1173,8 @@
                 <a href="https://upttbdo.vonessonvergara.me/" target="_blank" rel="noopener noreferrer"
                   title="View live UP Cebu TTBDO Website"
                   class="lg:col-span-6 group block overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950">
-                  <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
+                  <div
+                    class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900 px-3 py-2">
                     <div class="flex items-center gap-1.5" aria-hidden="true">
                       <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
                       <span class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-600"></span>
@@ -1094,7 +1194,8 @@
                 </a>
 
                 <div class="lg:col-span-6 flex flex-col">
-                  <div class="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
+                  <div
+                    class="flex items-center justify-between text-[11px] font-bold tracking-[0.12em] uppercase text-slate-500 dark:text-slate-400">
                     <span>07</span>
                     <span>OJT Project &middot; UP Cebu</span>
                   </div>
@@ -1102,38 +1203,49 @@
                     UP Cebu TTBDO Web Portal
                   </h3>
                   <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                    Official web portal developed as my OJT task for the UP Cebu Technology Transfer and Business Development Office, connecting university research with industry and community partners.
+                    Official web portal developed as my OJT task for the UP Cebu Technology Transfer and Business
+                    Development Office, connecting university research with industry and community partners.
                   </p>
 
                   <dl class="mt-4 space-y-2.5 border-t border-slate-200 dark:border-slate-800 pt-3.5 text-xs">
                     <div>
                       <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Problem</dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                        Research programs, upcoming events, and technology transfer initiatives needed a dedicated, accessible web presence for industry and community stakeholders.
+                        Research programs, upcoming events, and technology transfer initiatives needed a dedicated,
+                        accessible web presence for industry and community stakeholders.
                       </dd>
                     </div>
                     <div>
                       <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Solution</dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                        Designed and deployed an institutional portal featuring UP Cebu branding, structured program &amp; event navigation, news updates, and site search.
+                        Designed and deployed an institutional portal featuring UP Cebu branding, structured program
+                        &amp; event navigation, news updates, and site search.
                       </dd>
                     </div>
                     <div>
-                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features</dt>
+                      <dt class="font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">Key Features
+                      </dt>
                       <dd class="mt-0.5 text-slate-600 dark:text-slate-300 leading-relaxed m-0">
-                        Programs directory &middot; News &amp; events &middot; Site search &middot; Responsive UP Cebu branding
+                        Programs directory &middot; News &amp; events &middot; Site search &middot; Responsive UP Cebu
+                        branding
                       </dd>
                     </div>
                   </dl>
 
                   <div class="mt-4 flex flex-wrap gap-1.5">
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">OJT Task</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">JavaScript</span>
-                    <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Nginx</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">OJT
+                      Task</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">JavaScript</span>
+                    <span
+                      class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Nginx</span>
                   </div>
 
-                  <div class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
+                  <div
+                    class="mt-4 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-3 text-xs font-bold">
                     <a href="https://github.com/Vonnnnnnnnn05" target="_blank" rel="noopener noreferrer"
                       class="text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
                       GitHub Profile ↗
@@ -1160,7 +1272,8 @@
             </svg>
           </button>
 
-          <div id="projects-dots" class="flex items-center justify-center gap-2" role="tablist" aria-label="Select featured project">
+          <div id="projects-dots" class="flex items-center justify-center gap-2" role="tablist"
+            aria-label="Select featured project">
             <button type="button" data-slide="0" aria-label="Project 1" aria-selected="true"
               class="h-2 w-6 rounded-full bg-blue-600 dark:bg-blue-400 transition-all duration-300 cursor-pointer"></button>
             <button type="button" data-slide="1" aria-label="Project 2" aria-selected="false"
@@ -1201,55 +1314,73 @@
           <div class="work-group">
             <h3>Web &amp; API Systems</h3>
             <a href="https://github.com/Vonnnnnnnnn05/CodeIgnighter4-Crud" target="_blank"
-              rel="noopener noreferrer"><span>Product Management System</span><small>CodeIgniter 4 · MySQL</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>Product Management System</span><small>CodeIgniter 4 ·
+                MySQL</small><b>↗</b></a>
             <a href="https://github.com/Vonnnnnnnnn05/Weather-API-Integration" target="_blank"
-              rel="noopener noreferrer"><span>Weather &amp; API Integrations</span><small>REST API · JSON</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>Weather &amp; API Integrations</span><small>REST API ·
+                JSON</small><b>↗</b></a>
             <a href="https://github.com/Vonnnnnnnnn05/Boarding-House-V2" target="_blank"
-              rel="noopener noreferrer"><span>Boarding House Billing</span><small>PHP · MySQL · Bootstrap</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>Boarding House Billing</span><small>PHP · MySQL ·
+                Bootstrap</small><b>↗</b></a>
             <a href="https://github.com/Vonnnnnnnnn05/Healthworker-Patient-System" target="_blank"
               rel="noopener noreferrer"><span>Barangay Health &amp; Patient</span><small>PHP · MySQL</small><b>↗</b></a>
             <a href="https://github.com/Vonnnnnnnnn05/cosmetics-Inventory-Management-System" target="_blank"
-              rel="noopener noreferrer"><span>POS &amp; Inventory Tracking</span><small>PHP · Barcode · Chart.js</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>POS &amp; Inventory Tracking</span><small>PHP · Barcode ·
+                Chart.js</small><b>↗</b></a>
           </div>
 
           <div class="work-group">
             <h3>IoT, RFID &amp; Hardware</h3>
             <a href="https://github.com/Vonnnnnnnnn05/RFID-ATTENDANCE-WITH-WEB-UI-AND-DATABASE" target="_blank"
-              rel="noopener noreferrer"><span>RFID Attendance System</span><small>Arduino · RFID · MySQL</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>RFID Attendance System</span><small>Arduino · RFID ·
+                MySQL</small><b>↗</b></a>
             <a href="https://github.com/Vonnnnnnnnn05/Motion-Detector-with-Web-Based-UI-and-Database" target="_blank"
-              rel="noopener noreferrer"><span>Motion Detector Web UI</span><small>Arduino · PIR · MySQL</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>Motion Detector Web UI</span><small>Arduino · PIR ·
+                MySQL</small><b>↗</b></a>
             <a href="https://github.com/Vonnnnnnnnn05/Security-System-Using-Keypad-with-Web-UI-and-Database"
-              target="_blank" rel="noopener noreferrer"><span>Keypad Security System</span><small>Arduino · Keypad · MySQL</small><b>↗</b></a>
+              target="_blank" rel="noopener noreferrer"><span>Keypad Security System</span><small>Arduino · Keypad ·
+                MySQL</small><b>↗</b></a>
             <a href="https://github.com/Vonnnnnnnnn05/LDR-System-with-Web-UI-and-Database" target="_blank"
-              rel="noopener noreferrer"><span>LDR Sensor Monitoring</span><small>Arduino · LDR · MySQL</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>LDR Sensor Monitoring</span><small>Arduino · LDR ·
+                MySQL</small><b>↗</b></a>
             <a href="https://github.com/Vonnnnnnnnn05/Arduino-Reaction-Time-Game-With-Web-UI-and-Database"
-              target="_blank" rel="noopener noreferrer"><span>Reaction Time Telemetry</span><small>Arduino · Web UI · MySQL</small><b>↗</b></a>
+              target="_blank" rel="noopener noreferrer"><span>Reaction Time Telemetry</span><small>Arduino · Web UI ·
+                MySQL</small><b>↗</b></a>
           </div>
 
           <div class="work-group">
             <h3>Live Hosted Domains</h3>
             <a href="https://scholarship.vonessonvergara.me/" target="_blank"
-              rel="noopener noreferrer"><span>scholarship.vonessonvergara.me</span><small>Live · PHP · MySQL · Azure</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>scholarship.vonessonvergara.me</span><small>Live · PHP · MySQL ·
+                Azure</small><b>↗</b></a>
             <a href="https://dentaflow.vonessonvergara.me/" target="_blank"
-              rel="noopener noreferrer"><span>dentaflow.vonessonvergara.me</span><small>Live · PHP · Nginx · Azure</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>dentaflow.vonessonvergara.me</span><small>Live · PHP · Nginx ·
+                Azure</small><b>↗</b></a>
             <a href="https://carwash.vongarces.tech/" target="_blank"
-              rel="noopener noreferrer"><span>carwash.vongarces.tech</span><small>Live · PHP · MySQL · AWS EC2</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>carwash.vongarces.tech</span><small>Live · PHP · MySQL · AWS
+                EC2</small><b>↗</b></a>
             <a href="http://barangay.vongarces.tech/" target="_blank"
-              rel="noopener noreferrer"><span>barangay.vongarces.tech</span><small>Live · PHP · MySQL · AWS EC2</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>barangay.vongarces.tech</span><small>Live · PHP · MySQL · AWS
+                EC2</small><b>↗</b></a>
             <a href="https://jobreco.vongarces.tech/" target="_blank"
-              rel="noopener noreferrer"><span>jobreco.vongarces.tech</span><small>Live · PHP · MySQL · AWS EC2</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>jobreco.vongarces.tech</span><small>Live · PHP · MySQL · AWS
+                EC2</small><b>↗</b></a>
             <a href="https://deploymentnotes-xi.vercel.app/" target="_blank"
-              rel="noopener noreferrer"><span>deploymentnotes-xi.vercel.app</span><small>Docs · Ubuntu · Nginx · Vercel</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>deploymentnotes-xi.vercel.app</span><small>Docs · Ubuntu · Nginx ·
+                Vercel</small><b>↗</b></a>
             <a href="https://upttbdo.vonessonvergara.me/" target="_blank"
-              rel="noopener noreferrer"><span>upttbdo.vonessonvergara.me</span><small>OJT · UP Cebu TTBDO</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>upttbdo.vonessonvergara.me</span><small>OJT · UP Cebu
+                TTBDO</small><b>↗</b></a>
             <a href="https://vonessonvergara.me/" target="_blank"
-              rel="noopener noreferrer"><span>vonessonvergara.me</span><small>Portfolio · AWS EC2 · Nginx</small><b>↗</b></a>
+              rel="noopener noreferrer"><span>vonessonvergara.me</span><small>Portfolio · AWS EC2 ·
+                Nginx</small><b>↗</b></a>
           </div>
         </div>
       </div>
 
       <!-- Live GitHub Contributions Calendar -->
-      <div class="mt-14 border-t border-slate-200 dark:border-slate-800 pt-10" aria-label="GitHub contribution activity">
+      <div class="mt-14 border-t border-slate-200 dark:border-slate-800 pt-10"
+        aria-label="GitHub contribution activity">
         <div class="flex flex-col lg:flex-row lg:items-start gap-6">
           <div class="flex-1 min-w-0">
             <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
@@ -1259,7 +1390,8 @@
               </h3>
             </div>
 
-            <div class="rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 p-4 sm:p-5">
+            <div
+              class="rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 p-4 sm:p-5">
               <div id="calendar-scroll-wrapper" class="calendar-scroll-wrapper">
                 <div id="calendar-stage" class="calendar-stage">
                   <p class="calendar-skeleton">Loading GitHub contributions…</p>
@@ -1294,7 +1426,8 @@
     </section>
 
     <!-- F. Cloud & DevOps Section -->
-    <section id="cloud-devops" class="shell section reveal border-t border-slate-200 dark:border-slate-800 py-16 md:py-20">
+    <section id="cloud-devops"
+      class="shell section reveal border-t border-slate-200 dark:border-slate-800 py-16 md:py-20">
       <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-4 mb-10">
         <div>
           <div class="text-xs font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">04 / Cloud &amp;
@@ -1309,7 +1442,8 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <article class="rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-6">
+        <article
+          class="rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-6">
           <p class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400 m-0">
             CLOUD HOSTING &amp; LINUX
           </p>
@@ -1321,14 +1455,20 @@
             servers via SSH and Linux CLI, managed services, and configured DNS / A records for custom domains.
           </p>
           <div class="mt-4 flex flex-wrap gap-1.5">
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">AWS EC2</span>
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Azure</span>
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">SSH</span>
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">DNS</span>
+            <span
+              class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">AWS
+              EC2</span>
+            <span
+              class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Azure</span>
+            <span
+              class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">SSH</span>
+            <span
+              class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">DNS</span>
           </div>
         </article>
 
-        <article class="rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-6">
+        <article
+          class="rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-6">
           <p class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400 m-0">
             WEB SERVERS &amp; RUNTIME
           </p>
@@ -1337,17 +1477,23 @@
           </h3>
           <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0">
             Configured Nginx virtual hosts, reverse proxies, and PHP-FPM pools for dynamic PHP/Laravel applications.
-            Managed production updates via Git repository cloning and pulls, Composer dependencies, and environment configs.
+            Managed production updates via Git repository cloning and pulls, Composer dependencies, and environment
+            configs.
           </p>
           <div class="mt-4 flex flex-wrap gap-1.5">
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Nginx</span>
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP-FPM</span>
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Git</span>
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Composer</span>
+            <span
+              class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Nginx</span>
+            <span
+              class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">PHP-FPM</span>
+            <span
+              class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Git</span>
+            <span
+              class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Composer</span>
           </div>
         </article>
 
-        <article class="rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-6">
+        <article
+          class="rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50 p-6">
           <p class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400 m-0">
             CONTAINERS &amp; DATABASES
           </p>
@@ -1359,9 +1505,13 @@
             Compose to eliminate local XAMPP dependencies and keep development and deployment consistent.
           </p>
           <div class="mt-4 flex flex-wrap gap-1.5">
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Docker</span>
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Docker Compose</span>
-            <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
+            <span
+              class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Docker</span>
+            <span
+              class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Docker
+              Compose</span>
+            <span
+              class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
           </div>
         </article>
       </div>
@@ -1370,7 +1520,7 @@
       <div class="mt-12 border-t border-slate-200 dark:border-slate-800 pt-10">
         <div class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-3 mb-6">
           <div class="text-xs font-bold tracking-[0.14em] uppercase text-slate-900 dark:text-white">
-            Verified Certifications &middot; cPanel University (8)
+            Verified Certifications &middot; cPanel &amp; Plesk University (13)
           </div>
           <p class="text-sm text-slate-600 dark:text-slate-400 m-0">
             Server administration, security, LiteSpeed web servers, and automated backup credentials.
@@ -1382,7 +1532,8 @@
             rel="noopener noreferrer"
             class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
             <div>
-              <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+              <div
+                class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
                 <span>cPanel University</span>
                 <span>2026-12-27</span>
               </div>
@@ -1390,7 +1541,8 @@
                 cPanel &amp; WHM System Administrator I
               </h3>
             </div>
-            <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+            <div
+              class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
               <span class="font-mono truncate pr-2">ID: 3db86c9b-6c39-4023-aff8-b6ce52093bdb</span>
               <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
             </div>
@@ -1400,7 +1552,8 @@
             rel="noopener noreferrer"
             class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
             <div>
-              <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+              <div
+                class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
                 <span>cPanel University</span>
                 <span>2026-12-27</span>
               </div>
@@ -1408,7 +1561,8 @@
                 cPanel &amp; WHM System Administrator II
               </h3>
             </div>
-            <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+            <div
+              class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
               <span class="font-mono truncate pr-2">ID: 5a64f43d-df26-4a8a-ac16-3f97af47bbc8</span>
               <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
             </div>
@@ -1418,7 +1572,8 @@
             rel="noopener noreferrer"
             class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
             <div>
-              <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+              <div
+                class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
                 <span>cPanel University</span>
                 <span>2026-12-27</span>
               </div>
@@ -1426,7 +1581,8 @@
                 cPanel Professional
               </h3>
             </div>
-            <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+            <div
+              class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
               <span class="font-mono truncate pr-2">ID: a3cc5611-88bb-4ed6-98fc-7cce6fa7f4de</span>
               <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
             </div>
@@ -1436,7 +1592,8 @@
             rel="noopener noreferrer"
             class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
             <div>
-              <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+              <div
+                class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
                 <span>cPanel University</span>
                 <span>2026-12-28</span>
               </div>
@@ -1444,7 +1601,8 @@
                 Imunify360
               </h3>
             </div>
-            <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+            <div
+              class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
               <span class="font-mono truncate pr-2">ID: f22a8b36-b016-423b-8de3-7abc5e703fcf</span>
               <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
             </div>
@@ -1454,7 +1612,8 @@
             rel="noopener noreferrer"
             class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
             <div>
-              <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+              <div
+                class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
                 <span>cPanel University</span>
                 <span>2026-12-28</span>
               </div>
@@ -1462,7 +1621,8 @@
                 LiteSpeed
               </h3>
             </div>
-            <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+            <div
+              class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
               <span class="font-mono truncate pr-2">ID: d6c91e08-ebc8-4455-950e-ec9f9b4a1132</span>
               <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
             </div>
@@ -1472,7 +1632,8 @@
             rel="noopener noreferrer"
             class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
             <div>
-              <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+              <div
+                class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
                 <span>cPanel University</span>
                 <span>2026-12-28</span>
               </div>
@@ -1480,7 +1641,8 @@
                 JetBackup 5
               </h3>
             </div>
-            <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+            <div
+              class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
               <span class="font-mono truncate pr-2">ID: 6ecfed25-2a12-428c-8b6b-01c0c0aca8aa</span>
               <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
             </div>
@@ -1490,7 +1652,8 @@
             rel="noopener noreferrer"
             class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
             <div>
-              <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+              <div
+                class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
                 <span>cPanel University</span>
                 <span>2026-12-28</span>
               </div>
@@ -1498,7 +1661,8 @@
                 cPanel &amp; WHM Sales Professional
               </h3>
             </div>
-            <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+            <div
+              class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
               <span class="font-mono truncate pr-2">ID: a6acf35f-d887-4b42-9ae3-78baad84aa49</span>
               <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
             </div>
@@ -1508,7 +1672,8 @@
             rel="noopener noreferrer"
             class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
             <div>
-              <div class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+              <div
+                class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
                 <span>cPanel University</span>
                 <span>2026-12-28</span>
               </div>
@@ -1516,8 +1681,109 @@
                 WHM Administration
               </h3>
             </div>
-            <div class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+            <div
+              class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
               <span class="font-mono truncate pr-2">ID: b8136f68-43ce-41b9-b282-816ad649153f</span>
+              <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
+            </div>
+          </a>
+
+          <a href="https://university.plesk.com/certificate/3800e94b-bd85-46a3-b8e8-00d48c2d9750/" target="_blank"
+            rel="noopener noreferrer"
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
+            <div>
+              <div
+                class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+                <span>Plesk University</span>
+                <span>2026-12-30</span>
+              </div>
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white m-0">
+                Plesk Obsidian Associate Certification
+              </h3>
+            </div>
+            <div
+              class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+              <span class="font-mono truncate pr-2">ID: 3800e94b-bd85-46a3-b8e8-00d48c2d9750</span>
+              <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
+            </div>
+          </a>
+
+          <a href="https://university.plesk.com/certificate/479279c1-3cda-4abb-b059-42f72074688d/" target="_blank"
+            rel="noopener noreferrer"
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
+            <div>
+              <div
+                class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+                <span>Plesk University</span>
+                <span>2026-12-30</span>
+              </div>
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white m-0">
+                Plesk Obsidian Professional Certification
+              </h3>
+            </div>
+            <div
+              class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+              <span class="font-mono truncate pr-2">ID: 479279c1-3cda-4abb-b059-42f72074688d</span>
+              <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
+            </div>
+          </a>
+
+          <a href="https://university.plesk.com/certificate/fda5805b-61ec-4d53-bcf2-96951899396e/" target="_blank"
+            rel="noopener noreferrer"
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
+            <div>
+              <div
+                class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+                <span>Plesk University</span>
+                <span>2026-12-30</span>
+              </div>
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white m-0">
+                Plesk Obsidian for Linux Expert Certification
+              </h3>
+            </div>
+            <div
+              class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+              <span class="font-mono truncate pr-2">ID: fda5805b-61ec-4d53-bcf2-96951899396e</span>
+              <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
+            </div>
+          </a>
+
+          <a href="https://university.plesk.com/certificate/2bfe1bd8-b34f-4534-9486-63086ca2f95b/" target="_blank"
+            rel="noopener noreferrer"
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
+            <div>
+              <div
+                class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+                <span>Plesk University</span>
+                <span>2026-12-30</span>
+              </div>
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white m-0">
+                Plesk Obsidian for Windows Expert Certification
+              </h3>
+            </div>
+            <div
+              class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+              <span class="font-mono truncate pr-2">ID: 2bfe1bd8-b34f-4534-9486-63086ca2f95b</span>
+              <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
+            </div>
+          </a>
+
+          <a href="https://university.plesk.com/certificate/2bf27049-b923-442b-b91b-ef03631bb243/" target="_blank"
+            rel="noopener noreferrer"
+            class="group flex flex-col justify-between rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 p-4 transition-all duration-300 hover:border-slate-900 dark:hover:border-white hover:shadow-sm">
+            <div>
+              <div
+                class="flex items-center justify-between gap-2 text-[11px] font-bold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+                <span>Plesk University</span>
+                <span>2026-12-30</span>
+              </div>
+              <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white m-0">
+                SolusVM 2 Professional Certification
+              </h3>
+            </div>
+            <div
+              class="mt-3 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-2.5 text-[11px] text-slate-500 dark:text-slate-400">
+              <span class="font-mono truncate pr-2">ID: 2bf27049-b923-442b-b91b-ef03631bb243</span>
               <span class="shrink-0 font-bold text-slate-900 dark:text-white">Verify ↗</span>
             </div>
           </a>
@@ -1526,7 +1792,8 @@
     </section>
 
     <!-- E & G. Technical Experience & Professional Journey (Branching Zigzag) -->
-    <section id="experience" class="shell section reveal border-t border-slate-200 dark:border-slate-800 py-16 md:py-20">
+    <section id="experience"
+      class="shell section reveal border-t border-slate-200 dark:border-slate-800 py-16 md:py-20">
       <div class="text-xs font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">05 / Technical
         Experience &amp; Journey</div>
       <div class="mt-3 mb-6">
@@ -1535,15 +1802,24 @@
         </h2>
       </div>
 
-      <div class="relative space-y-8 pl-6 border-l border-slate-300 dark:border-slate-700 md:pl-0 md:border-l-0 md:before:content-[''] md:before:absolute md:before:left-1/2 md:before:top-4 md:before:bottom-4 md:before:w-px md:before:-translate-x-1/2 md:before:bg-slate-300 dark:md:before:bg-slate-700">
+      <div
+        class="relative space-y-8 pl-6 border-l border-slate-300 dark:border-slate-700 md:pl-0 md:border-l-0 md:before:content-[''] md:before:absolute md:before:left-1/2 md:before:top-4 md:before:bottom-4 md:before:w-px md:before:-translate-x-1/2 md:before:bg-slate-300 dark:md:before:bg-slate-700">
         <!-- Entry 1 (Odd: Card Left, Media Right on md+) -->
         <article class="relative grid grid-cols-1 md:grid-cols-2 items-center gap-6 md:gap-14 lg:gap-16 py-2">
-          <span class="absolute -left-[30.5px] top-8 md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 h-3.5 w-3.5 rounded-full border-2 border-blue-600 dark:border-blue-400 bg-white dark:bg-[#0b1120] z-10 shadow-sm" aria-hidden="true"></span>
-          <span class="hidden md:block absolute right-1/2 top-1/2 -translate-y-1/2 w-6 lg:w-8 h-px bg-slate-300 dark:bg-slate-700" aria-hidden="true"></span>
-          <div class="order-last md:order-first rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
+          <span
+            class="absolute -left-[30.5px] top-8 md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 h-3.5 w-3.5 rounded-full border-2 border-blue-600 dark:border-blue-400 bg-white dark:bg-[#0b1120] z-10 shadow-sm"
+            aria-hidden="true"></span>
+          <span
+            class="hidden md:block absolute right-1/2 top-1/2 -translate-y-1/2 w-6 lg:w-8 h-px bg-slate-300 dark:bg-slate-700"
+            aria-hidden="true"></span>
+          <div
+            class="order-last md:order-first rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">01 &bull; Software Development</span>
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300">2022 – Present</span>
+              <span class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">01 &bull;
+                Software Development</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300">2022
+                – Present</span>
             </div>
             <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
               Full-Stack &amp; Project-Based Developer
@@ -1551,24 +1827,35 @@
             <p class="mt-0.5 text-sm font-medium text-slate-500 dark:text-slate-400 m-0">
               Independent &amp; Client-Focused Systems
             </p>
-            <ul class="mt-3.5 space-y-2 list-none p-0 m-0 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            <ul
+              class="mt-3.5 space-y-2 list-none p-0 m-0 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
               <li class="flex items-start gap-2">
-                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
-                <span>Built database-driven web applications and REST APIs using PHP, Laravel, CodeIgniter 4, JavaScript, and MySQL.</span>
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400"
+                  aria-hidden="true"></span>
+                <span>Built database-driven web applications and REST APIs using PHP, Laravel, CodeIgniter 4,
+                  JavaScript, and MySQL.</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
-                <span>Deployed and maintained production apps on Ubuntu cloud servers with Nginx, PHP-FPM, Docker, and Git.</span>
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400"
+                  aria-hidden="true"></span>
+                <span>Deployed and maintained production apps on Ubuntu cloud servers with Nginx, PHP-FPM, Docker, and
+                  Git.</span>
               </li>
             </ul>
             <div class="mt-4 flex flex-wrap gap-1.5">
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Laravel</span>
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">CodeIgniter 4</span>
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Nginx</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Laravel</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">CodeIgniter
+                4</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">MySQL</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Nginx</span>
             </div>
           </div>
-          <figure class="order-first md:order-last m-0 mx-auto max-w-[400px] aspect-[4/3] w-full overflow-hidden rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm bg-slate-100 dark:bg-slate-900">
+          <figure
+            class="order-first md:order-last m-0 mx-auto max-w-[400px] aspect-[4/3] w-full overflow-hidden rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm bg-slate-100 dark:bg-slate-900">
             <img src="{{ asset('developer/download%20(2).jpg') }}" width="1536" height="2048" loading="lazy"
               class="w-full h-full object-cover transition-transform duration-700 ease-out hover:scale-[1.02]"
               alt="Dual-screen software development workspace with application code open">
@@ -1577,12 +1864,20 @@
 
         <!-- Entry 2 (Even: Media Left, Card Right on md+) -->
         <article class="relative grid grid-cols-1 md:grid-cols-2 items-center gap-6 md:gap-14 lg:gap-16 py-2">
-          <span class="absolute -left-[30.5px] top-8 md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 h-3.5 w-3.5 rounded-full border-2 border-blue-600 dark:border-blue-400 bg-white dark:bg-[#0b1120] z-10 shadow-sm" aria-hidden="true"></span>
-          <span class="hidden md:block absolute left-1/2 top-1/2 -translate-y-1/2 w-6 lg:w-8 h-px bg-slate-300 dark:bg-slate-700" aria-hidden="true"></span>
-          <div class="order-last md:order-last rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
+          <span
+            class="absolute -left-[30.5px] top-8 md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 h-3.5 w-3.5 rounded-full border-2 border-blue-600 dark:border-blue-400 bg-white dark:bg-[#0b1120] z-10 shadow-sm"
+            aria-hidden="true"></span>
+          <span
+            class="hidden md:block absolute left-1/2 top-1/2 -translate-y-1/2 w-6 lg:w-8 h-px bg-slate-300 dark:bg-slate-700"
+            aria-hidden="true"></span>
+          <div
+            class="order-last md:order-last rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">02 &bull; Operations &amp; Data</span>
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300">Retail Systems</span>
+              <span class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">02 &bull;
+                Operations &amp; Data</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300">Retail
+                Systems</span>
             </div>
             <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
               Encoder / Inventory Manager
@@ -1590,23 +1885,35 @@
             <p class="mt-0.5 text-sm font-medium text-slate-500 dark:text-slate-400 m-0">
               Alocada Enterprises
             </p>
-            <ul class="mt-3.5 space-y-2 list-none p-0 m-0 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            <ul
+              class="mt-3.5 space-y-2 list-none p-0 m-0 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
               <li class="flex items-start gap-2">
-                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
-                <span>Audited and maintained product master lists, pricing sheets, and stock-control records in digital inventory tools.</span>
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400"
+                  aria-hidden="true"></span>
+                <span>Audited and maintained product master lists, pricing sheets, and stock-control records in digital
+                  inventory tools.</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
-                <span>Verified SKUs, reconciled stock discrepancies, and standardized barcode labeling workflows for daily operations.</span>
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400"
+                  aria-hidden="true"></span>
+                <span>Verified SKUs, reconciled stock discrepancies, and standardized barcode labeling workflows for
+                  daily operations.</span>
               </li>
             </ul>
             <div class="mt-4 flex flex-wrap gap-1.5">
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Inventory Control</span>
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Data Auditing</span>
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Barcode Labeling</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Inventory
+                Control</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Data
+                Auditing</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Barcode
+                Labeling</span>
             </div>
           </div>
-          <figure class="order-first md:order-first m-0 mx-auto max-w-[400px] aspect-[4/3] w-full overflow-hidden rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm bg-slate-100 dark:bg-slate-900">
+          <figure
+            class="order-first md:order-first m-0 mx-auto max-w-[400px] aspect-[4/3] w-full overflow-hidden rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm bg-slate-100 dark:bg-slate-900">
             <img src="{{ asset('encoding/inventory-management.jpg') }}" width="506" height="1024" loading="lazy"
               class="w-full h-full object-cover object-[center_35%] transition-transform duration-700 ease-out hover:scale-[1.02]"
               alt="MAINSITE Inventory Management software displaying Search Product records and product IDs">
@@ -1615,12 +1922,19 @@
 
         <!-- Entry 3 (Odd: Card Left, Media Right on md+) -->
         <article class="relative grid grid-cols-1 md:grid-cols-2 items-center gap-6 md:gap-14 lg:gap-16 py-2">
-          <span class="absolute -left-[30.5px] top-8 md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 h-3.5 w-3.5 rounded-full border-2 border-blue-600 dark:border-blue-400 bg-white dark:bg-[#0b1120] z-10 shadow-sm" aria-hidden="true"></span>
-          <span class="hidden md:block absolute right-1/2 top-1/2 -translate-y-1/2 w-6 lg:w-8 h-px bg-slate-300 dark:bg-slate-700" aria-hidden="true"></span>
-          <div class="order-last md:order-first rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
+          <span
+            class="absolute -left-[30.5px] top-8 md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 h-3.5 w-3.5 rounded-full border-2 border-blue-600 dark:border-blue-400 bg-white dark:bg-[#0b1120] z-10 shadow-sm"
+            aria-hidden="true"></span>
+          <span
+            class="hidden md:block absolute right-1/2 top-1/2 -translate-y-1/2 w-6 lg:w-8 h-px bg-slate-300 dark:bg-slate-700"
+            aria-hidden="true"></span>
+          <div
+            class="order-last md:order-first rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">03 &bull; Cloud &amp; Systems</span>
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300">Infrastructure</span>
+              <span class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">03 &bull;
+                Cloud &amp; Systems</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300">Infrastructure</span>
             </div>
             <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
               IT Support &amp; Application Hosting
@@ -1628,23 +1942,34 @@
             <p class="mt-0.5 text-sm font-medium text-slate-500 dark:text-slate-400 m-0">
               Client &amp; Personal Infrastructure
             </p>
-            <ul class="mt-3.5 space-y-2 list-none p-0 m-0 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            <ul
+              class="mt-3.5 space-y-2 list-none p-0 m-0 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
               <li class="flex items-start gap-2">
-                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
-                <span>Hosted and configured live web applications, including the UP Cebu webpage, on Azure, AWS EC2, and GitHub Pages.</span>
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400"
+                  aria-hidden="true"></span>
+                <span>Hosted and configured live web applications, including the UP Cebu webpage, on Azure, AWS EC2, and
+                  GitHub Pages.</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
-                <span>Delivered workstation OS provisioning, driver setup, and responsive web prototyping with Bootstrap and Tailwind CSS.</span>
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400"
+                  aria-hidden="true"></span>
+                <span>Delivered workstation OS provisioning, driver setup, and responsive web prototyping with Bootstrap
+                  and Tailwind CSS.</span>
               </li>
             </ul>
             <div class="mt-4 flex flex-wrap gap-1.5">
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">AWS EC2</span>
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Azure</span>
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">OS Provisioning</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">AWS
+                EC2</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Azure</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">OS
+                Provisioning</span>
             </div>
           </div>
-          <figure class="order-first md:order-last m-0 mx-auto max-w-[400px] aspect-[4/3] w-full overflow-hidden rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm bg-slate-100 dark:bg-slate-900">
+          <figure
+            class="order-first md:order-last m-0 mx-auto max-w-[400px] aspect-[4/3] w-full overflow-hidden rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm bg-slate-100 dark:bg-slate-900">
             <img src="{{ asset('images/additional/server-prototyping.png') }}" width="1024" height="768" loading="lazy"
               class="w-full h-full object-cover transition-transform duration-700 ease-out hover:scale-[1.02]"
               alt="Multi-display web prototyping and server configuration environment">
@@ -1653,12 +1978,20 @@
 
         <!-- Entry 4 (Even: Media Left, Card Right on md+) -->
         <article class="relative grid grid-cols-1 md:grid-cols-2 items-center gap-6 md:gap-14 lg:gap-16 py-2">
-          <span class="absolute -left-[30.5px] top-8 md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 h-3.5 w-3.5 rounded-full border-2 border-blue-600 dark:border-blue-400 bg-white dark:bg-[#0b1120] z-10 shadow-sm" aria-hidden="true"></span>
-          <span class="hidden md:block absolute left-1/2 top-1/2 -translate-y-1/2 w-6 lg:w-8 h-px bg-slate-300 dark:bg-slate-700" aria-hidden="true"></span>
-          <div class="order-last md:order-last rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
+          <span
+            class="absolute -left-[30.5px] top-8 md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 h-3.5 w-3.5 rounded-full border-2 border-blue-600 dark:border-blue-400 bg-white dark:bg-[#0b1120] z-10 shadow-sm"
+            aria-hidden="true"></span>
+          <span
+            class="hidden md:block absolute left-1/2 top-1/2 -translate-y-1/2 w-6 lg:w-8 h-px bg-slate-300 dark:bg-slate-700"
+            aria-hidden="true"></span>
+          <div
+            class="order-last md:order-last rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">04 &bull; Project Leadership</span>
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300">Capstone Delivery</span>
+              <span class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">04 &bull;
+                Project Leadership</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300">Capstone
+                Delivery</span>
             </div>
             <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
               Development Team Lead
@@ -1666,23 +1999,35 @@
             <p class="mt-0.5 text-sm font-medium text-slate-500 dark:text-slate-400 m-0">
               Software &amp; Hardware Capstone Delivery
             </p>
-            <ul class="mt-3.5 space-y-2 list-none p-0 m-0 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            <ul
+              class="mt-3.5 space-y-2 list-none p-0 m-0 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
               <li class="flex items-start gap-2">
-                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
-                <span>Led cross-functional engineering teams across backend architecture, relational schemas, and IoT hardware integration.</span>
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400"
+                  aria-hidden="true"></span>
+                <span>Led cross-functional engineering teams across backend architecture, relational schemas, and IoT
+                  hardware integration.</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
-                <span>Coordinated GitHub workflows, sprint milestones, and technical documentation through successful panel defense.</span>
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400"
+                  aria-hidden="true"></span>
+                <span>Coordinated GitHub workflows, sprint milestones, and technical documentation through successful
+                  panel defense.</span>
               </li>
             </ul>
             <div class="mt-4 flex flex-wrap gap-1.5">
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">System Architecture</span>
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">GitHub Workflows</span>
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Team Lead</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">System
+                Architecture</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">GitHub
+                Workflows</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Team
+                Lead</span>
             </div>
           </div>
-          <figure class="order-first md:order-first m-0 mx-auto max-w-[420px] aspect-[16/10] w-full overflow-hidden rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm bg-slate-100 dark:bg-slate-900">
+          <figure
+            class="order-first md:order-first m-0 mx-auto max-w-[420px] aspect-[16/10] w-full overflow-hidden rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm bg-slate-100 dark:bg-slate-900">
             <img src="{{ asset('team_leader/team_leader.jpg') }}" width="2048" height="1152" loading="lazy"
               class="w-full h-full object-cover object-center transition-transform duration-700 ease-out hover:scale-[1.02]"
               alt="Von Esson Vergara and his project team after completing system defense">
@@ -1691,12 +2036,20 @@
 
         <!-- Entry 5 (Odd: Card Left, Media Right on md+) -->
         <article class="relative grid grid-cols-1 md:grid-cols-2 items-center gap-6 md:gap-14 lg:gap-16 py-2">
-          <span class="absolute -left-[30.5px] top-8 md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 h-3.5 w-3.5 rounded-full border-2 border-blue-600 dark:border-blue-400 bg-white dark:bg-[#0b1120] z-10 shadow-sm" aria-hidden="true"></span>
-          <span class="hidden md:block absolute right-1/2 top-1/2 -translate-y-1/2 w-6 lg:w-8 h-px bg-slate-300 dark:bg-slate-700" aria-hidden="true"></span>
-          <div class="order-last md:order-first rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
+          <span
+            class="absolute -left-[30.5px] top-8 md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 h-3.5 w-3.5 rounded-full border-2 border-blue-600 dark:border-blue-400 bg-white dark:bg-[#0b1120] z-10 shadow-sm"
+            aria-hidden="true"></span>
+          <span
+            class="hidden md:block absolute right-1/2 top-1/2 -translate-y-1/2 w-6 lg:w-8 h-px bg-slate-300 dark:bg-slate-700"
+            aria-hidden="true"></span>
+          <div
+            class="order-last md:order-first rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">05 &bull; Higher Education</span>
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300">2022 – Present</span>
+              <span class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">05 &bull;
+                Higher Education</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300">2022
+                – Present</span>
             </div>
             <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
               BS Information Technology
@@ -1704,23 +2057,34 @@
             <p class="mt-0.5 text-sm font-medium text-slate-500 dark:text-slate-400 m-0">
               Sultan Kudarat State University
             </p>
-            <ul class="mt-3.5 space-y-2 list-none p-0 m-0 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            <ul
+              class="mt-3.5 space-y-2 list-none p-0 m-0 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
               <li class="flex items-start gap-2">
-                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
-                <span>Specialized in software engineering, relational database design, networking, and Linux systems administration.</span>
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400"
+                  aria-hidden="true"></span>
+                <span>Specialized in software engineering, relational database design, networking, and Linux systems
+                  administration.</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
-                <span>Consistently recognized on the Dean’s List and President’s List while deploying live institutional web systems.</span>
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400"
+                  aria-hidden="true"></span>
+                <span>Consistently recognized on the Dean’s List and President’s List while deploying live institutional
+                  web systems.</span>
               </li>
             </ul>
             <div class="mt-4 flex flex-wrap gap-1.5">
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Dean’s List</span>
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">President’s List</span>
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Full-Stack</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Dean’s
+                List</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">President’s
+                List</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Full-Stack</span>
             </div>
           </div>
-          <figure class="order-first md:order-last m-0 mx-auto max-w-[400px] aspect-[4/3] w-full overflow-hidden rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm bg-slate-100 dark:bg-slate-900">
+          <figure
+            class="order-first md:order-last m-0 mx-auto max-w-[400px] aspect-[4/3] w-full overflow-hidden rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm bg-slate-100 dark:bg-slate-900">
             <img src="{{ asset('education/photo_2026-01-18_14-28-47.jpg') }}" width="1920" height="2560" loading="lazy"
               class="w-full h-full object-cover object-[center_72%] transition-transform duration-700 ease-out hover:scale-[1.02]"
               alt="Von holding President's List certificates at the university academic recognition ceremony">
@@ -1729,12 +2093,20 @@
 
         <!-- Entry 6 (Even: Media Left, Card Right on md+) -->
         <article class="relative grid grid-cols-1 md:grid-cols-2 items-center gap-6 md:gap-14 lg:gap-16 py-2">
-          <span class="absolute -left-[30.5px] top-8 md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 h-3.5 w-3.5 rounded-full border-2 border-blue-600 dark:border-blue-400 bg-white dark:bg-[#0b1120] z-10 shadow-sm" aria-hidden="true"></span>
-          <span class="hidden md:block absolute left-1/2 top-1/2 -translate-y-1/2 w-6 lg:w-8 h-px bg-slate-300 dark:bg-slate-700" aria-hidden="true"></span>
-          <div class="order-last md:order-last rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
+          <span
+            class="absolute -left-[30.5px] top-8 md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 h-3.5 w-3.5 rounded-full border-2 border-blue-600 dark:border-blue-400 bg-white dark:bg-[#0b1120] z-10 shadow-sm"
+            aria-hidden="true"></span>
+          <span
+            class="hidden md:block absolute left-1/2 top-1/2 -translate-y-1/2 w-6 lg:w-8 h-px bg-slate-300 dark:bg-slate-700"
+            aria-hidden="true"></span>
+          <div
+            class="order-last md:order-last rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-6 transition-all duration-500 ease-out hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-sm">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">06 &bull; Secondary Education</span>
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300">With Honors</span>
+              <span class="text-[11px] font-bold tracking-[0.14em] uppercase text-blue-600 dark:text-blue-400">06 &bull;
+                Secondary Education</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-600 dark:text-slate-300">With
+                Honors</span>
             </div>
             <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white m-0">
               STEM Track, With Honors
@@ -1742,23 +2114,34 @@
             <p class="mt-0.5 text-sm font-medium text-slate-500 dark:text-slate-400 m-0">
               Sto. Niño National High School
             </p>
-            <ul class="mt-3.5 space-y-2 list-none p-0 m-0 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            <ul
+              class="mt-3.5 space-y-2 list-none p-0 m-0 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
               <li class="flex items-start gap-2">
-                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
-                <span>Completed the Science, Technology, Engineering, and Mathematics (STEM) strand with academic honors.</span>
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400"
+                  aria-hidden="true"></span>
+                <span>Completed the Science, Technology, Engineering, and Mathematics (STEM) strand with academic
+                  honors.</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
-                <span>Built a strong analytical foundation in mathematics, logic, and technical problem-solving for software engineering.</span>
+                <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600 dark:bg-blue-400"
+                  aria-hidden="true"></span>
+                <span>Built a strong analytical foundation in mathematics, logic, and technical problem-solving for
+                  software engineering.</span>
               </li>
             </ul>
             <div class="mt-4 flex flex-wrap gap-1.5">
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">STEM</span>
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">With Honors</span>
-              <span class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Analytical Logic</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">STEM</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">With
+                Honors</span>
+              <span
+                class="rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 px-2 py-0.5 text-[11px] font-semibold text-slate-700 dark:text-slate-300">Analytical
+                Logic</span>
             </div>
           </div>
-          <figure class="order-first md:order-first m-0 mx-auto max-w-[290px] aspect-[4/5] w-full overflow-hidden rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm bg-slate-100 dark:bg-slate-900">
+          <figure
+            class="order-first md:order-first m-0 mx-auto max-w-[290px] aspect-[4/5] w-full overflow-hidden rounded-lg border border-slate-300 dark:border-slate-700 shadow-sm bg-slate-100 dark:bg-slate-900">
             <img src="{{ asset('education/stem-graduate.jpg') }}" width="768" height="1024" loading="lazy"
               class="w-full h-full object-cover object-center transition-transform duration-700 ease-out hover:scale-[1.02]"
               alt="Von Esson Vergara at his Sto. Niño National High School STEM graduation holding his diploma and honors medals">
@@ -1805,7 +2188,8 @@
     </section>
   </main>
 
-  <footer class="site-footer border-t border-slate-200 dark:border-slate-800 py-6 text-xs text-slate-500 dark:text-slate-400">
+  <footer
+    class="site-footer border-t border-slate-200 dark:border-slate-800 py-6 text-xs text-slate-500 dark:text-slate-400">
     <div class="shell flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
       <span>© 2026 Von Esson A. Vergara</span>
       <div class="flex items-center gap-5">
@@ -1822,12 +2206,17 @@
 
   <!-- Floating AI Portfolio Assistant -->
   <div class="chat-widget fixed bottom-4 left-4 z-40 flex flex-col items-start">
-    <section id="chat-panel" class="chat-panel absolute left-0 w-[min(360px,calc(100vw-2rem))] overflow-hidden rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-2xl [&:not([hidden])]:flex flex-col"
+    <section id="chat-panel"
+      class="chat-panel absolute left-0 w-[min(360px,calc(100vw-2rem))] overflow-hidden rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-2xl [&:not([hidden])]:flex flex-col"
       aria-label="Portfolio AI Assistant" hidden>
-      <header class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 px-4 py-3">
+      <header
+        class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 px-4 py-3">
         <div class="flex items-center gap-2.5">
-          <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-slate-900 dark:bg-white text-white dark:text-slate-900" aria-hidden="true">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <span
+            class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-slate-900 dark:bg-white text-white dark:text-slate-900"
+            aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"
+              stroke-linecap="round" stroke-linejoin="round">
               <path d="M12 8V4H8" />
               <rect width="16" height="12" x="4" y="8" rx="2" />
               <path d="M2 14h2" />
@@ -1837,22 +2226,29 @@
             </svg>
           </span>
           <div>
-            <strong class="block text-sm font-bold text-slate-900 dark:text-white leading-tight">Ask Von’s AI Bot</strong>
+            <strong class="block text-sm font-bold text-slate-900 dark:text-white leading-tight">Ask Von’s AI
+              Bot</strong>
             <span class="block text-[11px] text-slate-500 dark:text-slate-400">Powered by Groq</span>
           </div>
         </div>
-        <button type="button" class="chat-close inline-flex h-7 w-7 items-center justify-center rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white cursor-pointer"
+        <button type="button"
+          class="chat-close inline-flex h-7 w-7 items-center justify-center rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white cursor-pointer"
           aria-label="Close assistant">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="18" y1="6" x2="6" y2="18"></line>
             <line x1="6" y1="6" x2="18" y2="18"></line>
           </svg>
         </button>
       </header>
 
-      <div class="chat-messages flex max-h-72 min-h-[180px] flex-col gap-2.5 overflow-y-auto p-4 text-xs leading-relaxed" aria-live="polite">
-        <p class="chat-message bot m-0 max-w-[88%] self-start rounded-lg bg-slate-100 dark:bg-slate-800 px-3 py-2 text-slate-800 dark:text-slate-100">
-          Hi! Ask me about Von’s projects (including UP Cebu TTBDO, RecoSystem, or DentaFlow), tech stack, or how to reach him.
+      <div
+        class="chat-messages flex max-h-72 min-h-[180px] flex-col gap-2.5 overflow-y-auto p-4 text-xs leading-relaxed"
+        aria-live="polite">
+        <p
+          class="chat-message bot m-0 max-w-[88%] self-start rounded-lg bg-slate-100 dark:bg-slate-800 px-3 py-2 text-slate-800 dark:text-slate-100">
+          Hi! Ask me about Von’s projects (including UP Cebu TTBDO, RecoSystem, or DentaFlow), tech stack, or how to
+          reach him.
         </p>
       </div>
 
@@ -1873,7 +2269,8 @@
 
       <form class="chat-form flex items-center gap-2 border-t border-slate-200 dark:border-slate-800 p-3">
         <label for="chat-input" class="sr-only">Ask a question about Von</label>
-        <input id="chat-input" type="text" maxlength="1000" autocomplete="off" placeholder="Ask about projects or skills…"
+        <input id="chat-input" type="text" maxlength="1000" autocomplete="off"
+          placeholder="Ask about projects or skills…"
           class="flex-1 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 px-3 py-2 text-xs text-slate-900 dark:text-white placeholder-slate-400 focus:border-slate-900 dark:focus:border-white focus:outline-none">
         <button type="submit"
           class="rounded-lg bg-slate-900 dark:bg-white px-3.5 py-2 text-xs font-bold text-white dark:text-slate-900 transition-colors hover:bg-slate-800 dark:hover:bg-slate-200 disabled:opacity-50 cursor-pointer">
@@ -1886,7 +2283,8 @@
 
     <button type="button" class="chat-toggle inline-flex items-center justify-center cursor-pointer"
       aria-expanded="false" aria-controls="chat-panel" aria-label="Open AI assistant" title="Ask Von's AI Bot">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M12 8V4H8" />
         <rect width="16" height="12" x="4" y="8" rx="2" />
         <path d="M2 14h2" />
